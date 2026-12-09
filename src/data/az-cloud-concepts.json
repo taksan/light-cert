@@ -1,0 +1,236 @@
+{
+  "id": "az-cloud-concepts",
+  "title": "Cloud concepts and architecture",
+  "description": "Service models, regions, identity and governance.",
+  "exam": {
+    "id": "az-900",
+    "name": "Azure Fundamentals (AZ-900)",
+    "provider": "Microsoft"
+  },
+  "passingScore": 70,
+  "durationMinutes": 10,
+  "domains": [
+    "Cloud concepts",
+    "Azure architecture",
+    "Azure management"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Cloud concepts",
+      "text": "Which of these is an example of Infrastructure as a Service (IaaS)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure App Service"
+        },
+        {
+          "id": "b",
+          "text": "Azure Virtual Machines"
+        },
+        {
+          "id": "c",
+          "text": "Microsoft 365"
+        },
+        {
+          "id": "d",
+          "text": "Azure Functions"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "With Virtual Machines you manage the OS and above. App Service and Functions are PaaS."
+    },
+    {
+      "id": "q2",
+      "domain": "Cloud concepts",
+      "text": "Moving from on-premises datacenters to the cloud usually shifts spending from...",
+      "options": [
+        {
+          "id": "a",
+          "text": "OpEx to CapEx"
+        },
+        {
+          "id": "b",
+          "text": "CapEx to OpEx"
+        },
+        {
+          "id": "c",
+          "text": "Variable cost to fixed cost"
+        },
+        {
+          "id": "d",
+          "text": "Licensing to hardware"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Cloud replaces upfront capital expense with pay-as-you-go operating expense."
+    },
+    {
+      "id": "q3",
+      "domain": "Azure architecture",
+      "text": "What is an Azure availability zone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pair of regions in the same country"
+        },
+        {
+          "id": "b",
+          "text": "A physically separate datacenter location within a region"
+        },
+        {
+          "id": "c",
+          "text": "A billing boundary"
+        },
+        {
+          "id": "d",
+          "text": "A type of virtual network"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Availability zones are separate datacenters with independent power, cooling and networking inside a region."
+    },
+    {
+      "id": "q4",
+      "domain": "Azure architecture",
+      "text": "Which service runs event-driven code without managing servers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure Functions"
+        },
+        {
+          "id": "b",
+          "text": "Azure Virtual Desktop"
+        },
+        {
+          "id": "c",
+          "text": "Azure Bastion"
+        },
+        {
+          "id": "d",
+          "text": "Azure Batch"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Azure Functions is serverless compute that runs code in response to triggers."
+    },
+    {
+      "id": "q5",
+      "domain": "Azure architecture",
+      "text": "Which TWO are Platform as a Service (PaaS) offerings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure SQL Database"
+        },
+        {
+          "id": "b",
+          "text": "Azure Virtual Machines"
+        },
+        {
+          "id": "c",
+          "text": "Azure App Service"
+        },
+        {
+          "id": "d",
+          "text": "Azure Virtual Machine Scale Sets"
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "SQL Database and App Service hide the OS and runtime. The others are IaaS."
+    },
+    {
+      "id": "q6",
+      "domain": "Azure management",
+      "text": "Which feature organizes subscriptions so you can apply governance at scale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resource groups"
+        },
+        {
+          "id": "b",
+          "text": "Management groups"
+        },
+        {
+          "id": "c",
+          "text": "Availability sets"
+        },
+        {
+          "id": "d",
+          "text": "Tags"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Management groups sit above subscriptions and let policies and access flow down."
+    },
+    {
+      "id": "q7",
+      "domain": "Azure management",
+      "text": "Which service enforces rules such as allowed regions on your resources?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azure Policy"
+        },
+        {
+          "id": "b",
+          "text": "Azure Monitor"
+        },
+        {
+          "id": "c",
+          "text": "Azure Advisor"
+        },
+        {
+          "id": "d",
+          "text": "Microsoft Defender for Cloud"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Azure Policy evaluates resources against rules and can deny or audit non-compliant ones."
+    },
+    {
+      "id": "q8",
+      "domain": "Azure management",
+      "text": "Which service is the cloud-based identity and access management service?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microsoft Entra ID"
+        },
+        {
+          "id": "b",
+          "text": "Azure DNS"
+        },
+        {
+          "id": "c",
+          "text": "Azure Firewall"
+        },
+        {
+          "id": "d",
+          "text": "Azure Key Vault"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Microsoft Entra ID (formerly Azure Active Directory) handles sign-in and access."
+    }
+  ]
+}

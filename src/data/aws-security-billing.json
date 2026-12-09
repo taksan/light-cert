@@ -1,0 +1,236 @@
+{
+  "id": "aws-security-billing",
+  "title": "Security and billing",
+  "description": "Shared responsibility, identity, monitoring and cost tools.",
+  "exam": {
+    "id": "aws-clf",
+    "name": "AWS Certified Cloud Practitioner",
+    "provider": "Amazon Web Services"
+  },
+  "passingScore": 70,
+  "durationMinutes": 10,
+  "domains": [
+    "Security and compliance",
+    "Billing and pricing",
+    "Cloud concepts"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Security and compliance",
+      "text": "Under the shared responsibility model, what is the customer responsible for on Amazon EC2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Physical security of data centers"
+        },
+        {
+          "id": "b",
+          "text": "Patching the guest operating system"
+        },
+        {
+          "id": "c",
+          "text": "Replacing failed hardware"
+        },
+        {
+          "id": "d",
+          "text": "Managing the hypervisor"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "AWS secures the infrastructure. The customer manages the guest OS, applications and data on EC2."
+    },
+    {
+      "id": "q2",
+      "domain": "Security and compliance",
+      "text": "What is a best practice for the AWS account root user?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Share its credentials with the team"
+        },
+        {
+          "id": "b",
+          "text": "Create access keys for daily use"
+        },
+        {
+          "id": "c",
+          "text": "Enable MFA and avoid using it for everyday tasks"
+        },
+        {
+          "id": "d",
+          "text": "Delete it after creating an IAM user"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Protect the root user with MFA and use IAM identities for daily work."
+    },
+    {
+      "id": "q3",
+      "domain": "Security and compliance",
+      "text": "Which service records API calls made in your AWS account?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amazon CloudWatch"
+        },
+        {
+          "id": "b",
+          "text": "AWS CloudTrail"
+        },
+        {
+          "id": "c",
+          "text": "AWS Config"
+        },
+        {
+          "id": "d",
+          "text": "Amazon Inspector"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "CloudTrail logs account activity and API calls for auditing."
+    },
+    {
+      "id": "q4",
+      "domain": "Security and compliance",
+      "text": "Which service continuously monitors for malicious activity and unauthorized behavior?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amazon GuardDuty"
+        },
+        {
+          "id": "b",
+          "text": "AWS Artifact"
+        },
+        {
+          "id": "c",
+          "text": "AWS Shield Standard"
+        },
+        {
+          "id": "d",
+          "text": "Amazon Macie"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "GuardDuty is a threat detection service that analyses logs and network activity."
+    },
+    {
+      "id": "q5",
+      "domain": "Billing and pricing",
+      "text": "Which tool estimates the monthly cost of an architecture before you deploy it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AWS Cost Explorer"
+        },
+        {
+          "id": "b",
+          "text": "AWS Pricing Calculator"
+        },
+        {
+          "id": "c",
+          "text": "AWS Budgets"
+        },
+        {
+          "id": "d",
+          "text": "AWS Trusted Advisor"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "The Pricing Calculator models costs ahead of time. Cost Explorer analyses past spend."
+    },
+    {
+      "id": "q6",
+      "domain": "Billing and pricing",
+      "text": "Which pricing option gives a discount in return for a 1 or 3 year usage commitment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On-Demand Instances"
+        },
+        {
+          "id": "b",
+          "text": "Spot Instances"
+        },
+        {
+          "id": "c",
+          "text": "Savings Plans"
+        },
+        {
+          "id": "d",
+          "text": "Dedicated Hosts"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Savings Plans and Reserved Instances trade commitment for lower prices."
+    },
+    {
+      "id": "q7",
+      "domain": "Billing and pricing",
+      "text": "Which service lets you set custom alerts when costs exceed a threshold?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AWS Budgets"
+        },
+        {
+          "id": "b",
+          "text": "AWS Organizations"
+        },
+        {
+          "id": "c",
+          "text": "AWS Support"
+        },
+        {
+          "id": "d",
+          "text": "Amazon Inspector"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "AWS Budgets tracks cost and usage and sends alerts when thresholds are crossed."
+    },
+    {
+      "id": "q8",
+      "domain": "Cloud concepts",
+      "text": "Which TWO are benefits of cloud computing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trade fixed expense for variable expense"
+        },
+        {
+          "id": "b",
+          "text": "Eliminate all responsibility for security"
+        },
+        {
+          "id": "c",
+          "text": "Benefit from massive economies of scale"
+        },
+        {
+          "id": "d",
+          "text": "Guaranteed zero downtime"
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Variable expense and economies of scale are benefits. Security stays shared, and no provider guarantees zero downtime."
+    }
+  ]
+}
