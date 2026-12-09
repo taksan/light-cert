@@ -9,7 +9,7 @@ import type { Attempt, Question } from '../lib/types';
 import s from './pages.module.css';
 
 const STATE_LABEL: Record<QState, string> = {
-  unanswered: 'not answered', selected: 'selected, not checked', correct: 'checked, correct', incorrect: 'checked, incorrect',
+  unanswered: 'sem resposta', selected: 'selecionada, não conferida', correct: 'conferida, correta', incorrect: 'conferida, incorreta',
 };
 
 function useNow(active: boolean) {
@@ -29,7 +29,7 @@ function Options({ q, attempt, locked, onPick }: Readonly<OptionsProps>) {
   return (
     <fieldset className={s.options}>
       <legend className="visually-hidden">{q.text}</legend>
-      {multi && <p className={s.muted}>Select {q.correct.length}.</p>}
+      {multi && <p className={s.muted}>Selecione {q.correct.length}.</p>}
       {q.options.map((o, i) => {
         const isPicked = picked.includes(o.id);
         const right = locked && q.correct.includes(o.id);
@@ -39,8 +39,8 @@ function Options({ q, attempt, locked, onPick }: Readonly<OptionsProps>) {
           <label key={o.id} className={cls}>
             <input type={multi ? 'checkbox' : 'radio'} name={q.id} checked={isPicked} disabled={locked} onChange={() => onPick(o.id)} />
             <span><span className={s.mono}>{i + 1}.</span> {o.text}</span>
-            {right && <span className={s.optMark} style={{ color: 'var(--positive)' }}>✓ Correct</span>}
-            {wrong && <span className={s.optMark} style={{ color: 'var(--danger)' }}>✕ Your answer</span>}
+            {right && <span className={s.optMark} style={{ color: 'var(--positive)' }}>✓ Correta</span>}
+            {wrong && <span className={s.optMark} style={{ color: 'var(--danger)' }}>✕ Sua resposta</span>}
           </label>
         );
       })}
@@ -52,13 +52,13 @@ interface NavProps { quiz: NonNullable<ReturnType<typeof quizById>>; attempt: At
 function Navigator({ quiz, attempt, onGo }: Readonly<NavProps>) {
   const practice = attempt.mode === 'practice';
   return (
-    <nav className={s.navigator} aria-label="Questions">
+    <nav className={s.navigator} aria-label="Questões">
       <ol>
         {attempt.order.map((qid, i) => {
           const q = quiz.questions.find((x) => x.id === qid)!;
           const st = questionState(q, attempt);
           const marked = attempt.marked[qid];
-          const label = `Question ${i + 1}, ${practice ? STATE_LABEL[st] : st === 'unanswered' ? 'not answered' : 'answered'}${marked ? ', marked' : ''}`;
+          const label = `Questão ${i + 1}, ${practice ? STATE_LABEL[st] : st === 'unanswered' ? 'sem resposta' : 'respondida'}${marked ? ', marcada' : ''}`;
           return (
             <li key={qid}>
               <button type="button" className={`${s.cell} ${st !== 'unanswered' ? s[st] : ''}`} aria-label={label}
@@ -70,9 +70,9 @@ function Navigator({ quiz, attempt, onGo }: Readonly<NavProps>) {
         })}
       </ol>
       <div className={s.legend}>
-        <span>{practice ? 'Selected not checked' : 'Answered'} (orange)</span>
-        {practice && <><span>Checked correct (green)</span><span>Checked incorrect (red)</span></>}
-        <span>⚑ Marked</span>
+        <span>{practice ? 'Selecionada, não conferida' : 'Respondida'} (laranja)</span>
+        {practice && <><span>Conferida, correta (verde)</span><span>Conferida, incorreta (vermelho)</span></>}
+        <span>⚑ Marcada</span>
       </div>
     </nav>
   );
@@ -90,7 +90,7 @@ export function Session() {
   const drill = attempt?.mode === 'drill';
   const remaining = attempt ? attempt.durationMs - elapsedOf(attempt, now) : 0;
 
-  useEffect(() => { if (attempt) document.title = `${quiz?.title ?? 'Quiz'} · Certevolve`; }, [attempt, quiz]);
+  useEffect(() => { if (attempt) document.title = `${quiz?.title ?? 'Simulado'} · Certevolve`; }, [attempt, quiz]);
 
   const timedOut = !!attempt && drill && attempt.status !== 'finished' && remaining <= 0 && running;
   useEffect(() => { if (timedOut) finishAttempt(id, true); }, [timedOut, id]);
@@ -155,59 +155,59 @@ export function Session() {
       <header className={s.focusBar}>
         <div className={s.focusTitle}>
           <h1>{quiz.title}</h1>
-          <span className={s.qnum}>Question {attempt.index + 1} of {attempt.order.length}</span>
+          <span className={s.qnum}>Questão {attempt.index + 1} de {attempt.order.length}</span>
         </div>
         <div className={s.inline}>
-          {paused && <Badge intent="warning">Paused</Badge>}
+          {paused && <Badge intent="warning">Pausado</Badge>}
           {drill && <Timer remainingMs={remaining} totalMs={attempt.durationMs} />}
-          {drill && !paused && <Button size="sm" onClick={() => pauseAttempt(id)}>Pause</Button>}
-          <Button size="sm" variant="primary" onClick={() => setConfirm(true)}>Finish</Button>
-          <Link to={`/quiz/${quiz.id}`} className={s.muted}>Exit</Link>
+          {drill && !paused && <Button size="sm" onClick={() => pauseAttempt(id)}>Pausar</Button>}
+          <Button size="sm" variant="primary" onClick={() => setConfirm(true)}>Finalizar</Button>
+          <Link to={`/quiz/${quiz.id}`} className={s.muted}>Sair</Link>
         </div>
       </header>
       <div className={s.focusBody}>
         {paused ? (
           <div className={s.paused}>
-            <h2>Paused</h2>
-            <p className={s.muted}>The timer is stopped. Your answers are saved on this device.</p>
-            <Button variant="primary" size="lg" onClick={() => resumeAttempt(id)}>Resume</Button>
+            <h2>Pausado</h2>
+            <p className={s.muted}>O cronômetro está parado. Suas respostas estão salvas neste dispositivo.</p>
+            <Button variant="primary" size="lg" onClick={() => resumeAttempt(id)}>Continuar</Button>
           </div>
         ) : (
           <>
-            {practice && <Alert>Practice does not count toward readiness.</Alert>}
+            {practice && <Alert>O treino não conta para a sua prontidão.</Alert>}
             <Card>
               <p className={s.qtext}>{q.text}</p>
               <Options q={q} attempt={attempt} locked={practice && checked} onPick={pick} />
               {practice && checked && (
-                <Alert intent={isCorrect(q, picked) ? 'positive' : 'danger'} title={isCorrect(q, picked) ? 'Correct.' : 'Not quite.'}>
+                <Alert intent={isCorrect(q, picked) ? 'positive' : 'danger'} title={isCorrect(q, picked) ? 'Correta.' : 'Incorreta.'}>
                   {q.explanation}
                 </Alert>
               )}
               <div className={s.nav}>
-                <Button disabled={attempt.index === 0} onClick={() => go(attempt.index - 1)}>Previous</Button>
+                <Button disabled={attempt.index === 0} onClick={() => go(attempt.index - 1)}>Anterior</Button>
                 <div className={s.inline}>
                   {drill && (
                     <Button variant="ghost" aria-pressed={!!attempt.marked[q.id]}
                       onClick={() => patchAttempt(id, (a) => ({ ...a, marked: { ...a.marked, [q.id]: !a.marked[q.id] } }))}>
-                      {attempt.marked[q.id] ? 'Unmark' : 'Mark for review'}
+                      {attempt.marked[q.id] ? 'Desmarcar' : 'Marcar para revisão'}
                     </Button>
                   )}
-                  {practice && !checked && <Button variant="primary" disabled={!picked.length} onClick={check}>Check answer</Button>}
+                  {practice && !checked && <Button variant="primary" disabled={!picked.length} onClick={check}>Conferir resposta</Button>}
                   {last
-                    ? <Button variant="primary" onClick={() => setConfirm(true)}>Finish</Button>
-                    : <Button variant={practice && !checked ? 'secondary' : 'primary'} onClick={() => go(attempt.index + 1)}>Next</Button>}
+                    ? <Button variant="primary" onClick={() => setConfirm(true)}>Finalizar</Button>
+                    : <Button variant={practice && !checked ? 'secondary' : 'primary'} onClick={() => go(attempt.index + 1)}>Próxima</Button>}
                 </div>
               </div>
-              {practice && <p className={s.shortcuts}><kbd>1</kbd>–<kbd>{q.options.length}</kbd> choose · <kbd>Enter</kbd> check or next · <kbd>←</kbd> <kbd>→</kbd> move</p>}
+              {practice && <p className={s.shortcuts}><kbd>1</kbd>–<kbd>{q.options.length}</kbd> escolher · <kbd>Enter</kbd> conferir ou avançar · <kbd>←</kbd> <kbd>→</kbd> navegar</p>}
             </Card>
-            <Card title="Questions"><Navigator quiz={quiz} attempt={attempt} onGo={go} /></Card>
+            <Card title="Questões"><Navigator quiz={quiz} attempt={attempt} onGo={go} /></Card>
           </>
         )}
       </div>
       {confirm && (
-        <Modal title="Finish this quiz?" onClose={() => setConfirm(false)}
-          footer={<><Button onClick={() => setConfirm(false)}>Keep going</Button><Button variant="primary" onClick={finish}>Finish quiz</Button></>}>
-          <p>{unanswered ? `You have ${plural(unanswered, 'unanswered question')}. They count as incorrect.` : 'You answered every question.'}</p>
+        <Modal title="Finalizar este simulado?" onClose={() => setConfirm(false)}
+          footer={<><Button onClick={() => setConfirm(false)}>Continuar</Button><Button variant="primary" onClick={finish}>Finalizar simulado</Button></>}>
+          <p>{unanswered ? `Você tem ${plural(unanswered, 'questão sem resposta', 'questões sem resposta')}. Elas contam como erradas.` : 'Você respondeu todas as questões.'}</p>
         </Modal>
       )}
     </div>

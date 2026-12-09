@@ -2,7 +2,7 @@ import { EmptyState, Button } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
 
 export function NotFound() {
-  usePageTitle('Not found');
-  return <EmptyState title="We can't find that page." text="The link may be old, or the quiz may have been removed."
-    action={<Button variant="primary" to="/">Go to Home</Button>} />;
+  usePageTitle('Não encontrada');
+  return <EmptyState title="Não encontramos essa página." text="O link pode estar antigo ou o simulado pode ter sido removido."
+    action={<Button variant="primary" to="/">Ir para o início</Button>} />;
 }

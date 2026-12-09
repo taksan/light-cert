@@ -113,7 +113,7 @@ export function Timer({ remainingMs, totalMs }: Readonly<{ remainingMs: number; 
   let tone = '';
   if (remainingMs <= 60_000) tone = s['t-critical'];
   else if (remainingMs <= totalMs * 0.2) tone = s['t-low'];
-  return <span role="timer" aria-label="Time left" className={`${s.timer} ${tone}`}>{formatDuration(remainingMs)}</span>;
+  return <span role="timer" aria-label="Tempo restante" className={`${s.timer} ${tone}`}>{formatDuration(remainingMs)}</span>;
 }
 
 export function DomainBars({ rows }: Readonly<{ rows: { domain: string; correct: number; total: number }[] }>) {
@@ -140,7 +140,7 @@ export function Sparkline({ values }: Readonly<{ values: number[] }>) {
   const w = 80, h = 24;
   const pts = values.map((v, i) => `${(i / (values.length - 1)) * w},${h - 2 - (v / 100) * (h - 4)}`).join(' ');
   return (
-    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} role="img" aria-label={`Trend: ${values.join('%, ')}%`}>
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} role="img" aria-label={`Tendência: ${values.join('%, ')}%`}>
       <polyline points={pts} fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
     </svg>
   );

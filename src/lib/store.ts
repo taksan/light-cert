@@ -129,6 +129,6 @@ export function importData(text: string): { ok: true; attempts: number } | { ok:
     }));
     return { ok: true, attempts: valid.length };
   } catch {
-    return { ok: false, error: 'This is not a Certevolve export.' };
+    return { ok: false, error: 'Este não é um arquivo exportado pelo Certevolve.' };
   }
 }

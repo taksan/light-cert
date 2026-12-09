@@ -3,7 +3,7 @@ import { Alert, Badge, Button, Card, DomainBars, EmptyState } from '../component
 import { usePageTitle } from '../layout/AppShell';
 import { quizById } from '../lib/quizzes';
 import { scoreAttempt } from '../lib/scoring';
-import { formatDuration, plural } from '../lib/format';
+import { formatDuration } from '../lib/format';
 import { useAppState } from '../lib/store';
 import s from './pages.module.css';
 
@@ -11,26 +11,26 @@ export function Results() {
   const { id = '' } = useParams();
   const attempt = useAppState().attempts[id];
   const quiz = attempt ? quizById(attempt.quizId) : undefined;
-  usePageTitle('Results', quiz?.title);
-  if (!attempt || !quiz) return <EmptyState title="We can't find that attempt." text="It may have been discarded." action={<Button variant="primary" to="/history">Go to History</Button>} />;
-  if (attempt.status !== 'finished') return <EmptyState title="This attempt isn't finished." text="Pick up where you left off." action={<Button variant="primary" to={`/attempt/${id}`}>Resume quiz</Button>} />;
+  usePageTitle('Resultado', quiz?.title);
+  if (!attempt || !quiz) return <EmptyState title="Não encontramos essa tentativa." text="Ela pode ter sido descartada." action={<Button variant="primary" to="/history">Ir para o histórico</Button>} />;
+  if (attempt.status !== 'finished') return <EmptyState title="Esta tentativa não foi concluída." text="Continue de onde parou." action={<Button variant="primary" to={`/attempt/${id}`}>Continuar simulado</Button>} />;
 
   const sc = scoreAttempt(quiz, attempt);
   const practice = attempt.mode === 'practice';
   return (
     <div className={s.stack}>
-      {attempt.timedOut && <Alert intent="warning" title="Time's up.">Your answers so far were submitted.</Alert>}
-      {sc.unanswered > 0 && !attempt.timedOut && <Alert intent="warning" title="Incomplete attempt.">{plural(sc.unanswered, 'question')} left unanswered and counted as incorrect.</Alert>}
-      {practice && <Alert>Practice does not count toward readiness.</Alert>}
-      <Card footer={<><Button variant="primary" to={`/attempt/${id}/review`}>Review answers</Button><Button to={`/quiz/${quiz.id}/start`}>Try again</Button><Button variant="ghost" to={`/quiz/${quiz.id}`}>Back to quiz</Button></>}>
+      {attempt.timedOut && <Alert intent="warning" title="O tempo acabou.">As respostas dadas até aqui foram enviadas.</Alert>}
+      {sc.unanswered > 0 && !attempt.timedOut && <Alert intent="warning" title="Tentativa incompleta.">Questões sem resposta: {sc.unanswered}. Elas contam como erradas.</Alert>}
+      {practice && <Alert>O treino não conta para a sua prontidão.</Alert>}
+      <Card footer={<><Button variant="primary" to={`/attempt/${id}/review`}>Revisar respostas</Button><Button to={`/quiz/${quiz.id}/start`}>Tentar de novo</Button><Button variant="ghost" to={`/quiz/${quiz.id}`}>Voltar ao simulado</Button></>}>
         <div className={s.score}>
           <span className={s.big}>{sc.percent}%</span>
-          {!practice && <Badge intent={sc.passed ? 'positive' : 'danger'}>{sc.passed ? '✓ Passed' : '✕ Not passed'}</Badge>}
-          <span className={s.muted}>{sc.correct} of {sc.total} correct · pass at {quiz.passingScore}%</span>
+          {!practice && <Badge intent={sc.passed ? 'positive' : 'danger'}>{sc.passed ? '✓ Aprovado' : '✕ Reprovado'}</Badge>}
+          <span className={s.muted}>{sc.correct} de {sc.total} corretas · aprovação com {quiz.passingScore}%</span>
         </div>
-        <p className={s.muted}>Time taken {formatDuration(attempt.elapsedMs)}{practice ? ' · Practice' : ''}</p>
+        <p className={s.muted}>Tempo gasto: {formatDuration(attempt.elapsedMs)}{practice ? ' · Treino' : ''}</p>
       </Card>
-      <Card title="By domain"><DomainBars rows={sc.domains} /></Card>
+      <Card title="Por domínio"><DomainBars rows={sc.domains} /></Card>
     </div>
   );
 }

@@ -9,15 +9,15 @@ import type { Question } from '../lib/types';
 import s from './pages.module.css';
 
 type Filter = 'all' | 'incorrect' | 'marked' | 'unanswered';
-const FILTERS: [Filter, string][] = [['all', 'All'], ['incorrect', 'Incorrect'], ['marked', 'Marked'], ['unanswered', 'Unanswered']];
+const FILTERS: [Filter, string][] = [['all', 'Todas'], ['incorrect', 'Incorretas'], ['marked', 'Marcadas'], ['unanswered', 'Sem resposta']];
 
 export function Review() {
   const { id = '' } = useParams();
   const attempt = useAppState().attempts[id];
   const quiz = attempt ? quizById(attempt.quizId) : undefined;
   const [filter, setFilter] = useState<Filter>('all');
-  usePageTitle('Review', quiz?.title);
-  if (!attempt || !quiz) return <EmptyState title="We can't find that attempt." text="It may have been discarded." action={<Button variant="primary" to="/history">Go to History</Button>} />;
+  usePageTitle('Revisão', quiz?.title);
+  if (!attempt || !quiz) return <EmptyState title="Não encontramos essa tentativa." text="Ela pode ter sido descartada." action={<Button variant="primary" to="/history">Ir para o histórico</Button>} />;
 
   const questions = attempt.order.map((qid) => quiz.questions.find((q) => q.id === qid)!).filter(Boolean);
   const picked = (q: Question) => attempt.answers[q.id] ?? [];
@@ -33,16 +33,16 @@ export function Review() {
   return (
     <div className={s.stack}>
       <div className={s.row}>
-        <Button variant="ghost" to={`/attempt/${id}/results`}>← Back to results</Button>
+        <Button variant="ghost" to={`/attempt/${id}/results`}>← Voltar ao resultado</Button>
       </div>
-      <nav aria-label="Filter questions" className={s.pills}>
+      <nav aria-label="Filtrar questões" className={s.pills}>
         {FILTERS.map(([f, label]) => (
           <button key={f} type="button" className={s.pill} aria-pressed={filter === f} onClick={() => setFilter(f)}>
             {label} ({questions.filter(match[f]).length})
           </button>
         ))}
       </nav>
-      {shown.length === 0 && <p className={s.muted}>No questions match this filter.</p>}
+      {shown.length === 0 && <p className={s.muted}>Nenhuma questão corresponde a este filtro.</p>}
       {shown.map((q) => {
         const n = attempt.order.indexOf(q.id) + 1;
         const ids = picked(q);
@@ -51,16 +51,16 @@ export function Review() {
           <Card key={q.id}>
             <div className={s.rq}>
               <div className={s.inline}>
-                <span className={s.qnum}>Question {n}</span>
-                <Badge intent={ok ? 'positive' : 'danger'}>{ids.length === 0 ? 'Unanswered' : ok ? '✓ Correct' : '✕ Incorrect'}</Badge>
-                {attempt.marked[q.id] && <Badge intent="warning">Marked</Badge>}
+                <span className={s.qnum}>Questão {n}</span>
+                <Badge intent={ok ? 'positive' : 'danger'}>{ids.length === 0 ? 'Sem resposta' : ok ? '✓ Correta' : '✕ Incorreta'}</Badge>
+                {attempt.marked[q.id] && <Badge intent="warning">Marcada</Badge>}
               </div>
               <p className={s.qtext}>{q.text}</p>
               <div className={s.answerLine}>
-                <span><strong>Your answer:</strong> {ids.length ? text(q, ids) : 'No answer'}</span>
-                {!ok && <span><strong>Correct answer:</strong> {text(q, q.correct)}</span>}
+                <span><strong>Sua resposta:</strong> {ids.length ? text(q, ids) : 'Sem resposta'}</span>
+                {!ok && <span><strong>Resposta correta:</strong> {text(q, q.correct)}</span>}
               </div>
-              <details><summary>Explanation</summary><p>{q.explanation}</p></details>
+              <details><summary>Explicação</summary><p>{q.explanation}</p></details>
             </div>
           </Card>
         );

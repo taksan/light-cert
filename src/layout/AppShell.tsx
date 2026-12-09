@@ -18,15 +18,15 @@ export function usePageTitle(title: string, context?: string) {
 }
 
 const NAV = [
-  { to: '/', label: 'Home', icon: 'home' as IconName, end: true },
-  { to: '/history', label: 'History', icon: 'clock' as IconName },
-  { to: '/data', label: 'My data', icon: 'database' as IconName },
+  { to: '/', label: 'Início', icon: 'home' as IconName, end: true },
+  { to: '/history', label: 'Histórico', icon: 'clock' as IconName },
+  { to: '/data', label: 'Meus dados', icon: 'database' as IconName },
 ];
 const COLLAPSE_KEY = 'certevolve.sidebarCollapsed';
 
 function NavItems({ collapsed, onPick }: Readonly<{ collapsed?: boolean; onPick?: () => void }>) {
   return (
-    <nav className={s.nav} aria-label="Main">
+    <nav className={s.nav} aria-label="Principal">
       {NAV.map((n) => (
         <NavLink key={n.to} to={n.to} end={n.end} onClick={onPick} aria-label={collapsed ? n.label : undefined}
           className={({ isActive }) => `${s.item} ${isActive ? s.active : ''}`}>
@@ -39,7 +39,7 @@ function NavItems({ collapsed, onPick }: Readonly<{ collapsed?: boolean; onPick?
 }
 
 const Logo = ({ collapsed }: Readonly<{ collapsed?: boolean }>) => (
-  <NavLink to="/" className={s.logo} aria-label="Certevolve home">
+  <NavLink to="/" className={s.logo} aria-label="Início do Certevolve">
     <span className={s.mark} aria-hidden="true">●</span>{!collapsed && <span>Certevolve</span>}
   </NavLink>
 );
@@ -70,9 +70,9 @@ export function AppShell({ children }: Readonly<{ children?: ReactNode }>) {
           <NavItems collapsed={collapsed} />
           <div className={s.spacer} />
           <button type="button" className={s.toggle} onClick={toggle} aria-pressed={collapsed}
-            aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>
+            aria-label={collapsed ? 'Expandir barra lateral' : 'Recolher barra lateral'}>
             <Icon name="sidebar" />
-            {!collapsed && <span>Collapse</span>}
+            {!collapsed && <span>Recolher</span>}
           </button>
         </aside>
         {open && (
@@ -82,7 +82,7 @@ export function AppShell({ children }: Readonly<{ children?: ReactNode }>) {
         )}
         <div className={s.main}>
           <header className={s.topbar}>
-            <button type="button" className={s.menuBtn} aria-label="Open menu" onClick={() => setOpen(true)}>
+            <button type="button" className={s.menuBtn} aria-label="Abrir menu" onClick={() => setOpen(true)}>
               <Icon name="menu" size={22} />
             </button>
             <div className={s.titles}>
@@ -93,8 +93,8 @@ export function AppShell({ children }: Readonly<{ children?: ReactNode }>) {
           <main className={s.content}>
             {!storageOk && (
               <div className={s.banners}>
-                <Alert intent="warning" title="Progress can't be saved on this device.">
-                  Your browser is blocking local storage. You can keep going, but your results will be lost when you close this tab.
+                <Alert intent="warning" title="Não foi possível salvar seu progresso neste dispositivo.">
+                  O navegador está bloqueando o armazenamento local. Você pode continuar, mas seus resultados serão perdidos ao fechar esta aba.
                 </Alert>
               </div>
             )}

@@ -12,17 +12,17 @@ function ExamCard({ g }: Readonly<{ g: ExamGroup }>) {
   const status = examStatus(state, g);
   const registered = state.registered.includes(g.exam.id);
   const done = status === 'completed';
-  const badge = { completed: ['positive', 'Completed'], in_progress: ['primary', 'In progress'], not_started: ['default', 'Not started'] } as const;
+  const badge = { completed: ['positive', 'Concluída'], in_progress: ['primary', 'Em andamento'], not_started: ['default', 'Não iniciada'] } as const;
   const [intent, label] = badge[status];
   const footer = (
     <>
-      <Button variant="primary" to={`/exam/${g.exam.id}`}>Open</Button>
-      {registered && <Button onClick={() => toggleCompleted(g.exam.id)}>{done ? 'Reopen' : 'Mark complete'}</Button>}
-      <Button variant="ghost" onClick={() => toggleRegistered(g.exam.id)}>{registered ? 'Unregister' : 'Register'}</Button>
+      <Button variant="primary" to={`/exam/${g.exam.id}`}>Abrir</Button>
+      {registered && <Button onClick={() => toggleCompleted(g.exam.id)}>{done ? 'Reabrir' : 'Marcar como concluída'}</Button>}
+      <Button variant="ghost" onClick={() => toggleRegistered(g.exam.id)}>{registered ? 'Remover' : 'Adicionar'}</Button>
     </>
   );
   return (
-    <Card interactive title={g.exam.name} subtitle={`${g.exam.provider} · ${plural(g.quizzes.length, 'quiz', 'quizzes')}`} footer={footer}>
+    <Card interactive title={g.exam.name} subtitle={`${g.exam.provider} · ${plural(g.quizzes.length, 'simulado', 'simulados')}`} footer={footer}>
       {registered && <div><Badge intent={intent}>{label}</Badge></div>}
     </Card>
   );
@@ -33,7 +33,7 @@ export function Home() {
   const state = useAppState();
   const [tab, setTab] = useState<'mine' | 'others'>('mine');
   if (!exams.length) {
-    return <EmptyState title="No exams yet." text="Add a quiz JSON file to src/data and rebuild." />;
+    return <EmptyState title="Nenhuma certificação ainda." text="Adicione um arquivo JSON de simulado em src/data e gere o build novamente." />;
   }
   const mine = exams.filter((g) => state.registered.includes(g.exam.id));
   const studying = mine.filter((g) => !state.completed.includes(g.exam.id));
@@ -44,28 +44,28 @@ export function Home() {
   return (
     <div className={s.stack}>
       <div className={s.pills}>
-        <button type="button" className={s.pill} aria-pressed={tab === 'mine'} onClick={() => setTab('mine')}>My certifications ({mine.length})</button>
-        <button type="button" className={s.pill} aria-pressed={tab === 'others'} onClick={() => setTab('others')}>Others ({others.length})</button>
+        <button type="button" className={s.pill} aria-pressed={tab === 'mine'} onClick={() => setTab('mine')}>Minhas certificações ({mine.length})</button>
+        <button type="button" className={s.pill} aria-pressed={tab === 'others'} onClick={() => setTab('others')}>Outras ({others.length})</button>
       </div>
-      <section className={`${s.stack} ${hide('mine')}`} aria-label="My certifications">
-        <h2>Studying</h2>
+      <section className={`${s.stack} ${hide('mine')}`} aria-label="Minhas certificações">
+        <h2>Estudando</h2>
         {studying.length
           ? <div className={s.grid}>{studying.map((g) => <ExamCard key={g.exam.id} g={g} />)}</div>
-          : <p className={s.muted}>Nothing in focus yet. Add a certification from Others, start one, or reopen a completed one.</p>}
+          : <p className={s.muted}>Nada em foco por enquanto. Adicione uma certificação em Outras, comece uma ou reabra uma concluída.</p>}
         {completed.length > 0 && (
           <details>
-            <summary><strong>Completed ({completed.length})</strong></summary>
+            <summary><strong>Concluídas ({completed.length})</strong></summary>
             <div className={s.grid} style={{ marginTop: 'var(--space-md)' }}>
               {completed.map((g) => <ExamCard key={g.exam.id} g={g} />)}
             </div>
           </details>
         )}
       </section>
-      <section className={`${s.stack} ${hide('others')}`} aria-label="Others">
-        <h2>Others</h2>
+      <section className={`${s.stack} ${hide('others')}`} aria-label="Outras">
+        <h2>Outras</h2>
         {others.length
           ? <div className={s.grid}>{others.map((g) => <ExamCard key={g.exam.id} g={g} />)}</div>
-          : <p className={s.muted}>You've registered every certification.</p>}
+          : <p className={s.muted}>Você já adicionou todas as certificações.</p>}
       </section>
     </div>
   );

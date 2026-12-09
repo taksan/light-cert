@@ -9,7 +9,7 @@ import type { Attempt } from '../lib/types';
 import s from './pages.module.css';
 
 export function History() {
-  usePageTitle('Attempt history');
+  usePageTitle('Histórico de tentativas');
   const state = useAppState();
   const [discard, setDiscard] = useState<Attempt | null>(null);
 
@@ -23,7 +23,7 @@ export function History() {
   });
 
   if (!groups.length) {
-    return <EmptyState title="No attempts yet." text="Your practice and drill attempts show up here." action={<Button variant="primary" to="/">Pick a quiz</Button>} />;
+    return <EmptyState title="Nenhuma tentativa ainda." text="Suas tentativas de treino e prova aparecem aqui." action={<Button variant="primary" to="/">Escolher um simulado</Button>} />;
   }
 
   return (
@@ -41,17 +41,17 @@ export function History() {
               {list.map((a) => (
                 <li className={s.listRow} key={a.id}>
                   <div className={s.listMain}>
-                    <strong>{a.status === 'finished' ? `${scores.get(a.id)}%` : 'In progress'}</strong>
+                    <strong>{a.status === 'finished' ? `${scores.get(a.id)}%` : 'Em andamento'}</strong>
                     <span className={s.muted}>{formatDate(a.finishedAt ?? a.startedAt)}</span>
                   </div>
                   <div className={s.inline}>
-                    {a.mode === 'practice' && <Badge>Practice</Badge>}
-                    {a.id === latestId && <Badge intent="info">Latest</Badge>}
-                    {a.status === 'finished' && scores.get(a.id) === best && <Badge intent="positive">Best</Badge>}
+                    {a.mode === 'practice' && <Badge>Treino</Badge>}
+                    {a.id === latestId && <Badge intent="info">Mais recente</Badge>}
+                    {a.status === 'finished' && scores.get(a.id) === best && <Badge intent="positive">Melhor</Badge>}
                     {a.status === 'finished'
-                      ? <><Button size="sm" to={`/attempt/${a.id}/results`}>Results</Button><Button size="sm" to={`/attempt/${a.id}/review`}>Review</Button></>
-                      : <Button size="sm" variant="primary" to={`/attempt/${a.id}`}>Resume</Button>}
-                    <Button size="sm" variant="ghost" onClick={() => setDiscard(a)} aria-label={`Discard attempt from ${formatDate(a.startedAt)}`}>Discard</Button>
+                      ? <><Button size="sm" to={`/attempt/${a.id}/results`}>Resultado</Button><Button size="sm" to={`/attempt/${a.id}/review`}>Revisão</Button></>
+                      : <Button size="sm" variant="primary" to={`/attempt/${a.id}`}>Continuar</Button>}
+                    <Button size="sm" variant="ghost" onClick={() => setDiscard(a)} aria-label={`Descartar tentativa de ${formatDate(a.startedAt)}`}>Descartar</Button>
                   </div>
                 </li>
               ))}
@@ -60,9 +60,9 @@ export function History() {
         );
       })}
       {discard && (
-        <Modal title="Discard this attempt?" onClose={() => setDiscard(null)}
-          footer={<><Button onClick={() => setDiscard(null)}>Cancel</Button><Button variant="danger" onClick={() => { discardAttempt(discard.id); setDiscard(null); }}>Discard attempt</Button></>}>
-          <p>This removes the attempt from {formatDate(discard.startedAt)} from this device. You can't undo it.</p>
+        <Modal title="Descartar esta tentativa?" onClose={() => setDiscard(null)}
+          footer={<><Button onClick={() => setDiscard(null)}>Cancelar</Button><Button variant="danger" onClick={() => { discardAttempt(discard.id); setDiscard(null); }}>Descartar tentativa</Button></>}>
+          <p>Isso remove deste dispositivo a tentativa de {formatDate(discard.startedAt)}. Não é possível desfazer.</p>
         </Modal>
       )}
     </div>
