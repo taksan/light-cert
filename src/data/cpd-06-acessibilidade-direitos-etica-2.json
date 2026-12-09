@@ -1,0 +1,722 @@
+{
+  "id": "cpd-06-acessibilidade-direitos-etica-2",
+  "title": "Acessibilidade, direitos autorais e ética #2",
+  "description": "Questões sobre acessibilidade na comunicação visual, direitos autorais e uso de imagens, ética profissional e organização de arquivos para designers gráficos do serviço público municipal.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Acessibilidade na comunicação visual",
+    "Direitos autorais e uso de imagens",
+    "Ética, responsabilidade profissional e organização de arquivos"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "De acordo com as WCAG 2.x, qual é a razão de contraste mínima entre texto de tamanho normal e seu fundo para atender ao nível AA?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,5:1"
+        },
+        {
+          "id": "b",
+          "text": "3:1"
+        },
+        {
+          "id": "c",
+          "text": "7:1"
+        },
+        {
+          "id": "d",
+          "text": "2,5:1"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "No nível AA, texto normal exige 4,5:1. A razão 3:1 é o mínimo para texto grande no AA, e 7:1 corresponde ao nível AAA para texto normal."
+    },
+    {
+      "id": "q2",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Nos termos da Lei nº 9.610/1998, os direitos patrimoniais do autor sobre obra em geral perduram por qual prazo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durante a vida do autor e mais setenta anos, contados de 1º de janeiro do ano subsequente ao de seu falecimento"
+        },
+        {
+          "id": "b",
+          "text": "Setenta anos contados da data da primeira publicação da obra, independentemente da vida do autor"
+        },
+        {
+          "id": "c",
+          "text": "Durante a vida do autor e mais cinquenta anos, contados de 1º de janeiro do ano subsequente ao de seu falecimento"
+        },
+        {
+          "id": "d",
+          "text": "Durante a vida do autor e mais setenta anos, contados da data exata em que ocorreu o falecimento, sem a regra do ano subsequente"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A lei fixa vida do autor mais 70 anos, com início em 1º de janeiro do ano seguinte à morte. A alternativa que contaria da data exata do falecimento erra justamente esse marco inicial."
+    },
+    {
+      "id": "q3",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Um gráfico de indicadores de saúde usa apenas verde (meta atingida) e vermelho (meta não atingida) para diferenciar as categorias, sem nenhum outro recurso. Para respeitar o critério de não depender apenas da cor, o designer deve:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trocar o verde e o vermelho por tons mais saturados dos mesmos matizes, ampliando a diferença visual entre eles"
+        },
+        {
+          "id": "b",
+          "text": "Aumentar o tamanho da legenda e posicioná-la ao lado do gráfico, sem alterar a forma de codificar as categorias"
+        },
+        {
+          "id": "c",
+          "text": "Acrescentar rótulos de texto, ícones ou padrões às categorias, mantendo as cores como reforço"
+        },
+        {
+          "id": "d",
+          "text": "Converter o gráfico para escala de cinza, sem acrescentar qualquer outro elemento de diferenciação"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A informação precisa ser transmitida também por texto, forma ou padrão. Tons mais saturados continuam sendo apenas cor, e a escala de cinza sem outro recurso pode até eliminar a distinção."
+    },
+    {
+      "id": "q4",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Conforme a Lei nº 9.610/1998, os direitos morais do autor são:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transferíveis a terceiros mediante cessão total, desde que por contrato escrito"
+        },
+        {
+          "id": "b",
+          "text": "Renunciáveis pelo autor, desde que a renúncia conste de instrumento escrito e remunerado"
+        },
+        {
+          "id": "c",
+          "text": "Inalienáveis e irrenunciáveis"
+        },
+        {
+          "id": "d",
+          "text": "Extintos quando o autor vende o suporte material em que a obra foi fixada"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Os direitos morais (autoria, integridade, nome indicado) não podem ser transferidos nem renunciados. Já os patrimoniais podem ser cedidos por contrato, o que costuma gerar a confusão."
+    },
+    {
+      "id": "q5",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Uma servidora percebe, após a impressão de 5.000 cartazes de campanha de saúde, que o telefone do plantão está errado. A conduta mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Corrigir silenciosamente a versão digital e manter a distribuição do material impresso, pois a maioria acessa pela internet"
+        },
+        {
+          "id": "b",
+          "text": "Distribuir o material impresso e registrar o erro em relatório interno para que não se repita na próxima campanha"
+        },
+        {
+          "id": "c",
+          "text": "Aguardar eventuais reclamações do público antes de reportar o erro, evitando alarme desnecessário"
+        },
+        {
+          "id": "d",
+          "text": "Comunicar imediatamente a chefia, corrigir o arquivo e avaliar o recolhimento ou a substituição do material"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Em material de saúde, o erro pode causar dano e deve ser reportado e sanado com rapidez. Corrigir só o digital deixa o público do impresso com informação errada."
+    },
+    {
+      "id": "q6",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Uma prefeitura pretende recortar e recolorir uma fotografia licenciada sob CC BY-ND para uso em cartaz. A conclusão correta é que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A licença proíbe divulgar versões modificadas, sendo necessária autorização do titular ou outra imagem"
+        },
+        {
+          "id": "b",
+          "text": "A adaptação é permitida, pois a licença BY exige apenas a atribuição de crédito ao autor da fotografia original"
+        },
+        {
+          "id": "c",
+          "text": "A adaptação é permitida, desde que a nova peça seja licenciada sob os mesmos termos da obra original"
+        },
+        {
+          "id": "d",
+          "text": "A adaptação é permitida, pois o elemento ND restringe somente os usos comerciais da imagem por entes privados"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "ND (NoDerivatives) proíbe a distribuição de obras derivadas. Restrição a usos comerciais é o elemento NC, e compartilhamento pela mesma licença é o SA."
+    },
+    {
+      "id": "q7",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Considere as afirmativas sobre a Lei Brasileira de Inclusão (Lei nº 13.146/2015).\n\nI. A LBI é a lei que reconhece a Língua Brasileira de Sinais (Libras) como meio legal de comunicação.\nII. A LBI também é conhecida como Estatuto da Pessoa com Deficiência.\nIII. A LBI se destina a assegurar e promover, em condições de igualdade, o exercício de direitos e liberdades fundamentais da pessoa com deficiência, visando à inclusão social e à cidadania.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "II e III estão corretas. A I é falsa: o reconhecimento legal da Libras foi feito pela Lei nº 10.436/2002, e não pela LBI."
+    },
+    {
+      "id": "q8",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "O designer percebe que um colega apresentou como criação própria uma ilustração com elementos característicos de obra de outro autor, alterando apenas as cores. Essa situação caracteriza:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inspiração legítima, pois a mudança de cores já cria obra distinta e dispensa qualquer menção"
+        },
+        {
+          "id": "b",
+          "text": "Uso de referência, pois o colega apenas consultou outra ilustração durante o processo criativo"
+        },
+        {
+          "id": "c",
+          "text": "Plágio, pois reproduz elementos individualizadores de obra alheia sem crédito, apresentando-os como original"
+        },
+        {
+          "id": "d",
+          "text": "Citação lícita, pois qualquer obra pode ser reproduzida parcialmente para fins de estudo"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Referência e inspiração envolvem estudar e reinterpretar, sem copiar o que individualiza a obra. A citação lícita exige finalidade, medida justificada e indicação de autor e fonte."
+    },
+    {
+      "id": "q9",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Assinale a alternativa que NÃO corresponde a uma prática de sustentabilidade em produção gráfica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ampliar a tiragem além da demanda prevista apenas para reduzir o custo unitário de impressão"
+        },
+        {
+          "id": "b",
+          "text": "Especificar papéis reciclados ou com certificação de manejo florestal responsável, quando compatível com o uso"
+        },
+        {
+          "id": "c",
+          "text": "Otimizar o formato e a imposição da peça para reduzir aparas e desperdício de papel e tinta na produção"
+        },
+        {
+          "id": "d",
+          "text": "Avaliar versão digital para peças de curta duração, evitando impressão e descarte precoce desnecessários"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Imprimir mais que o necessário gera excedente descartado, o que contraria a sustentabilidade, mesmo que reduza o custo unitário. As demais práticas diminuem o impacto ambiental."
+    },
+    {
+      "id": "q10",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "A licença royalty-free de um banco de imagens significa, em regra, que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A imagem é gratuita e pode ser usada em qualquer finalidade, sem observar termos de licença"
+        },
+        {
+          "id": "b",
+          "text": "A imagem pode ser usada conforme os termos da licença sem novo pagamento por uso, mas não é necessariamente gratuita"
+        },
+        {
+          "id": "c",
+          "text": "A imagem está em domínio público e pode ser livremente modificada e redistribuída"
+        },
+        {
+          "id": "d",
+          "text": "A imagem é exclusiva do comprador, que passa a ser o único autorizado a usá-la"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Royalty-free indica ausência de royalties por cada uso, após pagamento ou aceite da licença, e restrições de uso ainda podem existir. Não equivale a gratuito, domínio público nem exclusividade."
+    },
+    {
+      "id": "q11",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Qual combinação de cores oferece maior risco de confusão para pessoas com a forma mais comum de daltonismo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Preto e branco com alto contraste de luminosidade"
+        },
+        {
+          "id": "b",
+          "text": "Vermelho e verde com luminosidade semelhante"
+        },
+        {
+          "id": "c",
+          "text": "Azul-escuro e laranja-claro, de luminosidades bem distintas"
+        },
+        {
+          "id": "d",
+          "text": "Roxo-escuro e amarelo-claro"
+        },
+        {
+          "id": "e",
+          "text": "Azul-marinho e branco"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O daltonismo mais frequente é o vermelho-verde, e matizes opostos de mesma luminosidade tornam-se indistinguíveis. Combinações que variam fortemente em luminosidade, como as demais, permanecem distinguíveis."
+    },
+    {
+      "id": "q12",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Em vídeo institucional, para reduzir o risco de crises em pessoas com epilepsia fotossensível, deve-se evitar:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transições do tipo fusão suave entre cenas com duração de um segundo"
+        },
+        {
+          "id": "b",
+          "text": "Mudanças de plano da câmera a cada cinco segundos, em cenas de ação"
+        },
+        {
+          "id": "c",
+          "text": "Animações em movimento lento com duração superior a cinco segundos"
+        },
+        {
+          "id": "d",
+          "text": "Legendas que permanecem na tela por mais de quatro segundos"
+        },
+        {
+          "id": "e",
+          "text": "Elementos ou cenas que pisquem mais de três vezes por segundo"
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "As WCAG limitam a três o número de lampejos por segundo, pois o piscar rápido pode provocar crises. As demais opções não envolvem lampejos rápidos."
+    },
+    {
+      "id": "q13",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Segundo a Lei nº 9.610/1998, para que a citação de passagem de obra alheia não constitua ofensa aos direitos autorais, é necessário que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "O titular tenha sido avisado previamente por escrito, independentemente da extensão do trecho citado e da finalidade da peça"
+        },
+        {
+          "id": "b",
+          "text": "A obra citada esteja em domínio público e a citação não ultrapasse dez por cento do texto original"
+        },
+        {
+          "id": "c",
+          "text": "A peça tenha finalidade institucional, caso em que a indicação do autor fica dispensada"
+        },
+        {
+          "id": "d",
+          "text": "Seja feita na medida justificada para o fim a atingir, indicando-se o nome do autor e a origem da obra"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O art. 46 admite citação para estudo, crítica ou polêmica, na medida justificada e com indicação de autor e origem. Não se exige aviso prévio nem percentual fixo, e a finalidade institucional não dispensa o crédito."
+    },
+    {
+      "id": "q14",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Assinale a alternativa que NÃO é compatível com a conduta ética do designer em peças com dados.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conferir números, datas, nomes e telefones com o setor responsável antes de publicar a peça"
+        },
+        {
+          "id": "b",
+          "text": "Evitar apresentar imagem de arquivo como se fosse o registro real de um fato específico, quando isso induzir o público a erro"
+        },
+        {
+          "id": "c",
+          "text": "Truncar o eixo de um gráfico para fazer a variação parecer maior e favorecer a imagem do órgão, mantendo os números corretos no texto"
+        },
+        {
+          "id": "d",
+          "text": "Dar crédito a fotógrafos, ilustradores e fontes dos dados utilizados na peça"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Distorcer a escala induz o público a leitura enganosa, mesmo com os números corretos escritos. As demais condutas reforçam a veracidade e o reconhecimento da autoria."
+    },
+    {
+      "id": "q15",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Sobre os negócios jurídicos que envolvem direitos autorais, a Lei nº 9.610/1998 estabelece que eles se interpretam:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extensivamente a favor do contratante, que adquire todos os usos possíveis da obra"
+        },
+        {
+          "id": "b",
+          "text": "Restritivamente, de modo que o que não foi expressamente cedido permanece com o autor"
+        },
+        {
+          "id": "c",
+          "text": "De acordo com o costume do mercado, que presume a cessão total, inclusive dos direitos morais"
+        },
+        {
+          "id": "d",
+          "text": "Conforme a vontade presumida das partes, dispensando cláusulas sobre prazo ou finalidade"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O art. 4º determina interpretação restritiva, protegendo o autor. A cessão ampla e presumida contraria essa regra, e os direitos morais não são cedidos."
+    },
+    {
+      "id": "q16",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Em uma pasta compartilhada de projetos gráficos de um órgão público, a gestão de acesso mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conceder permissão de edição a todos os servidores da secretaria, para evitar pedidos de acesso"
+        },
+        {
+          "id": "b",
+          "text": "Conceder a cada pessoa apenas a permissão necessária à sua função, com perfis distintos de leitura e de edição"
+        },
+        {
+          "id": "c",
+          "text": "Compartilhar uma senha única da pasta entre toda a equipe, facilitando a colaboração"
+        },
+        {
+          "id": "d",
+          "text": "Gerar link público de acesso para qualquer pessoa, para agilizar as aprovações com outros setores"
+        },
+        {
+          "id": "e",
+          "text": "Restringir o acesso somente à chefia, sem acesso para o designer que produz os arquivos"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O princípio do menor privilégio reduz o risco de alterações indevidas e vazamentos. Senha compartilhada impede identificar quem fez cada alteração, e acesso público expõe o conteúdo."
+    },
+    {
+      "id": "q17",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Qual recurso atende especificamente pessoas cegas ou com baixa visão, ao narrar em áudio os elementos visuais relevantes de um vídeo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Legendas para surdos e ensurdecidos"
+        },
+        {
+          "id": "b",
+          "text": "Janela com intérprete de Libras"
+        },
+        {
+          "id": "c",
+          "text": "Aumento do contraste do vídeo"
+        },
+        {
+          "id": "d",
+          "text": "Audiodescrição"
+        },
+        {
+          "id": "e",
+          "text": "Redução do volume da trilha de fundo"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A audiodescrição narra o que é visual e não está no áudio original. A legenda e a Libras atendem pessoas surdas ou com deficiência auditiva."
+    },
+    {
+      "id": "q18",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Considere as afirmativas sobre organização de arquivos digitais.\n\nI. O versionamento permite recuperar versões anteriores e identificar qual é a versão aprovada.\nII. Manter o backup apenas no mesmo computador, em outra pasta, atende à regra 3-2-1.\nIII. Cada designer deve nomear livremente as pastas dos projetos, para preservar seu estilo pessoal de trabalho.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Apenas a I está correta. A II é falsa, pois a regra 3-2-1 exige mídias distintas e cópia fora do local. A III é falsa, pois a padronização é o que viabiliza a localização por toda a equipe."
+    },
+    {
+      "id": "q19",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Um banner da prefeitura usa texto de corpo normal em cinza claro sobre fundo branco, e a ferramenta de verificação indica contraste de 2,3:1. A providência correta é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manter o texto, pois 3:1 é o valor exigido para texto normal no nível AA e o resultado está próximo"
+        },
+        {
+          "id": "b",
+          "text": "Aplicar sombra leve ao texto, que compensa a falta de contraste em qualquer tipo de fundo"
+        },
+        {
+          "id": "c",
+          "text": "Manter o texto, pois peças institucionais estão dispensadas do requisito de contraste mínimo"
+        },
+        {
+          "id": "d",
+          "text": "Escurecer a cor do texto até alcançar, no mínimo, 4,5:1 para o nível AA"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Texto normal exige 4,5:1 no AA, e 2,3:1 não atende nem aos 3:1 de texto grande. Sombra não é critério de conformidade e não há dispensa para peças institucionais."
+    },
+    {
+      "id": "q20",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "A respeito da Libras, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "É a versão gestual do português, com a mesma gramática e a mesma ordem das palavras"
+        },
+        {
+          "id": "b",
+          "text": "É uma língua com gramática própria, reconhecida em lei como meio de comunicação de comunidades surdas"
+        },
+        {
+          "id": "c",
+          "text": "É uma linguagem universal, igual em todos os países, o que permite usar o mesmo vídeo em qualquer lugar"
+        },
+        {
+          "id": "d",
+          "text": "Pode ser substituída por legenda em português em qualquer situação, pois todos os surdos dominam a escrita"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A Lei nº 10.436/2002 reconhece a Libras como língua com estrutura própria. Ela não é português sinalizado, não é universal, e a legenda não atende a todos os surdos."
+    },
+    {
+      "id": "q21",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Assinale a alternativa que NÃO corresponde a um direito moral do autor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reivindicar, a qualquer tempo, a autoria da obra, ainda que ela tenha sido cedida a terceiros"
+        },
+        {
+          "id": "b",
+          "text": "Ter seu nome, pseudônimo ou sinal convencional indicado na utilização da obra"
+        },
+        {
+          "id": "c",
+          "text": "Assegurar a integridade da obra, opondo-se a modificações que a prejudiquem"
+        },
+        {
+          "id": "d",
+          "text": "Autorizar ou proibir, com exclusividade, a reprodução e a distribuição econômica da obra"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A exploração econômica é direito patrimonial e pode ser cedida. Autoria, indicação do nome e integridade são direitos morais."
+    },
+    {
+      "id": "q22",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Antes de publicar uma peça com dados de saúde fornecidos por outra secretaria, a conferência adequada inclui:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Checar números, nomes, datas e endereços com o setor responsável, revisar o texto e registrar a aprovação"
+        },
+        {
+          "id": "b",
+          "text": "Apenas a revisão ortográfica feita pelo próprio autor da peça, pois o conteúdo é responsabilidade do solicitante"
+        },
+        {
+          "id": "c",
+          "text": "Apenas a aprovação verbal do gestor, que dispensa nova conferência de dados e de fontes"
+        },
+        {
+          "id": "d",
+          "text": "Apenas a checagem visual do layout, pois erros de conteúdo são corrigidos depois da publicação"
+        },
+        {
+          "id": "e",
+          "text": "A correção de dados que pareçam errados com base em pesquisa na internet, sem consulta ao setor técnico"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O designer responde pela peça, e a conferência dos dados com a área técnica evita erros que podem prejudicar o público. O conteúdo ser do solicitante não afasta a responsabilidade do designer."
+    },
+    {
+      "id": "q23",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Em peça com informações de segurança ao público, a conduta ética em relação às advertências é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduzi-las ao mínimo para não poluir a peça, desde que constem em algum ponto do layout"
+        },
+        {
+          "id": "b",
+          "text": "Mantê-las apenas no site, indicando um link na peça impressa, sem qualquer destaque no material"
+        },
+        {
+          "id": "c",
+          "text": "Omiti-las quando o gestor julgar que prejudicam o apelo visual da peça, mesmo sendo informações de segurança relevantes"
+        },
+        {
+          "id": "d",
+          "text": "Dar-lhes legibilidade e destaque compatíveis com a importância, sem escondê-las em corpo minúsculo"
+        },
+        {
+          "id": "e",
+          "text": "Dar destaque aos benefícios e apresentar as advertências em tom neutro e pequeno"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Informações de saúde e segurança não podem ser ocultadas por recursos gráficos, pois isso induz o público a erro. Constar em algum lugar não basta quando a leitura é inviável."
+    },
+    {
+      "id": "q24",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "A prefeitura contratou um designer externo para criar a identidade visual do município. Para evitar dúvidas sobre os usos da obra, o órgão deve prever:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apenas o pagamento do serviço, pois ele transfere automaticamente ao órgão todos os direitos autorais, inclusive os morais"
+        },
+        {
+          "id": "b",
+          "text": "Contrato escrito com cláusula de cessão ou licença, que especifique extensão, prazo, território e usos permitidos"
+        },
+        {
+          "id": "c",
+          "text": "Apenas troca de e-mails informais, pois a encomenda já presume a cessão de todos os usos possíveis da obra"
+        },
+        {
+          "id": "d",
+          "text": "Nenhuma formalização, pois o contratante é o titular dos direitos desde a contratação, independentemente de contrato"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A cessão de direitos patrimoniais deve ser formalizada por escrito e interpretada restritivamente. O pagamento por si só não transfere todos os usos, e os direitos morais nunca são cedidos."
+    },
+    {
+      "id": "q25",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Em relação a arquivos digitais com fotos de pessoas e termos de autorização de uso de imagem, a prática alinhada à LGPD é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manter indefinidamente os arquivos em pasta com acesso geral à prefeitura, para reaproveitamento futuro das imagens"
+        },
+        {
+          "id": "b",
+          "text": "Apagar os termos de autorização logo após a publicação da peça, mantendo somente as imagens arquivadas"
+        },
+        {
+          "id": "c",
+          "text": "Definir prazo de retenção ligado à finalidade, restringir o acesso e descartar com segurança ao fim da necessidade"
+        },
+        {
+          "id": "d",
+          "text": "Enviar cópias por aplicativos de mensagem pessoais dos servidores, para agilizar a aprovação com os envolvidos"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A LGPD pede finalidade, necessidade, segurança e eliminação ao fim do tratamento. Descartar o termo mantendo a imagem remove a prova da autorização, e guardar sem prazo ou com acesso amplo viola esses princípios."
+    }
+  ]
+}

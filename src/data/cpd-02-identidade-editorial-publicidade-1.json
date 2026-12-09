@@ -1,0 +1,726 @@
+{
+  "id": "cpd-02-identidade-editorial-publicidade-1",
+  "title": "Identidade visual, design editorial e publicitário #1",
+  "description": "Questões sobre criação de marcas e manuais de identidade visual, projeto de peças editoriais impressas e construção de peças publicitárias para órgãos públicos.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Identidade visual",
+    "Design editorial",
+    "Design publicitário"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Identidade visual",
+      "text": "No sentido estrito do termo em design de identidade visual, o que caracteriza um logotipo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Representação gráfica figurativa ou abstrata, sem texto, que identifica a organização por si só."
+        },
+        {
+          "id": "b",
+          "text": "Marca formada apenas pelo nome da organização, grafado com tipografia própria ou adaptada."
+        },
+        {
+          "id": "c",
+          "text": "União de um ícone com o nome da organização em um único bloco, com proporções definidas."
+        },
+        {
+          "id": "d",
+          "text": "Conjunto de normas que regulam o uso da marca em diferentes suportes e mídias."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Logotipo é a marca puramente tipográfica, composta pelo nome. A alternativa A descreve o símbolo, a C descreve o logossímbolo e a D descreve o manual de identidade visual."
+    },
+    {
+      "id": "q2",
+      "domain": "Design publicitário",
+      "text": "Na estrutura clássica de um anúncio impresso, qual é a função principal do headline?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Detalhar as características do produto ou serviço em texto corrido."
+        },
+        {
+          "id": "b",
+          "text": "Informar ao público onde e como contratar ou obter o serviço anunciado."
+        },
+        {
+          "id": "c",
+          "text": "Identificar o anunciante por meio de sua assinatura visual, no rodapé da peça."
+        },
+        {
+          "id": "d",
+          "text": "Sustentar o conceito da campanha por meio da imagem dominante da peça."
+        },
+        {
+          "id": "e",
+          "text": "Captar a atenção e comunicar rapidamente a ideia central da peça."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O headline é a chamada principal, responsável por atrair o leitor e sintetizar a ideia. Detalhar o produto é papel do body copy (A) e convidar a uma ação é papel do call to action (B)."
+    },
+    {
+      "id": "q3",
+      "domain": "Identidade visual",
+      "text": "Uma marca construída com as iniciais do nome da organização, desenhadas de forma integrada em um único conjunto gráfico, é classificada como:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monograma."
+        },
+        {
+          "id": "b",
+          "text": "Logossímbolo."
+        },
+        {
+          "id": "c",
+          "text": "Pictograma."
+        },
+        {
+          "id": "d",
+          "text": "Emblema heráldico."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Monograma é a marca formada por letras (iniciais) integradas graficamente. Logossímbolo reúne símbolo e logotipo; pictograma representa objetos ou ideias por figuras; emblema heráldico remete a brasões."
+    },
+    {
+      "id": "q4",
+      "domain": "Design editorial",
+      "text": "O fólio, em design editorial, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A letra inicial ampliada que abre um texto ou capítulo, em corpo maior."
+        },
+        {
+          "id": "b",
+          "text": "O número da página, que pode vir com o título corrente."
+        },
+        {
+          "id": "c",
+          "text": "O texto curto que acompanha e identifica uma fotografia ou ilustração."
+        },
+        {
+          "id": "d",
+          "text": "O filete que separa colunas ou blocos de texto na página."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Fólio é a numeração de página. A letra inicial ampliada é a capitular (A) e o texto que acompanha a imagem é a legenda (C)."
+    },
+    {
+      "id": "q5",
+      "domain": "Design publicitário",
+      "text": "Uma secretaria municipal vai afixar cartazes de campanha de vacinação em pontos de ônibus, onde são vistos por pedestres em poucos segundos. Qual decisão de layout é a mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mensagem principal curta em corpo grande, com alto contraste, e data e local em destaque secundário."
+        },
+        {
+          "id": "b",
+          "text": "Texto explicativo completo com todos os calendários por faixa etária, em corpo pequeno, para que nenhum dado falte."
+        },
+        {
+          "id": "c",
+          "text": "Fotografia de fundo com texto sobreposto em tom próximo ao da imagem, buscando harmonia estética."
+        },
+        {
+          "id": "d",
+          "text": "Tipografia decorativa condensada, em caixa baixa, para criar personalidade própria à campanha."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Peças vistas rapidamente exigem poucas palavras, escala e contraste, com hierarquia clara. Texto longo e pequeno (B) e baixo contraste (C) comprometem a leitura à distância."
+    },
+    {
+      "id": "q6",
+      "domain": "Identidade visual",
+      "text": "Considere as afirmativas sobre parâmetros técnicos de uma marca:\n\nI. A área de proteção é a região interna do desenho da marca, na qual se admite inserir textos complementares.\nII. A redução máxima indica o menor tamanho em que a marca ainda mantém legibilidade e fidelidade de detalhes.\nIII. A malha construtiva documenta as proporções do desenho, permitindo reproduzi-lo com fidelidade.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A área de proteção é o espaço livre ao redor da marca, onde não devem entrar elementos; por isso a afirmativa I é falsa. II e III descrevem corretamente a redução máxima e a malha construtiva."
+    },
+    {
+      "id": "q7",
+      "domain": "Design editorial",
+      "text": "Em diagramação de textos, a capitular é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "O título de capítulo composto integralmente em caixa-alta e centralizado."
+        },
+        {
+          "id": "b",
+          "text": "A nota explicativa colocada ao pé da página."
+        },
+        {
+          "id": "c",
+          "text": "Letra inicial de um texto, ampliada ou estilizada para marcar o começo."
+        },
+        {
+          "id": "d",
+          "text": "O resumo inserido no início do capítulo para orientar o leitor."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Capitular é a letra inicial destacada. Nota de rodapé e resumo de capítulo são elementos distintos, sem relação com o destaque da letra inicial."
+    },
+    {
+      "id": "q8",
+      "domain": "Design publicitário",
+      "text": "Em publicidade, o call to action (CTA) é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A frase de efeito que sintetiza a personalidade da marca e se repete em várias campanhas."
+        },
+        {
+          "id": "b",
+          "text": "A imagem principal da peça, escolhida para provocar impacto visual."
+        },
+        {
+          "id": "c",
+          "text": "O texto que desenvolve os argumentos e os atributos do produto ou serviço."
+        },
+        {
+          "id": "d",
+          "text": "Chamada que convida o público a realizar uma ação específica, como se inscrever, ligar ou acessar um endereço."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O CTA indica o passo seguinte que se espera do público. A alternativa A descreve o slogan e a C descreve o body copy."
+    },
+    {
+      "id": "q9",
+      "domain": "Identidade visual",
+      "text": "A prefeitura criou uma logomarca para a comunicação da nova gestão e há a proposta de substituí-la pelo brasão oficial do município em todos os documentos. Qual é a orientação mais adequada do ponto de vista do design de identidade?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aposentar o brasão e adotar a logomarca em todos os documentos, pois ela é mais moderna e tem hierarquia superior."
+        },
+        {
+          "id": "b",
+          "text": "Manter o brasão como símbolo oficial, regido por norma própria, e a logomarca como assinatura de comunicação."
+        },
+        {
+          "id": "c",
+          "text": "Redesenhar o brasão com traços simplificados para que ele assuma o papel da logomarca da gestão."
+        },
+        {
+          "id": "d",
+          "text": "Fundir brasão e logomarca em um desenho único e padronizar esse conjunto em qualquer tipo de documento."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O brasão é símbolo oficial, normalmente definido em legislação e usado em atos e documentos oficiais, enquanto a logomarca é uma ferramenta de comunicação. Alterar ou substituir o brasão por decisão de design (A, C, D) desrespeita seu caráter oficial."
+    },
+    {
+      "id": "q10",
+      "domain": "Design editorial",
+      "text": "Considere as afirmativas sobre grid e hierarquia em projetos editoriais:\n\nI. O grid de colunas auxilia no alinhamento e no ritmo entre as páginas de uma publicação.\nII. A hierarquia tipográfica, com níveis distintos para títulos, subtítulos, texto e legendas, orienta o fluxo de leitura.\nIII. Em publicações baseadas em grid, as imagens não podem ocupar mais de uma coluna.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "I e II estão corretas. A III é falsa, pois o grid serve de referência e imagens podem ocupar várias colunas ou módulos, o que inclusive cria variação de ritmo."
+    },
+    {
+      "id": "q11",
+      "domain": "Design editorial",
+      "text": "Em um folder de três painéis, a dobra em que os painéis são dobrados em sentidos alternados, formando um 'Z' quando visto de lado, é chamada de dobra:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Em janela, na qual os dois painéis laterais se dobram para o centro."
+        },
+        {
+          "id": "b",
+          "text": "Em carta, na qual um painel é dobrado sobre o outro, no mesmo sentido."
+        },
+        {
+          "id": "c",
+          "text": "Cruzada, na qual a folha é dobrada em direções perpendiculares."
+        },
+        {
+          "id": "d",
+          "text": "Sanfona, na qual as dobras se alternam em sentidos opostos."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A dobra sanfona (em Z) alterna os sentidos das dobras. Na dobra em carta os painéis são dobrados sucessivamente para dentro, no mesmo sentido, e na dobra em janela os painéis laterais se encontram no centro."
+    },
+    {
+      "id": "q12",
+      "domain": "Design publicitário",
+      "text": "Considere as afirmativas sobre conceito criativo:\n\nI. É a ideia central que orienta e une os elementos de uma campanha.\nII. Deve ser definido prioritariamente pelo gosto estético do designer, independentemente do público.\nIII. Favorece a unidade entre peças de uma mesma campanha em diferentes mídias.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O conceito é uma ideia unificadora e deve partir de objetivo e público, não de preferência pessoal. Por isso a afirmativa II é falsa."
+    },
+    {
+      "id": "q13",
+      "domain": "Identidade visual",
+      "text": "A logomarca de uma secretaria, desenvolvida em cores sobre fundo claro, será aplicada em um banner de fundo azul-escuro. Qual é a melhor decisão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manter a versão colorida e aplicar contorno branco espesso para criar separação do fundo."
+        },
+        {
+          "id": "b",
+          "text": "Usar a versão para fundo escuro prevista no manual, como a negativa ou com cores adaptadas."
+        },
+        {
+          "id": "c",
+          "text": "Inverter automaticamente todas as cores da marca no programa de edição."
+        },
+        {
+          "id": "d",
+          "text": "Reduzir a opacidade da marca para que ela se integre ao fundo do banner."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Manuais costumam prever versões para fundos escuros, preservando legibilidade e identidade. Inverter cores ou alterar opacidade (C e D) descaracteriza a marca, e contornos improvisados (A) não são normatizados."
+    },
+    {
+      "id": "q14",
+      "domain": "Design editorial",
+      "text": "Sobre formatos de papel das séries A e B, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cada formato da série B é menor que o formato da série A de mesmo número."
+        },
+        {
+          "id": "b",
+          "text": "O formato A4 mede 210 x 297 mm."
+        },
+        {
+          "id": "c",
+          "text": "Ao cortar uma folha A3 ao meio, pelo lado maior, obtêm-se duas folhas A4."
+        },
+        {
+          "id": "d",
+          "text": "A série A mantém a mesma proporção entre os lados a cada redução ou dobra ao meio."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Os formatos da série B são intermediários entre os da série A; por exemplo, o B5 é maior que o A5. As demais alternativas descrevem corretamente a lógica da série A."
+    },
+    {
+      "id": "q15",
+      "domain": "Design publicitário",
+      "text": "Qual característica é típica de peças de mídia exterior, como os outdoors?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Textos longos e detalhados, pois o público dispõe de tempo para a leitura."
+        },
+        {
+          "id": "b",
+          "text": "Código QR com informações detalhadas como elemento central da peça."
+        },
+        {
+          "id": "c",
+          "text": "Mensagem concisa, com poucas palavras, lida em segundos por um público em movimento."
+        },
+        {
+          "id": "d",
+          "text": "Fotografias compostas por muitos elementos pequenos, valorizando o detalhe."
+        },
+        {
+          "id": "e",
+          "text": "Leitura sequencial por páginas, como em revistas."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A mídia exterior é vista rapidamente e a distância, exigindo síntese e impacto. Textos longos (A) e muitos detalhes pequenos (D) são ineficazes nesse contexto."
+    },
+    {
+      "id": "q16",
+      "domain": "Identidade visual",
+      "text": "Em um manual de identidade visual, a malha construtiva da marca é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "O quadro com as cores institucionais e seus códigos de reprodução."
+        },
+        {
+          "id": "b",
+          "text": "A textura gráfica utilizada como fundo nas peças institucionais."
+        },
+        {
+          "id": "c",
+          "text": "Grade geométrica que documenta as proporções e a construção do desenho da marca."
+        },
+        {
+          "id": "d",
+          "text": "O espaço mínimo livre ao redor da marca, no qual nada deve ser inserido."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A malha construtiva registra as proporções do desenho para reprodução fiel. A alternativa D descreve a área de proteção."
+    },
+    {
+      "id": "q17",
+      "domain": "Design editorial",
+      "text": "Em artes gráficas, a sangria é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extensão de imagens ou cores além da linha de corte, que evita filetes brancos após o refile."
+        },
+        {
+          "id": "b",
+          "text": "Margem de segurança interna, na qual não se deve posicionar nenhum texto importante."
+        },
+        {
+          "id": "c",
+          "text": "O espaço entre duas colunas de texto."
+        },
+        {
+          "id": "d",
+          "text": "O recuo da primeira linha de um parágrafo em relação à margem."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A sangria é o excedente de arte além do corte. A margem de segurança (B) é outro conceito, ligado ao posicionamento de textos, e a alternativa D descreve o recuo de parágrafo."
+    },
+    {
+      "id": "q18",
+      "domain": "Design publicitário",
+      "text": "Uma secretaria quer publicar um anúncio de meia página em jornal para divulgar inscrições em um curso gratuito, com prazo, local e documentos exigidos. Qual estrutura de peça atende melhor à lógica AIDA?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brasão em grande formato no topo, texto corrido com todas as regras do curso e fechamento sem chamada específica."
+        },
+        {
+          "id": "b",
+          "text": "Lista de documentos exigidos em destaque e benefício do curso relegado ao rodapé, em corpo pequeno."
+        },
+        {
+          "id": "c",
+          "text": "Headline com o benefício, informações organizadas e CTA com prazo e canal de inscrição, seguido da assinatura."
+        },
+        {
+          "id": "d",
+          "text": "Somente imagem de impacto, sem texto, remetendo as informações a uma consulta posterior ao órgão."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A estrutura com headline, informação organizada e CTA percorre atenção, interesse, desejo e ação. As demais invertem a hierarquia ou omitem a chamada para ação."
+    },
+    {
+      "id": "q19",
+      "domain": "Design editorial",
+      "text": "Uma cartilha em A4 foi diagramada com texto corrido em coluna única, ocupando toda a largura útil da página, e leitores relatam cansaço na leitura. Qual é a melhor decisão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduzir a medida da linha com duas colunas e revisar corpo e entrelinha."
+        },
+        {
+          "id": "b",
+          "text": "Aumentar o corpo do texto e manter uma única coluna, para compensar a linha longa."
+        },
+        {
+          "id": "c",
+          "text": "Reduzir as margens para que a linha fique ainda mais longa e o texto ocupe menos páginas."
+        },
+        {
+          "id": "d",
+          "text": "Compor o texto em caixa-alta para melhorar a velocidade de leitura."
+        },
+        {
+          "id": "e",
+          "text": "Eliminar a entrelinha para que o bloco de texto fique mais compacto."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Linhas muito longas dificultam a leitura, e o uso de colunas encurta a medida a um comprimento confortável. Caixa-alta contínua (D) e entrelinha reduzida (E) tendem a piorar a legibilidade."
+    },
+    {
+      "id": "q20",
+      "domain": "Identidade visual",
+      "text": "Considere as afirmativas sobre versões de uma marca:\n\nI. Versões vertical e horizontal são desnecessárias, pois a marca deve ter uma única forma de uso.\nII. A versão monocromática é útil em impressões a uma cor, carimbos e gravações.\nIII. A existência de versões autoriza redesenhar livremente as proporções da marca em cada aplicação.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Apenas a II está correta. Versões alternativas existem justamente para atender formatos e técnicas diferentes (I é falsa), mas são previstas no manual e não permitem alterar proporções livremente (III é falsa)."
+    },
+    {
+      "id": "q21",
+      "domain": "Identidade visual",
+      "text": "A marca de uma secretaria será gravada em canetas de brinde, em área de 15 mm de largura, e a versão completa, com descritor em texto miúdo, ficaria ilegível. Qual é a melhor decisão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduzir proporcionalmente a versão completa até que ela caiba na área disponível."
+        },
+        {
+          "id": "b",
+          "text": "Engrossar manualmente os traços da marca para compensar a redução."
+        },
+        {
+          "id": "c",
+          "text": "Substituir a marca da secretaria pelo brasão do município, que é mais simples."
+        },
+        {
+          "id": "d",
+          "text": "Consultar o manual e usar a versão reduzida ou sem descritor, respeitando a redução máxima."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O manual estabelece redução máxima e versões simplificadas para tamanhos pequenos. Reduzir sem critério (A) ou alterar o desenho (B) compromete a marca, e o brasão (C) não substitui a assinatura da secretaria."
+    },
+    {
+      "id": "q22",
+      "domain": "Design editorial",
+      "text": "Considere as afirmativas sobre a estrutura de publicações:\n\nI. O miolo reúne as páginas internas, e a capa envolve e protege o conjunto.\nII. A segunda capa é a face externa posterior da publicação.\nIII. A lombada une a capa à quarta capa e costuma trazer título e autor, nos livros.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A segunda capa é o verso da capa (face interna); a face externa posterior é a quarta capa, logo a II é falsa. I e III estão corretas."
+    },
+    {
+      "id": "q23",
+      "domain": "Identidade visual",
+      "text": "Ao adaptar a marca de uma secretaria para bordado em uniformes, a orientação mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manter todos os detalhes finos e degradês da versão original, pois o bordado reproduz qualquer desenho com fidelidade."
+        },
+        {
+          "id": "b",
+          "text": "Aplicar a marca em tamanho livre, sem se preocupar com a redução máxima, já que o tecido absorve pequenas imperfeições."
+        },
+        {
+          "id": "c",
+          "text": "Usar uma versão simplificada, com poucos detalhes finos e número reduzido de cores, respeitando o tamanho mínimo."
+        },
+        {
+          "id": "d",
+          "text": "Substituir as cores institucionais por cores à escolha do fornecedor para facilitar a produção."
+        },
+        {
+          "id": "e",
+          "text": "Dispensar a marca nos uniformes, pois a identidade visual aplica-se somente à papelaria."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Técnicas têxteis, como o bordado, limitam detalhes, degradês e número de cores, por isso a marca deve ser adaptada conforme o manual. Degradês e detalhes finos (A) e tamanhos ilegíveis (B) comprometem a reprodução."
+    },
+    {
+      "id": "q24",
+      "domain": "Design publicitário",
+      "text": "Para uma campanha de combate à dengue, a chefia sugere que o outdoor traga o nome e a foto do gestor em destaque. Do ponto de vista do que a Constituição Federal admite na publicidade dos órgãos públicos (art. 37, § 1º), qual é a decisão mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aceitar, pois a presença do gestor no outdoor reforça a transparência e a credibilidade da informação."
+        },
+        {
+          "id": "b",
+          "text": "Aceitar, desde que o nome do gestor apareça em tamanho menor que o da logomarca."
+        },
+        {
+          "id": "c",
+          "text": "Aceitar, desde que haja autorização escrita do gestor para o uso da imagem."
+        },
+        {
+          "id": "d",
+          "text": "Priorizar o caráter informativo e de orientação social, sem nome ou imagem de promoção pessoal."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O art. 37, § 1º, exige que a publicidade oficial tenha caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal. Autorização ou tamanho menor (B, C) não afastam a vedação."
+    },
+    {
+      "id": "q25",
+      "domain": "Design publicitário",
+      "text": "Sobre outdoors e mídia exterior, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mensagens curtas e imagens de impacto são favorecidas pelo tempo reduzido de exposição."
+        },
+        {
+          "id": "b",
+          "text": "O contraste elevado entre texto e fundo auxilia a leitura à distância."
+        },
+        {
+          "id": "c",
+          "text": "A peça deve funcionar quando vista de longe, pois a distância e o ângulo de observação variam."
+        },
+        {
+          "id": "d",
+          "text": "Texto corrido em corpo pequeno com detalhamento dos serviços, pois o público fica parado."
+        },
+        {
+          "id": "e",
+          "text": "O uso de poucas cores e de composição simples tende a facilitar a compreensão."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Na mídia exterior o público está em movimento e dispõe de poucos segundos, então textos pequenos e longos não são lidos. As demais alternativas descrevem práticas recomendadas."
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": "cpd-04-digital-video-2",
+  "title": "Mídias digitais, marketing e vídeo #2",
+  "description": "Questões sobre produção de conteúdo para redes sociais, marketing digital, métricas e noções de vídeo, animação e vinhetas para o cargo de Designer Gráfico.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Conteúdo para internet e redes sociais",
+    "Marketing digital e planejamento de conteúdo",
+    "Métricas digitais",
+    "Vídeo, animação e vinhetas"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Na criação de peças para stories e reels, a chamada «zona segura» refere-se à:",
+      "options": [
+        {
+          "id": "a",
+          "text": "área da peça em que só podem aparecer imagens, sem texto, para que a plataforma não bloqueie nem limite a distribuição da publicação."
+        },
+        {
+          "id": "b",
+          "text": "região do quadro, afastada das bordas, onde textos e elementos essenciais ficam livres da sobreposição pela interface da plataforma."
+        },
+        {
+          "id": "c",
+          "text": "margem de sangria acrescida ao arquivo em todos os lados para evitar que o conteúdo seja cortado no refile após a impressão gráfica."
+        },
+        {
+          "id": "d",
+          "text": "faixa central da imagem reservada exclusivamente para a aplicação da marca d'água ou do logotipo do perfil, sem outros elementos."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A zona segura garante que títulos, rostos e chamadas não sejam sobrepostos por botões, nome de perfil e legendas da interface. A sangria (alternativa C) é um conceito de impressão, e não de interface de tela."
+    },
+    {
+      "id": "q2",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Em edição de vídeo, a taxa de quadros (frame rate) indica:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a quantidade de dados processados por segundo de vídeo, que influencia diretamente o peso final do arquivo."
+        },
+        {
+          "id": "b",
+          "text": "a quantidade de pixels na largura e na altura de cada imagem que compõe o vídeo."
+        },
+        {
+          "id": "c",
+          "text": "a relação entre largura e altura do quadro, como 16:9 ou 9:16."
+        },
+        {
+          "id": "d",
+          "text": "a quantidade de imagens estáticas exibidas a cada segundo, medida em quadros por segundo (fps)."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O frame rate é medido em fps, como 24, 30 ou 60. A alternativa A descreve o bitrate, que também afeta o peso do arquivo, mas não é a taxa de quadros."
+    },
+    {
+      "id": "q3",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Os parâmetros UTM acrescentados ao final de um link servem para:",
+      "options": [
+        {
+          "id": "a",
+          "text": "encurtar o endereço do link, tornando-o mais adequado a legendas e postagens de redes sociais."
+        },
+        {
+          "id": "b",
+          "text": "identificar, nas ferramentas de análise, a origem, o meio e a campanha de onde veio o acesso."
+        },
+        {
+          "id": "c",
+          "text": "definir a imagem e o título exibidos na pré-visualização do link quando ele é compartilhado."
+        },
+        {
+          "id": "d",
+          "text": "garantir melhor posicionamento orgânico da página de destino nos resultados de buscadores."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "UTMs rastreiam de onde vem o tráfego (source, medium, campaign), permitindo comparar canais e peças. Não alteram o aspecto do link nem o SEO, e o encurtamento (A) é feito por outra ferramenta."
+    },
+    {
+      "id": "q4",
+      "domain": "Métricas digitais",
+      "text": "A taxa de engajamento de uma publicação é, em geral, calculada:",
+      "options": [
+        {
+          "id": "a",
+          "text": "dividindo o total de curtidas recebidas pelo número de publicações feitas no período analisado, e multiplicando o resultado por 100."
+        },
+        {
+          "id": "b",
+          "text": "dividindo o número de seguidores do perfil pelo alcance obtido pela publicação, e multiplicando o resultado por 100 para obter o percentual."
+        },
+        {
+          "id": "c",
+          "text": "dividindo o número de cliques no link pelo número de conversões registradas no site, e multiplicando o resultado por 100 para obter o percentual."
+        },
+        {
+          "id": "d",
+          "text": "dividindo o número de impressões pelo total de interações recebidas pela publicação, e multiplicando o resultado por 100 para obter o percentual."
+        },
+        {
+          "id": "e",
+          "text": "dividindo as interações (curtidas, comentários, compartilhamentos) por uma base de referência, como alcance ou seguidores, e multiplicando por 100."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "A taxa de engajamento relaciona interações a uma base (alcance ou seguidores, conforme a metodologia adotada). Inverter a razão, como na alternativa D, não produz uma taxa de engajamento."
+    },
+    {
+      "id": "q5",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Assinale a alternativa INCORRETA sobre a produção de peças gráficas para redes sociais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A identidade visual (cores, tipografia e estilo de imagens) deve ser mantida de forma consistente entre as peças para favorecer o reconhecimento da marca."
+        },
+        {
+          "id": "b",
+          "text": "Textos aplicados sobre imagens exigem contraste adequado e tamanho que permita a leitura em telas pequenas."
+        },
+        {
+          "id": "c",
+          "text": "As peças devem ser pensadas considerando que grande parte do público as visualiza em dispositivos móveis."
+        },
+        {
+          "id": "d",
+          "text": "Recomenda-se exportar sempre no maior peso de arquivo possível, pois as plataformas não recomprimem as imagens enviadas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "As plataformas geralmente recomprimem imagens e vídeos; por isso, convém exportar no formato e nas dimensões recomendados, sem arquivos desnecessariamente pesados. As demais afirmações estão corretas."
+    },
+    {
+      "id": "q6",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "No funil de marketing, conteúdos educativos e abrangentes, voltados a pessoas que ainda não conhecem a marca nem reconhecem plenamente o problema, pertencem a qual etapa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Topo do funil (descoberta)."
+        },
+        {
+          "id": "b",
+          "text": "Meio do funil (consideração)."
+        },
+        {
+          "id": "c",
+          "text": "Fundo do funil (decisão)."
+        },
+        {
+          "id": "d",
+          "text": "Pós-venda (fidelização)."
+        },
+        {
+          "id": "e",
+          "text": "Retenção de clientes ativos."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O topo do funil atrai e educa públicos amplos. O meio (B) é voltado a quem já compara soluções, e o fundo (C) a quem está pronto para decidir."
+    },
+    {
+      "id": "q7",
+      "domain": "Métricas digitais",
+      "text": "Qual dos itens abaixo é um exemplo típico de métrica de vaidade quando analisado isoladamente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A taxa de conversão de uma campanha de inscrições, medida por link com parâmetros de rastreamento."
+        },
+        {
+          "id": "b",
+          "text": "O custo por lead obtido em uma campanha paga, comparado ao orçamento previsto."
+        },
+        {
+          "id": "c",
+          "text": "O número total de seguidores do perfil, sem relação com alcance, engajamento ou resultados."
+        },
+        {
+          "id": "d",
+          "text": "A taxa de cliques no botão de chamada para ação de uma peça específica."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Métricas de vaidade parecem impressionantes, mas não indicam, por si, resultados nem apoiam decisões. As demais estão ligadas a ações e objetivos concretos (métricas de ação)."
+    },
+    {
+      "id": "q8",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Para peças destinadas exclusivamente à exibição em telas, o tamanho da imagem é definido principalmente por:",
+      "options": [
+        {
+          "id": "a",
+          "text": "quantidade de pixels em largura e altura, compatível com o espaço em que a imagem será exibida."
+        },
+        {
+          "id": "b",
+          "text": "valor de dpi gravado nos metadados do arquivo, que determina a nitidez final da imagem quando exibida em tela."
+        },
+        {
+          "id": "c",
+          "text": "perfil de cor CMYK aplicado ao documento, que garante maior fidelidade de cores na exibição digital em monitores."
+        },
+        {
+          "id": "d",
+          "text": "tamanho físico em centímetros definido no momento da criação do arquivo, independentemente da quantidade de pixels."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Em telas, o que vale são as dimensões em pixels; o dpi dos metadados não altera a exibição. A alternativa B é uma confusão comum com a lógica da impressão."
+    },
+    {
+      "id": "q9",
+      "domain": "Métricas digitais",
+      "text": "A diferença entre alcance e impressões é que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o alcance conta todas as exibições do conteúdo, e as impressões contam apenas os usuários que interagiram com ele."
+        },
+        {
+          "id": "b",
+          "text": "o alcance conta usuários únicos que viram o conteúdo; as impressões contam o total de exibições, inclusive as repetidas."
+        },
+        {
+          "id": "c",
+          "text": "o alcance considera somente seguidores da conta, e as impressões consideram somente os não seguidores."
+        },
+        {
+          "id": "d",
+          "text": "o alcance mede os cliques no conteúdo, e as impressões medem o tempo médio de visualização do vídeo."
+        },
+        {
+          "id": "e",
+          "text": "as duas métricas são sinônimas e diferem apenas no nome, conforme a rede social que as apresenta aos gestores."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Uma mesma pessoa pode gerar várias impressões, mas conta uma única vez no alcance. Por isso, as impressões costumam ser iguais ou maiores que o alcance."
+    },
+    {
+      "id": "q10",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Um site com layout responsivo é aquele que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "carrega rapidamente, pois todas as imagens foram comprimidas e o código foi otimizado para conexões lentas."
+        },
+        {
+          "id": "b",
+          "text": "dispõe de canal de atendimento que responde às mensagens dos visitantes em tempo real durante o horário comercial."
+        },
+        {
+          "id": "c",
+          "text": "adapta a disposição e o tamanho dos elementos conforme a largura da tela do dispositivo utilizado."
+        },
+        {
+          "id": "d",
+          "text": "mantém dimensões fixas em qualquer dispositivo, exigindo que o usuário use zoom e rolagem lateral nas telas menores."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Responsividade é a capacidade de o layout se ajustar a diferentes telas. Velocidade de carregamento (A) é outro aspecto de desempenho, desejável, mas distinto."
+    },
+    {
+      "id": "q11",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "O calendário editorial de um perfil institucional tem como função principal:",
+      "options": [
+        {
+          "id": "a",
+          "text": "organizar temas, formatos, canais, datas e responsáveis, garantindo regularidade e alinhamento com os objetivos."
+        },
+        {
+          "id": "b",
+          "text": "reunir mensalmente os resultados das publicações, com as métricas e as análises de desempenho de cada rede."
+        },
+        {
+          "id": "c",
+          "text": "listar as hashtags e as palavras-chave autorizadas para uso nas legendas e nos textos das publicações."
+        },
+        {
+          "id": "d",
+          "text": "definir o cronograma de pagamento e o orçamento das campanhas de anúncios veiculadas nas plataformas."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O calendário editorial é uma ferramenta de planejamento da produção e da publicação. A alternativa B descreve o relatório de resultados, que é a etapa de análise."
+    },
+    {
+      "id": "q12",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Uma vinheta de abertura para vídeos institucionais deve, em geral, ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "longa, de modo a explicar toda a missão e os serviços da instituição antes do conteúdo principal."
+        },
+        {
+          "id": "b",
+          "text": "neutra, sem elementos de identidade visual ou sonora, para poder ser usada por qualquer órgão."
+        },
+        {
+          "id": "c",
+          "text": "curta e ritmada, coerente com a identidade visual e com a assinatura sonora da instituição."
+        },
+        {
+          "id": "d",
+          "text": "acompanhada de música comercial popular, que aumenta o reconhecimento do público, independentemente de licença."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Vinhetas são peças curtas que reforçam a identidade, e a assinatura sonora contribui para o reconhecimento. Usar música comercial sem licença (D) viola direitos autorais."
+    },
+    {
+      "id": "q13",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Qual proporção de quadro corresponde ao formato vertical em tela cheia, usado em stories e reels?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9:16."
+        },
+        {
+          "id": "b",
+          "text": "16:9 (horizontal)."
+        },
+        {
+          "id": "c",
+          "text": "1:1 (quadrada)."
+        },
+        {
+          "id": "d",
+          "text": "4:3 (clássica)."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A proporção 9:16 é a vertical de tela cheia em celulares. A 16:9 (B) é a horizontal padrão de TV e de plataformas de vídeo tradicionais, com os mesmos números invertidos."
+    },
+    {
+      "id": "q14",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Em uma peça digital, a chamada para ação (CTA, call to action) tem a função de:",
+      "options": [
+        {
+          "id": "a",
+          "text": "apresentar a história e os valores da marca ao público que a vê pela primeira vez, criando vínculo emocional."
+        },
+        {
+          "id": "b",
+          "text": "indicar de forma clara e visível a ação desejada do público, como se inscrever, acessar ou baixar."
+        },
+        {
+          "id": "c",
+          "text": "medir quantos usuários clicaram no conteúdo em relação ao total de exibições, expresso em percentual."
+        },
+        {
+          "id": "d",
+          "text": "dividir o público em grupos segundo interesses e comportamentos para a veiculação de anúncios segmentados."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O CTA direciona o próximo passo desejado. A alternativa C descreve o CTR, que mede a resposta ao CTA, mas não é o CTA em si."
+    },
+    {
+      "id": "q15",
+      "domain": "Métricas digitais",
+      "text": "Assinale a alternativa INCORRETA sobre métricas e análise em mídias digitais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A retenção em vídeos indica em que pontos da exibição o público tende a abandonar o conteúdo."
+        },
+        {
+          "id": "b",
+          "text": "A taxa de conversão relaciona o número de usuários que realizaram a ação desejada ao total de visitantes da página ou da campanha."
+        },
+        {
+          "id": "c",
+          "text": "Um grande número de seguidores garante que todas as publicações do perfil alcancem todos esses seguidores."
+        },
+        {
+          "id": "d",
+          "text": "O benchmarking compara o desempenho do perfil com o de concorrentes ou com referências do setor."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O alcance orgânico costuma ser apenas uma fração da base de seguidores, pois depende da distribuição feita pela plataforma e do interesse gerado. As demais definições estão corretas."
+    },
+    {
+      "id": "q16",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Considere as afirmativas sobre gestão de crise em redes sociais:\n\nI. A resposta deve ser rápida, transparente e alinhada ao posicionamento da instituição.\nII. Apagar comentários críticos e bloquear usuários é sempre a melhor estratégia para conter a crise.\nIII. Um manual de crise, com porta-vozes e fluxos de aprovação definidos, ajuda a padronizar as respostas.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "I e III descrevem boas práticas. A II é falsa: a remoção indiscriminada de críticas costuma agravar a crise e gerar nova repercussão negativa."
+    },
+    {
+      "id": "q17",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "No que diz respeito às legendas em vídeo, as legendas fechadas (closed captions) diferem das abertas porque:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ficam gravadas na própria imagem e não podem ser desativadas, enquanto as abertas dependem do player utilizado."
+        },
+        {
+          "id": "b",
+          "text": "servem apenas para tradução de idiomas estrangeiros, enquanto as abertas servem para acessibilidade de pessoas surdas."
+        },
+        {
+          "id": "c",
+          "text": "podem ser ativadas ou desativadas pelo espectador, enquanto as abertas ficam gravadas na imagem do vídeo."
+        },
+        {
+          "id": "d",
+          "text": "só são exibidas em vídeos sem trilha sonora, enquanto as abertas aparecem em qualquer vídeo, com ou sem áudio."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Legendas abertas são incorporadas à imagem (burned-in); as fechadas são uma faixa separada, que o espectador liga ou desliga. A alternativa A inverte os conceitos."
+    },
+    {
+      "id": "q18",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "O storyboard, no planejamento de um vídeo ou de uma animação, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a representação sequencial, em quadros desenhados, dos planos e das ações, feita antes da produção."
+        },
+        {
+          "id": "b",
+          "text": "o arquivo final renderizado, entregue ao cliente para aprovação antes da publicação do vídeo na rede."
+        },
+        {
+          "id": "c",
+          "text": "o documento textual com as falas e as descrições de cenas, sem indicação visual dos planos."
+        },
+        {
+          "id": "d",
+          "text": "a lista de efeitos e transições aplicados na edição, organizada por minutagem na linha do tempo."
+        },
+        {
+          "id": "e",
+          "text": "a trilha sonora de referência utilizada para marcar o ritmo da montagem e dos cortes."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O storyboard visualiza a narrativa quadro a quadro antes da produção. A alternativa C descreve o roteiro, texto que precede e fundamenta o storyboard."
+    },
+    {
+      "id": "q19",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Qual é uma boa prática para a foto de perfil da conta institucional de um órgão público em redes sociais?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar o logotipo completo, com slogan e texto institucional, para que todas as informações fiquem visíveis ao público."
+        },
+        {
+          "id": "b",
+          "text": "Alternar a imagem a cada nova campanha, para sinalizar ao público que a conta é atualizada com frequência."
+        },
+        {
+          "id": "c",
+          "text": "Usar uma foto de fachada em baixa resolução, pois será exibida em tamanho pequeno e ninguém notará a diferença."
+        },
+        {
+          "id": "d",
+          "text": "Usar o símbolo ou a assinatura da marca, legível em tamanho reduzido, com margem de respiro e pensando no recorte circular."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A imagem de perfil é exibida em tamanho pequeno e frequentemente recortada em círculo; por isso, deve ser simples e centralizada. Textos miúdos (A) ficam ilegíveis e alterar a imagem a cada campanha (B) prejudica o reconhecimento."
+    },
+    {
+      "id": "q20",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Qual alternativa diferencia corretamente tom de voz e linha editorial?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O tom de voz define os temas e os formatos que serão publicados; a linha editorial define o estilo de escrita da marca."
+        },
+        {
+          "id": "b",
+          "text": "O tom de voz é o modo de se expressar da marca; a linha editorial define temas, abordagens, formatos e critérios do que se publica."
+        },
+        {
+          "id": "c",
+          "text": "O tom de voz vale apenas para legendas escritas; a linha editorial vale apenas para imagens e vídeos publicados."
+        },
+        {
+          "id": "d",
+          "text": "São sinônimos e variam apenas conforme a rede social utilizada, não conforme a identidade da instituição."
+        },
+        {
+          "id": "e",
+          "text": "O tom de voz é definido a cada publicação pelo analista; a linha editorial é definida pelos algoritmos das redes sociais."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Tom de voz trata do como se comunica, e linha editorial trata do o quê e do porquê se publica. A alternativa A troca os dois conceitos."
+    },
+    {
+      "id": "q21",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Considere as afirmativas sobre conteúdo para web:\n\nI. Em layouts responsivos, os elementos se reorganizam conforme a largura da tela.\nII. Colocar o texto dentro da imagem dispensa o uso de texto alternativo.\nIII. Uma hierarquia tipográfica clara facilita a leitura rápida em telas pequenas.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "I e III estão corretas. Na II, textos embutidos em imagens não são lidos por leitores de tela, portanto exigem descrição alternativa."
+    },
+    {
+      "id": "q22",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Considere as afirmativas sobre marketing digital:\n\nI. O tráfego pago permite segmentar anúncios por critérios como localização e interesses, conforme as opções oferecidas pela plataforma.\nII. O tráfego orgânico depende exclusivamente do número de seguidores, sem influência da qualidade ou da relevância do conteúdo.\nIII. A gestão de comunidade inclui responder dúvidas e moderar comentários conforme regras previamente divulgadas.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e III estão corretas. A II é falsa: a relevância do conteúdo e o comportamento do público também influenciam o alcance orgânico, não apenas a base de seguidores."
+    },
+    {
+      "id": "q23",
+      "domain": "Métricas digitais",
+      "text": "Considere as afirmativas sobre análise de resultados:\n\nI. O benchmarking compara resultados com referências, como concorrentes ou o histórico da própria conta.\nII. As métricas acompanhadas devem ser escolhidas a partir dos objetivos da comunicação.\nIII. Uma taxa de cliques alta garante, por si só, taxa de conversão alta.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "III, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e II, apenas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "I e II estão corretas. A III é falsa: o usuário pode clicar e não concluir a ação (por exemplo, se a página de destino for inadequada), então CTR alto não garante conversão."
+    },
+    {
+      "id": "q24",
+      "domain": "Métricas digitais",
+      "text": "Qual métrica indica o percentual de visitantes que realizaram a ação desejada, como cadastro ou download, após acessar uma página?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CTR (taxa de cliques)."
+        },
+        {
+          "id": "b",
+          "text": "Taxa de rejeição (bounce rate)."
+        },
+        {
+          "id": "c",
+          "text": "CPM (custo por mil impressões)."
+        },
+        {
+          "id": "d",
+          "text": "Taxa de conversão."
+        },
+        {
+          "id": "e",
+          "text": "Taxa de engajamento."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A taxa de conversão mede a proporção de usuários que concluem a ação-alvo. O CTR (A) mede apenas cliques sobre exibições, etapa anterior à conversão."
+    },
+    {
+      "id": "q25",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Entre os princípios clássicos da animação, aquele que consiste em preparar o espectador para a ação principal por meio de um movimento preliminar curto, geralmente em sentido contrário, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o exagero."
+        },
+        {
+          "id": "b",
+          "text": "o arco."
+        },
+        {
+          "id": "c",
+          "text": "a ação secundária."
+        },
+        {
+          "id": "d",
+          "text": "o squash and stretch (compressão e extensão)."
+        },
+        {
+          "id": "e",
+          "text": "a antecipação."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "A antecipação prepara a ação, como o recuo antes de um salto. O squash and stretch (D) trata da deformação do objeto para transmitir peso e elasticidade."
+    }
+  ]
+}

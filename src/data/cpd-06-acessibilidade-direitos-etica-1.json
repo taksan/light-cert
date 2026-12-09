@@ -1,0 +1,722 @@
+{
+  "id": "cpd-06-acessibilidade-direitos-etica-1",
+  "title": "Acessibilidade, direitos autorais e ética #1",
+  "description": "Questões sobre acessibilidade na comunicação visual, direitos autorais e uso de imagens, ética profissional e organização de arquivos para designers gráficos do serviço público municipal.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Acessibilidade na comunicação visual",
+    "Direitos autorais e uso de imagens",
+    "Ética, responsabilidade profissional e organização de arquivos"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "A estratégia de backup conhecida como regra 3-2-1 recomenda:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Três backups por dia, dois por semana e um por mês, todos armazenados no mesmo servidor"
+        },
+        {
+          "id": "b",
+          "text": "Três servidores na mesma sala, dois com cópia completa e um apenas com arquivos finais"
+        },
+        {
+          "id": "c",
+          "text": "Três versões de cada arquivo, duas em nuvem e uma no computador do designer, todas sincronizadas continuamente"
+        },
+        {
+          "id": "d",
+          "text": "Três cópias dos dados, em dois tipos de mídia diferentes, com uma das cópias mantida fora do local principal"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A regra 3-2-1 combina três cópias, duas mídias distintas e uma cópia externa ao local. Sincronização contínua não é backup completo, pois a exclusão ou corrupção se replica em todas as cópias."
+    },
+    {
+      "id": "q2",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Em campanha educativa de uma prefeitura, é vedado, por caracterizar promoção pessoal, o seguinte elemento:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indicação de horários, endereços e canais de atendimento do serviço divulgado"
+        },
+        {
+          "id": "b",
+          "text": "Nome, foto ou slogan pessoal do gestor em destaque na peça"
+        },
+        {
+          "id": "c",
+          "text": "Uso do brasão e da identidade visual institucional do município, conforme padrão oficial"
+        },
+        {
+          "id": "d",
+          "text": "Texto de caráter informativo e de orientação social, em linguagem acessível ao público"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O art. 37, § 1º, da CF exige que a publicidade tenha caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que promovam autoridades ou servidores. Os demais elementos são compatíveis com esse caráter."
+    },
+    {
+      "id": "q3",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Assinale a alternativa que NÃO corresponde a um dos quatro princípios das WCAG (POUR).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perceptível"
+        },
+        {
+          "id": "b",
+          "text": "Operável"
+        },
+        {
+          "id": "c",
+          "text": "Compreensível"
+        },
+        {
+          "id": "d",
+          "text": "Robusto"
+        },
+        {
+          "id": "e",
+          "text": "Responsivo"
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "Os princípios das WCAG são Perceptível, Operável, Compreensível e Robusto. Design responsivo é uma técnica útil, mas não é um dos princípios."
+    },
+    {
+      "id": "q4",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Obra cujo prazo de proteção patrimonial já expirou (domínio público) pode ser utilizada:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apenas mediante autorização dos herdeiros do autor, que mantêm o controle sobre usos comerciais"
+        },
+        {
+          "id": "b",
+          "text": "Apenas mediante pagamento de valores ao ECAD, que administra a arrecadação de obras de domínio público"
+        },
+        {
+          "id": "c",
+          "text": "Apenas por entes públicos, pois o domínio público restringe o uso por particulares com fins lucrativos"
+        },
+        {
+          "id": "d",
+          "text": "Sem autorização e sem pagamento, respeitados os direitos morais de autoria e de integridade da obra"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Com o fim do prazo, cessa a exclusividade patrimonial e o uso é livre. Os direitos morais, porém, continuam a exigir crédito ao autor e respeito à integridade da obra."
+    },
+    {
+      "id": "q5",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Na produção de uma peça com texto alternativo, a descrição mais adequada para imagem informativa é aquela que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transmite de forma concisa a informação ou a função da imagem naquele contexto"
+        },
+        {
+          "id": "b",
+          "text": "Reproduz o nome do arquivo da imagem, como IMG_2043.jpg, para facilitar a localização"
+        },
+        {
+          "id": "c",
+          "text": "Reúne o maior número possível de palavras-chave, para otimizar a busca em mecanismos de pesquisa"
+        },
+        {
+          "id": "d",
+          "text": "É omitida quando a imagem já contém texto, pois o leitor de tela consegue lê-lo"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O texto alternativo deve comunicar o equivalente da imagem no contexto. Leitores de tela não leem texto embutido em imagem, e o nome do arquivo ou palavras-chave não cumprem essa função."
+    },
+    {
+      "id": "q6",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Considere as afirmativas sobre acessibilidade em peças visuais.\n\nI. Texto com 18 pontos (ou 14 pontos em negrito) ou mais é considerado texto grande nas WCAG, para o qual o nível AA exige contraste mínimo de 3:1.\nII. Imagens meramente decorativas devem receber texto alternativo longo e detalhado, para que o leitor de tela as descreva.\nIII. O indicador de foco do teclado deve permanecer visível durante a navegação.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e III estão corretas. A II é falsa: imagens decorativas devem ter alternativa vazia (alt=\"\"), para serem ignoradas pelo leitor de tela, e descrevê-las apenas gera ruído."
+    },
+    {
+      "id": "q7",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Qual dos nomes de arquivo a seguir segue melhor uma convenção de nomenclatura padronizada e com versionamento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "campanha dengue cartaz A3 versão final revisada pelo chefe (cópia) (2).pdf"
+        },
+        {
+          "id": "b",
+          "text": "2026-03_dengue_cartaz-A3_v02.pdf"
+        },
+        {
+          "id": "c",
+          "text": "cartaz_final_agora_vai_certeza_que_é_esse_ultimo_versao_nova.pdf"
+        },
+        {
+          "id": "d",
+          "text": "IMG_0043_revisado_joao_novo_atualizado_corrigido_final.pdf"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Um padrão estável (data, projeto, peça, versão) permite ordenar e localizar arquivos. Termos como \"final\", \"novo\" e \"cópia\" não indicam a ordem das versões e geram confusão."
+    },
+    {
+      "id": "q8",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Sobre a estrutura de títulos em um documento ou página acessível, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Basta aumentar a fonte e aplicar negrito, pois os leitores de tela interpretam a aparência visual do texto"
+        },
+        {
+          "id": "b",
+          "text": "É recomendável pular níveis (do H1 direto ao H4) para obter tamanhos de letra menores nos subtítulos"
+        },
+        {
+          "id": "c",
+          "text": "Os títulos devem receber níveis de título (H1, H2, H3), e não apenas formatação visual"
+        },
+        {
+          "id": "d",
+          "text": "Todos os títulos devem receber o nível H1, para que sejam igualmente anunciados pelo leitor de tela"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A marcação semântica permite a navegação por títulos com tecnologia assistiva. Formatação puramente visual não é reconhecida, e os níveis devem seguir hierarquia lógica, sem saltos."
+    },
+    {
+      "id": "q9",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Ao arquivar um projeto gráfico concluído, a prática mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guardar apenas o PDF final, pois o arquivo aberto ocupa espaço de armazenamento e pode ser refeito quando necessário"
+        },
+        {
+          "id": "b",
+          "text": "Guardar apenas o arquivo aberto, mantendo os links apontando para as pastas do computador de quem o criou"
+        },
+        {
+          "id": "c",
+          "text": "Guardar os arquivos no computador pessoal do designer responsável, para facilitar o acesso rápido a qualquer momento"
+        },
+        {
+          "id": "d",
+          "text": "Guardar os arquivos finais e os abertos, com fontes e imagens vinculadas coletadas, em pasta organizada do projeto"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Sem o arquivo aberto, com fontes e links, a peça não pode ser editada no futuro. Links apontando para pastas locais ou armazenamento pessoal quebram quando outro usuário abre o arquivo."
+    },
+    {
+      "id": "q10",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Assinale a alternativa que NÃO corresponde a uma boa prática de legibilidade para texto corrido.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compor parágrafos longos em caixa-alta para dar ênfase ao conteúdo"
+        },
+        {
+          "id": "b",
+          "text": "Alinhar o texto à esquerda, evitando grandes espaços irregulares entre palavras"
+        },
+        {
+          "id": "c",
+          "text": "Usar entrelinha confortável, proporcional ao tamanho da fonte"
+        },
+        {
+          "id": "d",
+          "text": "Escolher fonte com letras bem distinguíveis e sem ornamentos excessivos"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Texto longo em caixa-alta reduz o reconhecimento da forma das palavras e dificulta a leitura. As demais práticas favorecem a leitura, inclusive de pessoas com dislexia ou baixa visão."
+    },
+    {
+      "id": "q11",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Considere as afirmativas sobre cessão e licenciamento de obras.\n\nI. Presume-se que contrato omisso sobre usos cede ao contratante todos os usos possíveis, em qualquer prazo e território.\nII. A cessão dos direitos patrimoniais não implica transferência dos direitos morais, que permanecem com o autor.\nIII. Licença Creative Commons é instrumento pelo qual o titular autoriza antecipadamente certos usos da obra, mantendo a autoria.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "II e III estão corretas. A I é falsa: a interpretação é restritiva, e usos não previstos permanecem reservados ao autor."
+    },
+    {
+      "id": "q12",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "O e-MAG é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "O Modelo de Acessibilidade em Governo Eletrônico, com recomendações para sítios e portais do governo brasileiro"
+        },
+        {
+          "id": "b",
+          "text": "O conjunto de critérios de sucesso do W3C, organizado em níveis A, AA e AAA, para conteúdo web em todo o mundo"
+        },
+        {
+          "id": "c",
+          "text": "A lei que obriga as prefeituras a manter intérprete de Libras em todos os vídeos que publicarem em seus canais oficiais"
+        },
+        {
+          "id": "d",
+          "text": "Um selo de qualidade concedido a sites públicos após auditoria paga por empresa credenciada"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O e-MAG é o modelo brasileiro de acessibilidade para o governo eletrônico, alinhado às WCAG. Os níveis A, AA e AAA pertencem às próprias WCAG, e o e-MAG não é lei nem selo pago."
+    },
+    {
+      "id": "q13",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Não são objeto de proteção como direitos autorais, nos termos da Lei nº 9.610/1998:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os cartazes e peças gráficas criados por servidor público no exercício de suas funções"
+        },
+        {
+          "id": "b",
+          "text": "As fotografias, ainda que tiradas para divulgação de atos e serviços da administração municipal"
+        },
+        {
+          "id": "c",
+          "text": "As traduções e adaptações de obras originais, quando criadas com autorização do titular da obra original"
+        },
+        {
+          "id": "d",
+          "text": "Os textos de leis, decretos, regulamentos e decisões judiciais, além de atos oficiais"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O art. 8º exclui da proteção textos de atos oficiais. Peças criativas, fotografias e obras derivadas são obras protegidas, e o fato de serem criadas por servidor não as exclui desse rol."
+    },
+    {
+      "id": "q14",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Para que uma peça de comunicação pública represente a população de forma inclusiva, o designer deve:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Padronizar modelos jovens e de aparência convencional, para facilitar a identificação do público em geral"
+        },
+        {
+          "id": "b",
+          "text": "Retratar pessoas diversas em gênero, raça, idade e deficiência, em papéis variados, sem estereótipos"
+        },
+        {
+          "id": "c",
+          "text": "Incluir pessoas de grupos minorizados apenas em peças de datas comemorativas específicas, para dar destaque ao tema"
+        },
+        {
+          "id": "d",
+          "text": "Evitar retratar pessoas, adotando apenas ícones neutros em toda a comunicação institucional"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A inclusão exige diversidade real e papéis não estereotipados. Limitar a representação a datas específicas ou ocultar pessoas mantém a exclusão, ainda que de forma indireta."
+    },
+    {
+      "id": "q15",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Um designer encontra, em site, fonte tipográfica marcada como \"gratuita para uso pessoal\" e deseja usá-la em peça institucional da prefeitura. A conduta correta é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar a fonte, pois a prefeitura não tem fins lucrativos e, assim, o uso pessoal não é limitado"
+        },
+        {
+          "id": "b",
+          "text": "Usar a fonte, desde que o texto seja convertido em curvas antes de enviar o arquivo à gráfica"
+        },
+        {
+          "id": "c",
+          "text": "Verificar a licença e, se não cobrir o uso institucional, obter licença adequada ou usar fonte livre"
+        },
+        {
+          "id": "d",
+          "text": "Usar a fonte, desde que o nome dela seja citado nos créditos da peça"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Licença de uso pessoal normalmente não cobre uso institucional ou comercial. Converter em curvas ou citar o nome não substitui a licença."
+    },
+    {
+      "id": "q16",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Assinale a alternativa que NÃO apresenta uma boa prática para a criação de PDF acessível.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Publicar o documento digitalizado como imagem, sem camada de texto, pois o visual é idêntico"
+        },
+        {
+          "id": "b",
+          "text": "Marcar o documento com tags de estrutura para títulos, listas e tabelas, usadas pelos leitores de tela"
+        },
+        {
+          "id": "c",
+          "text": "Definir o idioma principal do documento e um título descritivo nas propriedades do arquivo"
+        },
+        {
+          "id": "d",
+          "text": "Garantir que a ordem de leitura das tags siga a sequência lógica do conteúdo"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "PDF só com imagem não pode ser lido por leitores de tela, apesar de parecer igual na tela. As demais práticas permitem que as tecnologias assistivas interpretem corretamente o conteúdo."
+    },
+    {
+      "id": "q17",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Considere as afirmativas sobre a Lei Geral de Proteção de Dados (LGPD) e imagens de pessoas.\n\nI. A imagem de pessoa identificada ou identificável é dado pessoal.\nII. O consentimento é uma das bases legais para o tratamento de dados pessoais, mas não a única.\nIII. A LGPD também se aplica ao tratamento de dados pessoais realizado pelo poder público, com regras próprias.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "As três afirmativas estão corretas. A LGPD alcança a imagem de pessoa identificável, admite outras bases legais além do consentimento e abrange o poder público."
+    },
+    {
+      "id": "q18",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Em relação a cuidados no uso de inteligência artificial generativa em peças institucionais, é prudente:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Considerar a imagem gerada como de domínio público, usando-a sem qualquer análise adicional"
+        },
+        {
+          "id": "b",
+          "text": "Inserir dados pessoais de cidadãos nos comandos, pois o processamento é anônimo"
+        },
+        {
+          "id": "c",
+          "text": "Conferir os termos da ferramenta e o risco de semelhança com obras protegidas, revisando o resultado"
+        },
+        {
+          "id": "d",
+          "text": "Gerar rostos de pessoas reais conhecidas, por se tratar de criação artificial e não de fotografia"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O uso exige análise de licença, risco de semelhança, revisão humana e proteção de dados. Gerar rostos de pessoas reais ou inserir dados pessoais pode violar direito de imagem e LGPD."
+    },
+    {
+      "id": "q19",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Uma designer da prefeitura usa a impressora e o papel do órgão para imprimir convites do aniversário de seu filho. A conduta é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Admissível, se o gasto for irrisório e ela repuser o papel e a tinta utilizados, sem prejuízo ao órgão"
+        },
+        {
+          "id": "b",
+          "text": "Admissível, se ocorrer fora do horário de expediente do órgão e sem prejuízo de suas tarefas funcionais"
+        },
+        {
+          "id": "c",
+          "text": "Incompatível com o dever de zelar pelo patrimônio público, ainda que o custo seja pequeno"
+        },
+        {
+          "id": "d",
+          "text": "Admissível, se houver autorização verbal de um colega da equipe"
+        },
+        {
+          "id": "e",
+          "text": "Admissível, pois a impressora é de uso comum da equipe do setor"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bens públicos destinam-se ao interesse público, e a utilização para fim particular fere a moralidade, independentemente do valor ou do horário. Só a autoridade competente poderia autorizar usos excepcionais, e não um colega."
+    },
+    {
+      "id": "q20",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Qual estrutura de pastas é mais funcional para projetos gráficos de um órgão público?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hierarquia por ano, projeto e fase (briefing, abertos, finais e aprovados), com padrão documentado"
+        },
+        {
+          "id": "b",
+          "text": "Uma única pasta de trabalhos com todos os arquivos misturados, localizados por meio da busca do sistema"
+        },
+        {
+          "id": "c",
+          "text": "Pastas pessoais de cada designer, cada uma organizada segundo seu critério próprio"
+        },
+        {
+          "id": "d",
+          "text": "Pastas por tipo de arquivo, reunindo todos os PDFs, todos os PSDs e todas as imagens de todos os projetos"
+        },
+        {
+          "id": "e",
+          "text": "Pastas nomeadas apenas com o nome do solicitante e a data de entrega, sem subdivisão"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Uma estrutura previsível e documentada facilita localizar, auditar e arquivar. Separar por tipo de arquivo desvincula os arquivos do projeto a que pertencem."
+    },
+    {
+      "id": "q21",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Em um site ou documento, o foco visível do teclado e a ordem de leitura devem:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seguir sequência lógica, coerente com a ordem visual, mantendo o elemento focado identificável"
+        },
+        {
+          "id": "b",
+          "text": "Ser definidos somente pela posição visual dos elementos, independentemente da estrutura do código"
+        },
+        {
+          "id": "c",
+          "text": "Ocultar o contorno de foco por motivos estéticos, desde que o botão mude de cor ao passar o mouse"
+        },
+        {
+          "id": "d",
+          "text": "Seguir ordem de tabulação aleatória, desde que todas as funções possam ser usadas com o mouse"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Usuários de teclado precisam ver onde estão e navegar em ordem lógica. Mudar a cor com o mouse não ajuda quem não usa mouse."
+    },
+    {
+      "id": "q22",
+      "domain": "Acessibilidade na comunicação visual",
+      "text": "Considere as afirmativas sobre linguagem e conformidade.\n\nI. Linguagem simples, com palavras diretas e frases curtas, contribui para a acessibilidade cognitiva.\nII. O princípio Operável das WCAG trata de o conteúdo ser compreendido sem dificuldade pelo usuário.\nIII. O contraste de 7:1 é o requisito do nível AAA para texto de tamanho normal.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "I e III estão corretas. A II é falsa: a compreensão do conteúdo é o princípio Compreensível, e o Operável trata de interação com teclado, tempo e navegação."
+    },
+    {
+      "id": "q23",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "A prefeitura baixou de banco gratuito uma foto com pessoa reconhecível para usar em campanha. Além da licença do banco, o cuidado necessário é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nenhum, pois a gratuidade da licença significa que todos os direitos, inclusive o de imagem, foram liberados"
+        },
+        {
+          "id": "b",
+          "text": "Verificar a autorização da pessoa retratada para esse uso, pois a licença da foto não cobre o direito de imagem"
+        },
+        {
+          "id": "c",
+          "text": "Citar o banco de imagens no rodapé da peça, o que sana pendências de direito de imagem da pessoa fotografada"
+        },
+        {
+          "id": "d",
+          "text": "Desfocar levemente o fundo e reduzir a resolução da fotografia, o que descaracteriza a identificação da pessoa"
+        },
+        {
+          "id": "e",
+          "text": "Nenhum, por se tratar de banco internacional, cujas imagens seguem regras próprias de direito de imagem"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A licença trata do direito autoral do fotógrafo, mas a imagem da pessoa é protegida pelo art. 5º, X, da CF e exige autorização. Crédito ao banco ou desfoque do fundo não substituem essa autorização."
+    },
+    {
+      "id": "q24",
+      "domain": "Ética, responsabilidade profissional e organização de arquivos",
+      "text": "Considere as afirmativas sobre a ética do servidor e do designer.\n\nI. O uso de computadores e programas licenciados da prefeitura para serviços particulares é admitido quando fora do horário de expediente.\nII. O designer deve manter sigilo sobre peças e informações internas ainda não divulgadas, até a publicação oficial.\nIII. Ao perceber conflito de interesses, como parente sócio de fornecedor em disputa, o servidor deve comunicá-lo e abster-se de participar da escolha.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "II e III estão corretas. A I é falsa: bens e licenças públicos destinam-se ao interesse público, e o horário de expediente não altera isso."
+    },
+    {
+      "id": "q25",
+      "domain": "Direitos autorais e uso de imagens",
+      "text": "Qual dispositivo da Constituição Federal declara invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurando indenização por sua violação?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Art. 5º, inciso IX, sobre a liberdade de expressão da atividade artística"
+        },
+        {
+          "id": "b",
+          "text": "Art. 5º, inciso XXVII, sobre o direito exclusivo dos autores sobre suas obras"
+        },
+        {
+          "id": "c",
+          "text": "Art. 37, § 1º, sobre o caráter da publicidade dos órgãos públicos"
+        },
+        {
+          "id": "d",
+          "text": "Art. 220, sobre a vedação de restrição à manifestação do pensamento"
+        },
+        {
+          "id": "e",
+          "text": "Art. 5º, inciso X"
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O art. 5º, X, protege a imagem da pessoa retratada. O inciso XXVII trata do direito autoral do criador da obra, e o inciso IX trata da liberdade de expressão."
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": "cpd-03-producao-imagens-2",
+  "title": "Produção gráfica e tratamento de imagens #2",
+  "description": "Questões sobre processos de impressão, cor e resolução, tratamento de imagens digitais e organização de softwares e arquivos de design gráfico.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Produção gráfica",
+    "Sistemas de cor e resolução",
+    "Imagens digitais",
+    "Softwares e arquivos"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Sobre os modelos de cor RGB e CMYK, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o RGB é subtrativo e adequado a impressos, enquanto o CMYK é aditivo e próprio de telas, monitores e projetores de vídeo."
+        },
+        {
+          "id": "b",
+          "text": "ambos são aditivos, diferindo apenas no número de canais usados para compor cada pixel da imagem digital."
+        },
+        {
+          "id": "c",
+          "text": "ambos são subtrativos, e a soma de ciano, magenta e amarelo em máxima intensidade produz o branco puro."
+        },
+        {
+          "id": "d",
+          "text": "o RGB é aditivo, baseado na emissão de luz das telas, enquanto o CMYK é subtrativo, baseado na absorção de luz por tintas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "No RGB a soma das luzes produz branco, e no CMYK a sobreposição de tintas absorve luz e escurece. As alternativas trocam os conceitos de aditivo e subtrativo."
+    },
+    {
+      "id": "q2",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Assinale a alternativa INCORRETA sobre gamut e conversão de cor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gamut é o conjunto de cores que um dispositivo ou espaço de cor consegue reproduzir, representado por um volume no espaço de cor."
+        },
+        {
+          "id": "b",
+          "text": "Verdes e azuis muito saturados em RGB costumam ficar fora do gamut de um processo CMYK convencional."
+        },
+        {
+          "id": "c",
+          "text": "Perfis ICC descrevem como um dispositivo reproduz as cores, permitindo conversões previsíveis entre espaços de cor."
+        },
+        {
+          "id": "d",
+          "text": "A prova de tela (soft proof) simula como as cores serão reproduzidas na condição de saída escolhida."
+        },
+        {
+          "id": "e",
+          "text": "A conversão de RGB para CMYK amplia o gamut da imagem, tornando as cores mais saturadas do que eram no arquivo original."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O gamut do CMYK costuma ser menor que o do RGB em cores saturadas, de modo que a conversão tende a reduzir a saturação, não ampliá-la. As demais afirmativas são verdadeiras."
+    },
+    {
+      "id": "q3",
+      "domain": "Softwares e arquivos",
+      "text": "Uma prefeitura precisa de um logotipo que será aplicado desde um cartão de visita até a fachada de um prédio. Qual categoria de software é mais adequada para criar essa arte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Editor de imagens rasterizadas, como o GIMP, trabalhando em resolução muito alta para cobrir todos os usos previstos."
+        },
+        {
+          "id": "b",
+          "text": "Software de diagramação, como o Scribus, por controlar tipografia e páginas com precisão."
+        },
+        {
+          "id": "c",
+          "text": "Editor de ilustração vetorial, como Inkscape ou Illustrator, que gera arte escalável sem perda de qualidade."
+        },
+        {
+          "id": "d",
+          "text": "Software de apresentações, por permitir exportar os slides em diversos tamanhos."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Logotipos devem ser criados em vetor para serem reproduzidos em qualquer tamanho. Aumentar a resolução de uma imagem rasterizada não a torna escalável de forma ilimitada."
+    },
+    {
+      "id": "q4",
+      "domain": "Softwares e arquivos",
+      "text": "Qual categoria de software é a mais indicada para diagramar uma revista de 48 páginas, com páginas-mestre, estilos de parágrafo e textos encadeados entre colunas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Editor de imagens rasterizadas, como Photoshop ou GIMP, que organiza as páginas por meio de camadas."
+        },
+        {
+          "id": "b",
+          "text": "Software de ilustração vetorial, como Illustrator, CorelDRAW ou Inkscape, que gerencia estilos e textos encadeados em muitas páginas."
+        },
+        {
+          "id": "c",
+          "text": "Software de diagramação, como InDesign, Scribus ou Affinity Publisher, voltado a publicações com muitas páginas e estilos."
+        },
+        {
+          "id": "d",
+          "text": "Software de edição de texto simples, como um bloco de notas, que aplica estilos e exporta para PDF."
+        },
+        {
+          "id": "e",
+          "text": "Visualizador de PDF, que permite reorganizar, numerar páginas e exportar para impressão."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Páginas-mestre, estilos e textos encadeados são recursos típicos de diagramação. Ilustradores vetoriais têm foco em desenhos e trabalham melhor com poucas páginas."
+    },
+    {
+      "id": "q5",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Uma fotografia será impressa em A4 (210 x 297 mm) em offset, em papel couché, com resolução de 300 ppi. Qual é, aproximadamente, a dimensão mínima da imagem em pixels?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2480 x 3508 px."
+        },
+        {
+          "id": "b",
+          "text": "1240 x 1754 px."
+        },
+        {
+          "id": "c",
+          "text": "595 x 842 px."
+        },
+        {
+          "id": "d",
+          "text": "4961 x 7016 px."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A4 mede cerca de 8,27 x 11,69 polegadas, e multiplicando por 300 obtêm-se 2480 x 3508 px. 1240 x 1754 corresponde a 150 ppi e 595 x 842 a 72 ppi."
+    },
+    {
+      "id": "q6",
+      "domain": "Imagens digitais",
+      "text": "O formato SVG caracteriza-se por:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ser um formato vetorial baseado em XML, escalável sem perda de qualidade e amplamente utilizado na web."
+        },
+        {
+          "id": "b",
+          "text": "ser um formato rasterizado com compressão com perdas, criado para armazenar fotografias com milhões de cores."
+        },
+        {
+          "id": "c",
+          "text": "ser um formato rasterizado limitado a 256 cores, que permite pequenas animações em páginas da web."
+        },
+        {
+          "id": "d",
+          "text": "ser um formato proprietário que armazena camadas e máscaras editáveis de um software de edição de imagens."
+        },
+        {
+          "id": "e",
+          "text": "ser um formato destinado exclusivamente à impressão offset, com separação de cores em CMYK."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "SVG é um formato vetorial aberto, descrito em XML. Fotografias com perdas correspondem ao JPG, e a paleta de 256 cores com animação ao GIF."
+    },
+    {
+      "id": "q7",
+      "domain": "Softwares e arquivos",
+      "text": "Qual dos nomes de arquivo abaixo segue a melhor prática de nomenclatura para arquivos compartilhados em equipe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cartaz_dengue_A3_v03_20260310.pdf"
+        },
+        {
+          "id": "b",
+          "text": "Cartaz Dengue - versão FINAL (agora vai!).pdf"
+        },
+        {
+          "id": "c",
+          "text": "cartaz dengue final2 revisado Maria ok.pdf"
+        },
+        {
+          "id": "d",
+          "text": "arte1_novo_copia.pdf"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Bons nomes são descritivos, sem espaços, acentos ou símbolos, e trazem versão e data em padrão fixo. Termos como \"final\", \"novo\" ou \"cópia\" não permitem saber qual é a versão correta."
+    },
+    {
+      "id": "q8",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Em artes gráficas, a unidade lpi (lines per inch) expressa:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o número de pixels por polegada contidos em uma imagem digital, definindo seu tamanho de impressão final."
+        },
+        {
+          "id": "b",
+          "text": "a quantidade de pontos de tinta que um equipamento é capaz de depositar por polegada de papel."
+        },
+        {
+          "id": "c",
+          "text": "a frequência da retícula, isto é, o número de linhas de pontos de meio-tom por polegada na impressão."
+        },
+        {
+          "id": "d",
+          "text": "o número de linhas de varredura por polegada que um monitor consegue exibir na vertical."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Lpi mede a retícula usada na impressão. Pixels por polegada é ppi, e pontos depositados por polegada é dpi."
+    },
+    {
+      "id": "q9",
+      "domain": "Produção gráfica",
+      "text": "Quanto aos acabamentos gráficos, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O verniz UV localizado cria áreas brilhantes ou foscas em pontos específicos da peça, realçando elementos como logotipos e títulos, em contraste com as demais áreas."
+        },
+        {
+          "id": "b",
+          "text": "O hot stamping consiste na aplicação de verniz fosco em máquina offset, sem uso de calor ou pressão, para proteger toda a superfície da folha."
+        },
+        {
+          "id": "c",
+          "text": "A laminação recobre o impresso com um filme plástico, conferindo proteção contra desgaste e umidade, em acabamento fosco ou brilhante."
+        },
+        {
+          "id": "d",
+          "text": "O vinco é uma marca feita no papel para facilitar a dobra sem rachar a fibra, sendo recomendado em papéis de maior gramatura."
+        },
+        {
+          "id": "e",
+          "text": "O refile é o corte das bordas do impresso para acertar o formato final, eliminando as áreas de sangria e as marcas de corte."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O hot stamping aplica folha metálica ou pigmentada por pressão e calor, resultando em efeito dourado, prateado ou colorido. Descrevê-lo como verniz de proteção confunde-o com o verniz, que é uma das alternativas corretas."
+    },
+    {
+      "id": "q10",
+      "domain": "Produção gráfica",
+      "text": "Um folheto em papel de 300 g/m² com tinta chapada escura apresentou rachaduras e perda de cobertura na linha de dobra após o acabamento. Qual procedimento tende a evitar o problema em uma próxima produção?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reduzir a sangria da arte para 1 mm, de modo que a tinta não alcance a linha de dobra durante o acabamento do folheto."
+        },
+        {
+          "id": "b",
+          "text": "Fazer o vinco do papel na linha de dobra antes de dobrar, o que é especialmente importante em papéis de gramatura alta."
+        },
+        {
+          "id": "c",
+          "text": "Converter o arquivo de CMYK para RGB antes do envio, para que a camada de tinta fique menos espessa na linha de dobra."
+        },
+        {
+          "id": "d",
+          "text": "Aumentar o limite total de cobertura de tinta para 400%, garantindo que a cor penetre melhor nas fibras do papel."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O vinco comprime a fibra e permite a dobra sem romper a camada de tinta. Aumentar a cobertura de tinta pioraria o problema, e RGB não é espaço de cor para impressão."
+    },
+    {
+      "id": "q11",
+      "domain": "Imagens digitais",
+      "text": "Considere as afirmativas sobre camadas, máscaras e ajustes.\nI. Em uma máscara de camada, as áreas pintadas de branco ocultam a camada e as pintadas de preto a revelam.\nII. Uma camada de ajuste altera permanentemente os pixels das camadas abaixo, não podendo ser desfeita depois.\nIII. Objetos inteligentes permitem aplicar transformações e filtros sem degradar permanentemente os pixels originais.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Apenas III está correta. Na máscara de camada o branco revela e o preto oculta, e a camada de ajuste é não destrutiva."
+    },
+    {
+      "id": "q12",
+      "domain": "Produção gráfica",
+      "text": "Considere as afirmativas sobre fontes em arquivos para impressão.\nI. Converter o texto em curvas elimina a dependência das fontes instaladas, mas o texto deixa de ser editável como texto.\nII. Incorporar as fontes ao PDF permite que o arquivo seja exibido e impresso com a tipografia correta mesmo em computadores que não têm essas fontes.\nIII. A conversão em curvas é a melhor opção para textos corridos longos, pois melhora a legibilidade em corpos pequenos.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II estão corretas. A conversão em curvas é indicada para títulos e logotipos, e em corpos pequenos pode alterar o aspecto do texto, não melhorá-lo."
+    },
+    {
+      "id": "q13",
+      "domain": "Produção gráfica",
+      "text": "O uso de preto composto por quatro tintas (preto rico) em textos pretos de corpo pequeno é desaconselhado principalmente porque:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o preto composto não pode ser separado em chapas, o que impede sua impressão em processos com quadricromia."
+        },
+        {
+          "id": "b",
+          "text": "a soma das quatro tintas ultrapassa o limite de cobertura em qualquer papel, o que inviabiliza sua impressão."
+        },
+        {
+          "id": "c",
+          "text": "pequenos erros de registro entre as chapas geram contornos coloridos e perda de nitidez nas letras finas."
+        },
+        {
+          "id": "d",
+          "text": "a tinta preta K100 não adere aos papéis revestidos, exigindo a mistura com as demais tintas para que ela se fixe."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Textos finos devem usar K100 para que um pequeno desalinhamento entre chapas não crie franjas coloridas. O preto rico é usado em grandes áreas e respeita o limite de cobertura."
+    },
+    {
+      "id": "q14",
+      "domain": "Produção gráfica",
+      "text": "No jargão da pré-impressão, quando se ativa a sobreposição (overprint) em um objeto, isso significa que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a tinta do objeto é impressa por cima das tintas do fundo, em vez de vazar (knockout) a área sob ele, o que evita frestas por desalinhamento."
+        },
+        {
+          "id": "b",
+          "text": "o objeto é impresso duas vezes sobre a mesma chapa para aumentar a densidade e a opacidade da cor, como se faz em fundos extensos."
+        },
+        {
+          "id": "c",
+          "text": "o objeto é convertido automaticamente em cor especial e passa a ter chapa própria na separação, com custo adicional de impressão."
+        },
+        {
+          "id": "d",
+          "text": "o objeto é rasterizado em resolução maior, para que as bordas de textos e formas não apresentem serrilhado na saída em alta resolução."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "No overprint não há recorte (knockout) do fundo sob o objeto, o que evita frestas brancas por erro de registro. Não há dupla impressão nem criação de cor especial."
+    },
+    {
+      "id": "q15",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Para uma impressão com retícula de 150 lpi, a regra prática usual (fator de qualidade igual a 2) indica uma resolução de imagem de aproximadamente:",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 ppi."
+        },
+        {
+          "id": "b",
+          "text": "150 ppi."
+        },
+        {
+          "id": "c",
+          "text": "75 ppi."
+        },
+        {
+          "id": "d",
+          "text": "600 ppi."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A resolução recomendada é cerca de duas vezes a lineatura: 2 x 150 = 300 ppi. Igualar ppi a lpi, como em 150 ppi, tende a perder qualidade."
+    },
+    {
+      "id": "q16",
+      "domain": "Imagens digitais",
+      "text": "No ajuste de níveis, ao arrastar o controle do ponto de preto (sombras) até o início do histograma da imagem, o efeito esperado é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a imagem inteira é clareada de modo uniforme, sem alteração do contraste entre sombras e luzes."
+        },
+        {
+          "id": "b",
+          "text": "a saturação das cores é reduzida, pois o ajuste de níveis atua somente sobre a matiz."
+        },
+        {
+          "id": "c",
+          "text": "a imagem é convertida para tons de cinza, mantendo apenas o canal de luminosidade."
+        },
+        {
+          "id": "d",
+          "text": "os pixels mais escuros passam a preto puro, aumentando o contraste e aprofundando as sombras."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Mover o ponto de preto remapeia os tons mais escuros para o preto, ampliando o contraste. O ajuste atua sobre a distribuição tonal e não converte a imagem para cinza."
+    },
+    {
+      "id": "q17",
+      "domain": "Softwares e arquivos",
+      "text": "Dois designers editaram, em dias diferentes, o mesmo arquivo de um folder, e as alterações do primeiro foram perdidas ao serem sobrescritas. Qual prática evitaria o problema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manter apenas a versão mais recente na pasta, para economizar espaço e evitar dúvidas sobre qual arquivo deve ser usado."
+        },
+        {
+          "id": "b",
+          "text": "Salvar sempre com o mesmo nome, para que todos usem o arquivo certo sem precisar procurar entre versões numeradas na pasta."
+        },
+        {
+          "id": "c",
+          "text": "Editar diretamente a cópia que está com o cliente, por ser considerada a única versão confiável do projeto em andamento."
+        },
+        {
+          "id": "d",
+          "text": "Adotar versionamento, salvando novas versões numeradas (v01, v02) em vez de sobrescrever e registrando o que mudou em cada uma."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Versões numeradas preservam o histórico e permitem recuperar alterações. Manter só a última versão ou salvar sempre com o mesmo nome favorece a perda de trabalho."
+    },
+    {
+      "id": "q18",
+      "domain": "Imagens digitais",
+      "text": "Uma fotografia de aspecto desbotado e de baixo contraste precisa ganhar contraste de forma controlada com o ajuste de curvas. A curva mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "em S invertida, que clareia as sombras e escurece as altas luzes, reduzindo a inclinação da curva nos meios-tons da imagem."
+        },
+        {
+          "id": "b",
+          "text": "uma reta diagonal a 45 graus, que mantém a correspondência entre entrada e saída em todos os tons da imagem, sem alteração."
+        },
+        {
+          "id": "c",
+          "text": "um único ponto no centro da curva deslocado para cima, que clareia todos os tons de maneira proporcional, sem alterar o contraste."
+        },
+        {
+          "id": "d",
+          "text": "em S suave, que escurece as sombras e clareia as altas luzes, aumentando a inclinação na região dos meios-tons."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A curva em S aumenta o contraste nos meios-tons. A S invertida o reduz e a diagonal a 45 graus é a curva neutra, sem nenhuma alteração."
+    },
+    {
+      "id": "q19",
+      "domain": "Produção gráfica",
+      "text": "Uma secretaria precisa aprovar as cores de uma campanha antes de uma tiragem de 20 mil exemplares em offset. A prova mais adequada para essa aprovação é a prova de cor:",
+      "options": [
+        {
+          "id": "a",
+          "text": "de tela em monitor sem calibração, pois o RGB reproduz com fidelidade o resultado do CMYK no papel impresso."
+        },
+        {
+          "id": "b",
+          "text": "contratual, impressa em equipamento calibrado e com o perfil de cor da condição final de impressão."
+        },
+        {
+          "id": "c",
+          "text": "feita em impressora de escritório em papel sulfite, que serve para validar a paginação e a cor da tiragem."
+        },
+        {
+          "id": "d",
+          "text": "exibida em PDF enviado por e-mail e visualizado no celular de quem aprova, por ser o meio mais rápido."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A prova contratual simula a condição final por meio de perfil ICC e equipamento calibrado. Provas em sulfite ou em tela sem calibração não representam a cor final."
+    },
+    {
+      "id": "q20",
+      "domain": "Imagens digitais",
+      "text": "Para remover um objeto indesejado de um fundo texturizado, copiando amostras de pixels de outra região da própria imagem, o recurso mais indicado é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o ajuste de matiz e saturação, que substitui a cor do objeto pela cor do fundo ao seu redor na imagem."
+        },
+        {
+          "id": "b",
+          "text": "a máscara de nitidez, que aumenta o contraste das bordas até o objeto desaparecer na textura da imagem."
+        },
+        {
+          "id": "c",
+          "text": "a ferramenta de clonagem (carimbo), que replica pixels de uma área de origem para a área a ser corrigida."
+        },
+        {
+          "id": "d",
+          "text": "a interpolação bicúbica, que recalcula os pixels do objeto a partir dos vizinhos ao ampliar ou alterar o tamanho da imagem."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O carimbo copia pixels reais de uma região para outra, permitindo retoque preservando a textura. Os demais recursos alteram cor, nitidez ou escala, mas não removem objetos."
+    },
+    {
+      "id": "q21",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Considere as afirmativas sobre o valor de ppi gravado em uma imagem destinada apenas à exibição em tela (web).\nI. A nitidez na tela depende das dimensões da imagem em pixels, e não do valor de ppi gravado nos metadados.\nII. Alterar o ppi de 300 para 72, sem reamostrar a imagem, reduz o número de pixels e o peso do arquivo.\nIII. Os navegadores só exibem corretamente imagens que tenham exatamente 72 ppi nos metadados.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Apenas I está correta. Mudar o ppi sem reamostrar não altera a quantidade de pixels nem o peso do arquivo, e navegadores ignoram esse valor."
+    },
+    {
+      "id": "q22",
+      "domain": "Imagens digitais",
+      "text": "Qual formato pode reunir, em um mesmo arquivo, textos, imagens rasterizadas e elementos vetoriais, com fontes incorporadas, sendo bastante utilizado na troca de arquivos para produção gráfica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PNG, que armazena apenas imagens rasterizadas, mas admite incorporar fontes e vetores por meio de camadas de texto."
+        },
+        {
+          "id": "b",
+          "text": "GIF, que reúne vetores e texto em uma paleta de 256 cores, preservando o layout em qualquer equipamento."
+        },
+        {
+          "id": "c",
+          "text": "JPG, que combina texto e vetores editáveis em uma única imagem, comprimida sem nenhuma perda de qualidade visível."
+        },
+        {
+          "id": "d",
+          "text": "PDF, formato de documento que preserva o layout e pode conter vetores, imagens e fontes incorporadas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O PDF é um formato de documento capaz de conter diversos tipos de elementos. PNG, GIF e JPG são formatos de imagem rasterizada e não guardam texto e vetores editáveis."
+    },
+    {
+      "id": "q23",
+      "domain": "Softwares e arquivos",
+      "text": "Considere as afirmativas sobre arquivos abertos e fechados.\nI. Arquivo fechado é o que preserva camadas e textos editáveis, enquanto o aberto é aquele exportado apenas para visualização.\nII. Arquivo aberto é o arquivo-fonte, como o de um editor de imagens ou de diagramação, que mantém camadas, textos e objetos editáveis.\nIII. Arquivo fechado, como um PDF ou JPG exportado, é voltado à visualização ou à produção e não à edição.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "II e III estão corretas. I inverte os conceitos: aberto é o arquivo editável e fechado é o exportado."
+    },
+    {
+      "id": "q24",
+      "domain": "Softwares e arquivos",
+      "text": "Ao abrir em outro computador um arquivo de diagramação, o designer recebe avisos de fontes ausentes e imagens com vínculos quebrados. Qual procedimento evita o problema ao enviar o arquivo aberto a terceiros?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Converter todas as imagens para JPG e renomeá-las, o que faz o programa recriar os vínculos automaticamente no novo computador."
+        },
+        {
+          "id": "b",
+          "text": "Empacotar o projeto, reunindo em uma pasta o documento, as imagens vinculadas e as fontes, respeitando as licenças."
+        },
+        {
+          "id": "c",
+          "text": "Enviar apenas o arquivo de diagramação, pois os vínculos são regravados no computador de destino."
+        },
+        {
+          "id": "d",
+          "text": "Salvar o arquivo com outro nome na área de trabalho, o que atualiza os vínculos e embute as fontes."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O empacotamento coleta documento, vínculos e fontes. Enviar só o arquivo principal ou renomeá-lo não leva as imagens nem as fontes."
+    },
+    {
+      "id": "q25",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Na conversão entre perfis de cor, a intenção de renderização perceptual caracteriza-se por:",
+      "options": [
+        {
+          "id": "a",
+          "text": "reproduzir exatamente as cores que estão dentro do gamut de destino e cortar as que estão fora para a cor reproduzível mais próxima."
+        },
+        {
+          "id": "b",
+          "text": "comprimir o gamut de origem para caber no de destino, preservando as relações entre as cores, ainda que as internas mudem."
+        },
+        {
+          "id": "c",
+          "text": "manter o ponto branco do papel de origem, simulando a tonalidade do suporte original, e sem alterar as cores dentro do gamut."
+        },
+        {
+          "id": "d",
+          "text": "converter os valores diretamente para Lab, desconsiderando o perfil de destino e sem qualquer mapeamento de gamut."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A intenção perceptual ajusta todo o gamut, mantendo a aparência relativa. A descrição de reproduzir exatamente o interno e cortar o externo corresponde à colorimétrica relativa."
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "id": "cpd-04-digital-video-1",
+  "title": "Mídias digitais, marketing e vídeo #1",
+  "description": "Questões sobre produção de conteúdo para redes sociais, marketing digital, métricas e noções de vídeo, animação e vinhetas para o cargo de Designer Gráfico.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Conteúdo para internet e redes sociais",
+    "Marketing digital e planejamento de conteúdo",
+    "Métricas digitais",
+    "Vídeo, animação e vinhetas"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "No planejamento de comunicação digital, o termo «persona» designa:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o influenciador ou criador de conteúdo contratado para representar a marca em suas publicações e em campanhas pagas de divulgação."
+        },
+        {
+          "id": "b",
+          "text": "o conjunto de características de linguagem e de personalidade que a marca adota ao se expressar com o público em suas postagens e respostas."
+        },
+        {
+          "id": "c",
+          "text": "a representação semifictícia do público ideal, construída a partir de dados e pesquisas sobre seu comportamento e suas necessidades."
+        },
+        {
+          "id": "d",
+          "text": "a segmentação do público por uma única variável demográfica, como faixa etária, gênero ou local de residência, sem análise de comportamento."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A persona sintetiza o público-alvo com base em dados, ajudando a orientar temas e linguagem. A alternativa B descreve o tom de voz, e não a persona."
+    },
+    {
+      "id": "q2",
+      "domain": "Métricas digitais",
+      "text": "A sigla CTR (click-through rate), usada em mídias digitais, corresponde:",
+      "options": [
+        {
+          "id": "a",
+          "text": "à razão entre o número de cliques e o número de impressões de um anúncio ou publicação, geralmente expressa em percentual."
+        },
+        {
+          "id": "b",
+          "text": "à razão entre o número de cliques e o número de seguidores do perfil que publicou o conteúdo, calculada no mesmo período de análise."
+        },
+        {
+          "id": "c",
+          "text": "à razão entre o número de conversões obtidas e o número de visitantes únicos do site, calculada no mesmo período de análise."
+        },
+        {
+          "id": "d",
+          "text": "ao total de cliques acumulados em um período, independentemente de quantas vezes o conteúdo foi exibido ao público da campanha."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "CTR é a taxa de cliques sobre as exibições (impressões). A alternativa C descreve a taxa de conversão, métrica diferente, que mede a ação final após o clique."
+    },
+    {
+      "id": "q3",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "A principal finalidade do texto alternativo (alt text) em imagens publicadas na web é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduzir o peso do arquivo de imagem, de modo que a página carregue com mais rapidez em conexões lentas e em dispositivos móveis."
+        },
+        {
+          "id": "b",
+          "text": "servir como legenda visível, exibida abaixo da imagem para todos os visitantes da página, com crédito e informações complementares."
+        },
+        {
+          "id": "c",
+          "text": "descrever o conteúdo da imagem para usuários de leitores de tela e para situações em que a imagem não carrega."
+        },
+        {
+          "id": "d",
+          "text": "inserir hashtags e palavras populares na descrição da imagem para ampliar artificialmente o alcance da publicação nas buscas."
+        },
+        {
+          "id": "e",
+          "text": "registrar a autoria, a data e os direitos de uso da imagem nos metadados do arquivo, protegendo-a contra cópias."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O texto alternativo é um recurso de acessibilidade que descreve a função ou o conteúdo da imagem. Não é legenda visível (alternativa B), embora ambos possam coexistir."
+    },
+    {
+      "id": "q4",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Em motion graphics, os keyframes (quadros-chave) são:",
+      "options": [
+        {
+          "id": "a",
+          "text": "marcações na linha do tempo que definem o valor de uma propriedade, como posição ou opacidade, em dado instante; o software interpola o intermediário."
+        },
+        {
+          "id": "b",
+          "text": "quadros exportados individualmente em formato de imagem, como PNG ou JPEG, para servirem de capa, miniatura ou material de apoio do vídeo final."
+        },
+        {
+          "id": "c",
+          "text": "pontos de corte entre dois clipes na linha do tempo, nos quais se aplica uma transição como fusão, cortina ou escurecimento gradual."
+        },
+        {
+          "id": "d",
+          "text": "predefinições de movimento prontas, aplicáveis a qualquer camada com um único clique, sem necessidade de ajustar valores ao longo do tempo."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Keyframes marcam os estados inicial, final e intermediários de uma propriedade animada, e o software calcula o que acontece entre eles. A alternativa C descreve pontos de edição, não keyframes."
+    },
+    {
+      "id": "q5",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Sobre os termos «MP4» e «H.264» na exportação de vídeo, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "MP4 é um codec de compressão e H.264 é o contêiner que armazena vídeo, áudio e legendas dentro de um mesmo arquivo exportado."
+        },
+        {
+          "id": "b",
+          "text": "MP4 é um contêiner (formato de arquivo) e H.264 é um codec de compressão de vídeo comumente armazenado nele."
+        },
+        {
+          "id": "c",
+          "text": "ambos são codecs de áudio, usados apenas para reduzir o tamanho da trilha sonora, sem relação com a imagem."
+        },
+        {
+          "id": "d",
+          "text": "ambos são sinônimos de resolução, em que o primeiro indica a proporção do quadro e o segundo a qualidade da imagem."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O contêiner (MP4) empacota as trilhas; o codec (H.264) define como o vídeo é comprimido. A alternativa A inverte os conceitos, erro comum."
+    },
+    {
+      "id": "q6",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "O teste A/B em peças digitais consiste em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "alterar vários elementos da peça de uma só vez para identificar, em conjunto, qual mudança trouxe o melhor resultado."
+        },
+        {
+          "id": "b",
+          "text": "publicar a mesma peça em duas redes sociais diferentes e comparar a quantidade de curtidas obtidas em cada uma delas."
+        },
+        {
+          "id": "c",
+          "text": "aplicar uma pesquisa de satisfação a duas amostras diferentes de clientes e comparar as respostas dadas."
+        },
+        {
+          "id": "d",
+          "text": "exibir duas versões que diferem em um só elemento, como título ou imagem, a públicos equivalentes e comparar o desempenho."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O teste A/B isola uma variável e compara versões com públicos comparáveis. Alterar vários elementos ao mesmo tempo (A) impede saber qual deles causou a diferença."
+    },
+    {
+      "id": "q7",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Em animação, o easing (ease in / ease out) é utilizado para:",
+      "options": [
+        {
+          "id": "a",
+          "text": "suavizar a entrada e a saída do áudio, evitando cortes secos entre a locução e a trilha sonora do vídeo editado."
+        },
+        {
+          "id": "b",
+          "text": "corrigir diferenças de cor e de exposição entre planos gravados em condições distintas de luz e de câmera na captação."
+        },
+        {
+          "id": "c",
+          "text": "sincronizar o movimento labial de um personagem com a locução gravada, quadro a quadro, durante a animação."
+        },
+        {
+          "id": "d",
+          "text": "controlar a aceleração e a desaceleração do movimento entre keyframes, evitando um deslocamento linear e mecânico."
+        },
+        {
+          "id": "e",
+          "text": "repetir um movimento de forma contínua, criando animações em loop que reiniciam sem emendas visíveis."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O easing altera a curva de velocidade do movimento, tornando-o mais natural. A alternativa A descreve o fade de áudio, um recurso de som, não de animação de movimento."
+    },
+    {
+      "id": "q8",
+      "domain": "Métricas digitais",
+      "text": "O social listening (escuta social) consiste em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "contabilizar o crescimento do número de seguidores do perfil ao longo do tempo e comparar com períodos anteriores."
+        },
+        {
+          "id": "b",
+          "text": "configurar respostas automáticas para as mensagens recebidas nos canais de atendimento oficiais da marca."
+        },
+        {
+          "id": "c",
+          "text": "aplicar questionários fechados a uma amostra de clientes para medir o nível de satisfação com os serviços."
+        },
+        {
+          "id": "d",
+          "text": "monitorar e analisar menções, termos e conversas sobre a marca ou um tema nas redes e na web, mesmo sem marcação."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A escuta social capta o que se diz sobre a marca ou o tema em diferentes espaços, apoiando decisões e identificando crises. A alternativa C é pesquisa ativa e estruturada, outra técnica."
+    },
+    {
+      "id": "q9",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Uma secretaria municipal precisa publicar um carrossel informativo sobre campanha de vacinação. Qual abordagem de design atende melhor às boas práticas para redes sociais?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Concentrar todo o texto na primeira lâmina, em fonte pequena, para que o leitor tenha a informação completa logo de uma vez só."
+        },
+        {
+          "id": "b",
+          "text": "Alternar fontes e paletas de cores a cada lâmina, para manter a atenção do público ao longo de toda a sequência de imagens."
+        },
+        {
+          "id": "c",
+          "text": "Usar imagens decorativas de banco sem relação com o tema, para tornar a peça mais atrativa e menos burocrática aos olhos do público."
+        },
+        {
+          "id": "d",
+          "text": "Deixar a chamada para ação apenas na legenda, sem nenhuma indicação nas lâminas, para evitar poluição visual no carrossel."
+        },
+        {
+          "id": "e",
+          "text": "Abrir com título claro, tratar uma ideia por lâmina, manter hierarquia e identidade visual consistentes e encerrar com a orientação ao público."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O carrossel funciona como narrativa em sequência: gancho inicial, um assunto por lâmina e fechamento com orientação. A alternativa B prejudica o reconhecimento e a coesão visual."
+    },
+    {
+      "id": "q10",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Considere as afirmativas sobre marketing digital:\n\nI. Pilares de conteúdo são grandes eixos temáticos que orientam o que será produzido e publicado.\nII. Tráfego orgânico é aquele obtido sem pagamento direto pela exibição do conteúdo.\nIII. SEO consiste na compra de anúncios para aparecer nas primeiras posições dos buscadores.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II são corretas. A III é falsa: SEO é o conjunto de práticas para melhorar o posicionamento orgânico; a compra de anúncios em buscadores é mídia paga."
+    },
+    {
+      "id": "q11",
+      "domain": "Métricas digitais",
+      "text": "Um perfil com 50 mil seguidores publicou um conteúdo que alcançou 2 mil pessoas e gerou 40 interações. Calculando a taxa de engajamento sobre o alcance, o resultado é de:",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,08%."
+        },
+        {
+          "id": "b",
+          "text": "2%."
+        },
+        {
+          "id": "c",
+          "text": "20%."
+        },
+        {
+          "id": "d",
+          "text": "4%."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "40 interações ÷ 2.000 de alcance = 0,02, ou seja, 2%. O valor de 0,08% (A) seria obtido ao dividir pelos seguidores (40 ÷ 50.000), base que o enunciado não pede."
+    },
+    {
+      "id": "q12",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Considere as afirmativas sobre design de peças para a web:\n\nI. Textos sobre imagens exigem verificação de contraste e de legibilidade em telas pequenas.\nII. O texto alternativo é recomendado como recurso de acessibilidade para imagens que transmitem informação.\nIII. Basta reutilizar a peça do site no tamanho original, sem adaptar a proporção, para qualquer formato de rede social.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e II, apenas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "I e II são boas práticas. A III é falsa, pois cada formato exige recomposição para a sua proporção, sob pena de cortes e perda de elementos importantes."
+    },
+    {
+      "id": "q13",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "A resolução de 1920 × 1080 pixels é conhecida como:",
+      "options": [
+        {
+          "id": "a",
+          "text": "4K UHD, padrão de alta definição em proporção 16:9."
+        },
+        {
+          "id": "b",
+          "text": "Full HD, em proporção 16:9."
+        },
+        {
+          "id": "c",
+          "text": "HD (720p), em proporção 4:3."
+        },
+        {
+          "id": "d",
+          "text": "SD (definição padrão), em proporção 16:9."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "1920 × 1080 é Full HD (1080p), de proporção 16:9. O 4K UHD tem o dobro de pixels em cada dimensão (3840 × 2160)."
+    },
+    {
+      "id": "q14",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Um logotipo institucional será usado em peças de tamanhos muito variados, de ícones de perfil a empenas. Qual formato de arquivo é o mais adequado para a versão-mestre digital da marca?",
+      "options": [
+        {
+          "id": "a",
+          "text": "JPEG em alta resolução, pois mantém a nitidez dos contornos em qualquer ampliação aplicada ao arquivo."
+        },
+        {
+          "id": "b",
+          "text": "PNG de baixa resolução, ampliado conforme a necessidade de cada aplicação, de ícones a grandes painéis."
+        },
+        {
+          "id": "c",
+          "text": "Arquivo vetorial, como o SVG, que pode ser ampliado ou reduzido sem perda de qualidade."
+        },
+        {
+          "id": "d",
+          "text": "GIF com paleta reduzida, adequado a logotipos de uso múltiplo e de carregamento muito leve."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Gráficos vetoriais são definidos por equações matemáticas e escalam sem perdas. JPEG e PNG são formatos raster, com resolução fixa, que degradam ao serem ampliados (alternativas A e B)."
+    },
+    {
+      "id": "q15",
+      "domain": "Métricas digitais",
+      "text": "São exemplos de métricas diretamente ligadas a resultados e que apoiam decisões (métricas de ação), EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o número bruto de curtidas acumuladas no perfil desde a sua criação, sem vínculo com ações."
+        },
+        {
+          "id": "b",
+          "text": "a taxa de conversão de uma campanha de inscrição, medida a partir de links rastreados."
+        },
+        {
+          "id": "c",
+          "text": "o custo por lead de uma ação de captação de contatos, comparado ao orçamento investido."
+        },
+        {
+          "id": "d",
+          "text": "os cliques no link de uma publicação com chamada para ação, medidos por parâmetros de rastreamento."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Curtidas acumuladas, sem contexto, são métrica de vaidade. Conversão, custo por lead e cliques em CTA estão vinculados a ações e objetivos mensuráveis."
+    },
+    {
+      "id": "q16",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Um designer recebeu um cartaz institucional finalizado para impressão (CMYK, 300 dpi, arquivo de 40 MB) e precisa publicá-lo no feed do perfil da prefeitura. Qual procedimento é o mais adequado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enviar o arquivo de impressão original, pois a maior qualidade possível garante a melhor exibição na rede social."
+        },
+        {
+          "id": "b",
+          "text": "Exportar uma versão para tela, em RGB (sRGB), com dimensões compatíveis com o feed e compressão que reduza o peso do arquivo."
+        },
+        {
+          "id": "c",
+          "text": "Manter o perfil CMYK, mas reduzir o valor de dpi para 72 nos metadados, sem alterar as dimensões em pixels da imagem."
+        },
+        {
+          "id": "d",
+          "text": "Converter o cartaz em PDF com fontes incorporadas, formato que as redes sociais exibem sem nenhuma recompressão do arquivo."
+        },
+        {
+          "id": "e",
+          "text": "Reduzir o cartaz a uma miniatura e ampliá-lo depois dentro da própria rede, para diminuir o peso do upload inicial."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Telas usam RGB, e o que importa são as dimensões em pixels e um peso adequado. Alterar apenas o dpi (C) não muda a imagem exibida, e arquivos de impressão são pesados demais para uso em feed."
+    },
+    {
+      "id": "q17",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "SEO (Search Engine Optimization) refere-se:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ao conjunto de técnicas para melhorar o posicionamento orgânico de páginas nos resultados de buscadores."
+        },
+        {
+          "id": "b",
+          "text": "à compra de links patrocinados exibidos acima dos resultados naturais das pesquisas, com pagamento por clique."
+        },
+        {
+          "id": "c",
+          "text": "ao envio segmentado de e-mails com conteúdo relevante para uma base de contatos que autorizou o recebimento."
+        },
+        {
+          "id": "d",
+          "text": "ao monitoramento de menções à marca em redes sociais, em fóruns e em sites de notícias ao longo do tempo."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "SEO trabalha o posicionamento orgânico, por meio de conteúdo relevante, estrutura de página e palavras-chave. A alternativa B descreve a mídia paga em buscadores (SEM/links patrocinados)."
+    },
+    {
+      "id": "q18",
+      "domain": "Métricas digitais",
+      "text": "O relatório de um vídeo de 60 segundos mostra queda acentuada da audiência logo nos primeiros 5 segundos. A leitura mais adequada dessa métrica de retenção é a de que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o público assistiu ao conteúdo principal e saiu satisfeito, o que mostra que o vídeo cumpriu bem a sua função."
+        },
+        {
+          "id": "b",
+          "text": "a abertura do vídeo não prendeu a atenção, sendo necessário revisar o gancho e o ritmo dos primeiros segundos."
+        },
+        {
+          "id": "c",
+          "text": "o vídeo foi penalizado pela plataforma, e a solução é republicá-lo em outro horário, sem alterações no conteúdo."
+        },
+        {
+          "id": "d",
+          "text": "o CTR do vídeo foi alto, pois os espectadores saíram do vídeo para visitar o link informado na descrição."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A queda precoce na curva de retenção indica que o início não convenceu o espectador a continuar. Saída para um link (D) não pode ser presumida e não explica a queda isolada nos primeiros segundos."
+    },
+    {
+      "id": "q19",
+      "domain": "Métricas digitais",
+      "text": "Um bom relatório de desempenho de redes sociais deve:",
+      "options": [
+        {
+          "id": "a",
+          "text": "listar o maior número possível de métricas, sem interpretação, para que o gestor escolha as que considerar relevantes."
+        },
+        {
+          "id": "b",
+          "text": "concentrar-se na quantidade de curtidas, pois é a métrica mais valorizada pelas plataformas."
+        },
+        {
+          "id": "c",
+          "text": "apresentar apenas capturas de tela das publicações, dispensando números e comparações."
+        },
+        {
+          "id": "d",
+          "text": "relacionar as métricas aos objetivos definidos, comparar períodos e propor ações com base nos resultados."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Relatórios úteis conectam dados a objetivos e geram aprendizados e encaminhamentos. Excesso de métricas sem leitura (A) gera ruído, e não apoia decisões."
+    },
+    {
+      "id": "q20",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Assinale a alternativa INCORRETA sobre áudio e direitos em vídeos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Músicas de artistas conhecidos podem ser usadas livremente em vídeos institucionais se o artista for citado na descrição."
+        },
+        {
+          "id": "b",
+          "text": "Uma trilha royalty-free não significa necessariamente gratuita, e os termos da licença de uso devem ser observados pelo editor."
+        },
+        {
+          "id": "c",
+          "text": "Os níveis de áudio devem ser equilibrados entre locução e trilha, para que a fala permaneça inteligível para o público."
+        },
+        {
+          "id": "d",
+          "text": "O uso de bibliotecas de áudio com licença adequada reduz o risco de violação de direitos autorais em publicações."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Citar o artista não substitui a autorização do titular dos direitos; é necessário licença ou obra em domínio público ou com licença livre. As demais afirmações estão corretas."
+    },
+    {
+      "id": "q21",
+      "domain": "Vídeo, animação e vinhetas",
+      "text": "Um editor finalizou um vídeo de 3 minutos para publicação em rede social e o arquivo exportado ficou com 4 GB. Qual é o ajuste mais adequado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exportar em MP4 com codec H.264 e bitrate compatível com a resolução e a duração do vídeo."
+        },
+        {
+          "id": "b",
+          "text": "Exportar sem compressão, pois a plataforma preserva a qualidade original do arquivo enviado pelo editor."
+        },
+        {
+          "id": "c",
+          "text": "Reduzir o frame rate para cerca de 5 fps, mantendo a resolução original, para diminuir o tamanho do arquivo."
+        },
+        {
+          "id": "d",
+          "text": "Remover a trilha de áudio, que é a principal responsável pelo tamanho do arquivo exportado."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O padrão MP4/H.264 com bitrate adequado equilibra qualidade e peso. Reduzir para 5 fps (C) destruiria a fluidez do movimento, e o áudio pesa pouco em relação ao vídeo."
+    },
+    {
+      "id": "q22",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "São boas práticas na redação de textos (copy) para redes sociais, EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "usar linguagem clara e adequada ao público-alvo."
+        },
+        {
+          "id": "b",
+          "text": "colocar a informação principal no início do texto, já que legendas longas podem ser truncadas na exibição."
+        },
+        {
+          "id": "c",
+          "text": "escrever legendas extensas e sem hierarquia, deixando as informações essenciais apenas para o final."
+        },
+        {
+          "id": "d",
+          "text": "incluir uma chamada para ação clara quando houver uma ação desejada."
+        },
+        {
+          "id": "e",
+          "text": "revisar ortografia e coerência com o tom de voz da instituição antes de publicar."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Informações essenciais devem aparecer cedo e de forma organizada, pois muitos leitores não chegam ao fim do texto. As demais alternativas descrevem práticas recomendadas."
+    },
+    {
+      "id": "q23",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "Uma publicação da prefeitura contém uma informação equivocada e passa a receber críticas com grande repercussão. Qual é a conduta mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apagar a publicação sem nenhum comentário e seguir o calendário normalmente, na expectativa de que o assunto seja esquecido."
+        },
+        {
+          "id": "b",
+          "text": "Responder individualmente às críticas, contestando os usuários um a um, para defender a imagem da instituição."
+        },
+        {
+          "id": "c",
+          "text": "Bloquear os perfis que mais criticam e desativar os comentários em todas as publicações da página."
+        },
+        {
+          "id": "d",
+          "text": "Reconhecer o erro, publicar a correção de forma transparente e acompanhar as reações nos canais oficiais."
+        },
+        {
+          "id": "e",
+          "text": "Manter silêncio até que a repercussão diminua e só então publicar um comunicado geral sobre o episódio."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Em crises, a transparência e a correção rápida reduzem o desgaste. Apagar sem explicações (A) tende a ser percebido como tentativa de ocultar o erro e amplia a crítica."
+    },
+    {
+      "id": "q24",
+      "domain": "Conteúdo para internet e redes sociais",
+      "text": "Uma peça criada na proporção quadrada para o feed precisará ser adaptada para stories. Qual procedimento é o mais adequado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esticar a imagem até preencher o quadro vertical, mantendo todos os elementos nos mesmos lugares."
+        },
+        {
+          "id": "b",
+          "text": "Recompor a peça para a proporção vertical, redistribuindo imagem e textos e respeitando a zona segura."
+        },
+        {
+          "id": "c",
+          "text": "Manter a peça quadrada no centro do quadro, preenchendo o restante com cor lisa, sem reorganizar os textos."
+        },
+        {
+          "id": "d",
+          "text": "Apenas reduzir o tamanho da peça, para que ela caiba inteira na largura da tela."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Cada formato exige recomposição para aproveitar a proporção e evitar elementos cobertos pela interface. Esticar a imagem (A) distorce a peça e compromete a identidade visual."
+    },
+    {
+      "id": "q25",
+      "domain": "Marketing digital e planejamento de conteúdo",
+      "text": "O engajamento de comunidade, como prática de gestão de redes sociais, corresponde a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "publicar com alta frequência, sem necessidade de responder aos comentários, para ampliar a presença da marca."
+        },
+        {
+          "id": "b",
+          "text": "aumentar o número de seguidores por meio de ações que priorizem o volume, ainda que o público não tenha interesse no conteúdo."
+        },
+        {
+          "id": "c",
+          "text": "manter relacionamento ativo com o público, respondendo mensagens e comentários, dialogando e incentivando a participação."
+        },
+        {
+          "id": "d",
+          "text": "transferir todo o atendimento do público para canais telefônicos, mantendo as redes apenas para divulgação."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Engajar a comunidade é construir diálogo e participação. A alternativa B busca volume de seguidores sem relacionamento, o que é uma métrica de vaidade e não engajamento."
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": "cpd-01-fundamentos-2",
+  "title": "Fundamentos do design e linguagem visual #2",
+  "description": "Questões sobre fundamentos do design gráfico, teoria das cores, tipografia e princípios de composição e diagramação.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Fundamentos e linguagem visual",
+    "Teoria das cores",
+    "Tipografia",
+    "Composição e diagramação"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Teoria das cores",
+      "text": "Telas de computador e de celular formam as cores pela emissão de luz. O modelo baseado em síntese aditiva, utilizado nesses dispositivos, tem como cores primárias:",
+      "options": [
+        {
+          "id": "a",
+          "text": "vermelho, verde e azul."
+        },
+        {
+          "id": "b",
+          "text": "ciano, magenta e amarelo."
+        },
+        {
+          "id": "c",
+          "text": "vermelho, amarelo e azul."
+        },
+        {
+          "id": "d",
+          "text": "ciano, magenta e verde."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A síntese aditiva (RGB) soma luzes vermelha, verde e azul. Ciano, magenta e amarelo são as primárias da síntese subtrativa, aplicada a pigmentos e tintas."
+    },
+    {
+      "id": "q2",
+      "domain": "Composição e diagramação",
+      "text": "A regra dos terços, muito utilizada em fotografia e diagramação, consiste em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "dividir a área em três faixas de cor, uma para cada nível de hierarquia da peça, usando tons diferentes em cada faixa horizontal."
+        },
+        {
+          "id": "b",
+          "text": "dividir a área por duas linhas horizontais e duas verticais equidistantes, formando nove partes, e posicionar elementos de interesse sobre as linhas ou nas interseções."
+        },
+        {
+          "id": "c",
+          "text": "limitar o layout a três elementos principais, para evitar excesso de informação na peça."
+        },
+        {
+          "id": "d",
+          "text": "posicionar o elemento principal exatamente no centro da área, distribuindo os elementos secundários em três lados ao redor dele, de modo simétrico."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A regra dos terços cria uma grade 3x3 e orienta a colocar os pontos de interesse nas linhas ou interseções. Centralizar o elemento principal, como em d, é o oposto da proposta."
+    },
+    {
+      "id": "q3",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "Assinale a alternativa INCORRETA a respeito do design gráfico e da comunicação visual.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O design gráfico organiza elementos visuais para transmitir mensagens a um público definido."
+        },
+        {
+          "id": "b",
+          "text": "O repertório cultural do receptor influencia a interpretação de uma peça visual."
+        },
+        {
+          "id": "c",
+          "text": "O briefing reúne informações como objetivo, público e restrições, orientando o desenvolvimento do projeto."
+        },
+        {
+          "id": "d",
+          "text": "A comunicação visual eficaz pressupõe a escolha consciente de formas, cores e tipografia em função da mensagem."
+        },
+        {
+          "id": "e",
+          "text": "O design gráfico tem como finalidade principal a expressão subjetiva do autor, e não o público."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O design é uma atividade orientada à solução de problemas de comunicação para um público; a expressão subjetiva do autor é característica da arte, não a finalidade principal do design."
+    },
+    {
+      "id": "q4",
+      "domain": "Composição e diagramação",
+      "text": "Em um grid de diagramação, as calhas (gutters) correspondem:",
+      "options": [
+        {
+          "id": "a",
+          "text": "às margens externas da página, que separam o conteúdo da borda do papel."
+        },
+        {
+          "id": "b",
+          "text": "às linhas-guia horizontais que servem de base de alinhamento para o texto."
+        },
+        {
+          "id": "c",
+          "text": "à área extra de fundo que se estende além da linha de corte da peça."
+        },
+        {
+          "id": "d",
+          "text": "aos espaços entre colunas ou módulos adjacentes, que os separam."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Calhas são os espaços entre colunas ou módulos. As margens delimitam o conteúdo em relação à borda e a área além do corte é a sangria."
+    },
+    {
+      "id": "q5",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "Em comunicação visual, o contraste é um recurso utilizado principalmente para:",
+      "options": [
+        {
+          "id": "a",
+          "text": "uniformizar os elementos da peça, garantindo que nenhum se destaque dos demais."
+        },
+        {
+          "id": "b",
+          "text": "diferenciar elementos e criar ênfase, orientando o olhar do leitor pela peça e favorecendo a leitura do conteúdo principal."
+        },
+        {
+          "id": "c",
+          "text": "reduzir o número de cores empregadas, concentrando a peça em uma única matiz."
+        },
+        {
+          "id": "d",
+          "text": "repetir elementos em intervalos regulares, gerando sensação de cadência na peça."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O contraste (de tamanho, cor, valor, forma) diferencia elementos e estabelece ênfase. Repetição em intervalos regulares, descrita em d, relaciona-se ao ritmo."
+    },
+    {
+      "id": "q6",
+      "domain": "Composição e diagramação",
+      "text": "Na preparação de um arquivo para impressão, a sangria (bleed) é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a extensão de fundos e imagens além da linha de corte, geralmente alguns milímetros, para evitar frestas brancas após o refile."
+        },
+        {
+          "id": "b",
+          "text": "a margem interna de segurança, que mantém textos importantes afastados da linha de corte."
+        },
+        {
+          "id": "c",
+          "text": "o espaço entre colunas de texto, que impede que as linhas de colunas vizinhas se toquem."
+        },
+        {
+          "id": "d",
+          "text": "a área de cor adicionada às bordas da peça, para compensar a perda de saturação na impressão."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A sangria estende elementos que tocam a borda para além do corte, evitando filetes brancos por pequenas variações do refile. A alternativa b descreve a margem de segurança, que é outra coisa."
+    },
+    {
+      "id": "q7",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "Considere as afirmativas sobre os princípios da Gestalt.\nI. Pela lei da semelhança, elementos com características visuais parecidas, como cor, forma ou tamanho, tendem a ser agrupados.\nII. Pela lei do fechamento, o observador tende a completar mentalmente formas incompletas, percebendo-as como figuras inteiras.\nIII. Pela lei da continuidade, o olhar tende a se interromper nos pontos de mudança de direção, percebendo cada segmento como um elemento isolado.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "I e II descrevem corretamente a semelhança e o fechamento. Na continuidade, o olhar tende a seguir a direção suave de linhas e curvas, e não a se interromper; por isso III está errada."
+    },
+    {
+      "id": "q8",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "O equilíbrio assimétrico em uma composição caracteriza-se por:",
+      "options": [
+        {
+          "id": "a",
+          "text": "posicionar elementos idênticos em lados opostos de um eixo central, espelhando a composição."
+        },
+        {
+          "id": "b",
+          "text": "distribuir elementos de pesos visuais diferentes, compensados por tamanho, cor ou posição, sem espelhá-los em torno de um eixo."
+        },
+        {
+          "id": "c",
+          "text": "concentrar todos os elementos em um dos lados, deixando o outro vazio para gerar tensão."
+        },
+        {
+          "id": "d",
+          "text": "utilizar apenas formas irregulares, evitando qualquer elemento de aparência geométrica."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "No equilíbrio assimétrico, o peso visual é compensado sem espelhamento. A alternativa a descreve o equilíbrio simétrico, e c gera desequilíbrio, não equilíbrio."
+    },
+    {
+      "id": "q9",
+      "domain": "Teoria das cores",
+      "text": "Considere as afirmativas sobre psicologia das cores.\nI. As associações simbólicas das cores variam conforme a cultura e o contexto de uso.\nII. O vermelho é frequentemente empregado em sinalização de alerta por seu alto poder de atração do olhar.\nIII. Cada cor provoca em todas as pessoas a mesma reação emocional, independentemente de experiência ou cultura.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "As associações são em grande parte culturais e contextuais (I) e o vermelho chama atenção (II). A afirmativa III generaliza indevidamente, pois as reações emocionais não são idênticas para todos."
+    },
+    {
+      "id": "q10",
+      "domain": "Tipografia",
+      "text": "Ao diagramar o boletim informativo da prefeitura, o designer precisa combinar tipografias para títulos e texto corrido. Qual é a melhor decisão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar quatro ou cinco fontes decorativas, para dar personalidade a cada seção do boletim."
+        },
+        {
+          "id": "b",
+          "text": "Combinar duas fontes serifadas de desenhos muito parecidos, para evitar contraste excessivo entre elas."
+        },
+        {
+          "id": "c",
+          "text": "Combinar duas famílias contrastantes, como serifada no texto e sem serifa nos títulos."
+        },
+        {
+          "id": "d",
+          "text": "Usar uma fonte script em todo o texto corrido, para transmitir proximidade com o leitor."
+        },
+        {
+          "id": "e",
+          "text": "Usar uma única fonte em um só peso e tamanho, eliminando a hierarquia para manter a uniformidade."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O pareamento eficaz combina poucas famílias com contraste evidente e usa variações de peso e tamanho para hierarquizar. Fontes muito parecidas, como em b, geram um contraste tímido que parece erro."
+    },
+    {
+      "id": "q11",
+      "domain": "Composição e diagramação",
+      "text": "Um folheto apresenta blocos de texto alinhados de maneiras diferentes: um centralizado, outro à direita e outro à esquerda, sem relação entre si. Qual é a melhor decisão para melhorar a organização da peça?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar o tamanho de todos os blocos, para que a diferença de alinhamento passe despercebida."
+        },
+        {
+          "id": "b",
+          "text": "Aplicar cores distintas a cada bloco, para que a diferença seja percebida como intencional."
+        },
+        {
+          "id": "c",
+          "text": "Justificar todos os blocos para uniformizar as bordas, independentemente da largura de cada coluna."
+        },
+        {
+          "id": "d",
+          "text": "Adotar um eixo de alinhamento consistente, apoiado no grid, e variar apenas onde houver intenção clara de destaque."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Alinhamentos consistentes criam conexões visuais entre os elementos e ordem na leitura. Justificar tudo, como em c, não resolve a falta de eixo e pode gerar rios de branco em colunas estreitas."
+    },
+    {
+      "id": "q12",
+      "domain": "Composição e diagramação",
+      "text": "Assinale a alternativa INCORRETA a respeito do uso de grids na diagramação.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O grid modular divide a página em colunas e linhas, formando módulos."
+        },
+        {
+          "id": "b",
+          "text": "O grid contribui para a consistência entre páginas de uma mesma publicação."
+        },
+        {
+          "id": "c",
+          "text": "Elementos podem ocupar mais de uma coluna ou módulo, desde que respeitem as linhas do grid."
+        },
+        {
+          "id": "d",
+          "text": "Romper o grid de forma deliberada pode criar ênfase sobre um elemento."
+        },
+        {
+          "id": "e",
+          "text": "O grid deve ficar visível na peça final, pois é ele que garante a leitura."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "O grid é uma estrutura invisível de apoio ao projeto; ele não precisa (nem costuma) aparecer na peça final. As demais alternativas descrevem usos corretos."
+    },
+    {
+      "id": "q13",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "Na tipologia de signos de Peirce, o signo cuja relação com o objeto se estabelece por convenção cultural, como a pomba branca associada à paz, é o:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ícone."
+        },
+        {
+          "id": "b",
+          "text": "índice."
+        },
+        {
+          "id": "c",
+          "text": "símbolo."
+        },
+        {
+          "id": "d",
+          "text": "arquétipo."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O símbolo depende de convenção. O ícone se baseia em semelhança com o objeto e o índice, em relação de causa ou contiguidade (fumaça e fogo); arquétipo não é categoria dessa tricotomia."
+    },
+    {
+      "id": "q14",
+      "domain": "Teoria das cores",
+      "text": "Um quadrado cinza colocado sobre fundo vermelho parece levemente esverdeado, e o mesmo cinza sobre fundo verde parece avermelhado. Esse fenômeno é conhecido como:",
+      "options": [
+        {
+          "id": "a",
+          "text": "mistura óptica, em que cores justapostas se fundem na retina à distância."
+        },
+        {
+          "id": "b",
+          "text": "síntese subtrativa, em que pigmentos absorvem parte da luz incidente."
+        },
+        {
+          "id": "c",
+          "text": "metameria, em que cores diferentes parecem iguais sob determinada fonte de iluminação ou condição de observação."
+        },
+        {
+          "id": "d",
+          "text": "contraste simultâneo, em que a cor percebida é influenciada pela cor vizinha, deslocando-se em direção ao complementar dela."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "No contraste simultâneo, descrito por Chevreul, a cor é percebida deslocada em direção ao complementar da cor ao redor. Mistura óptica é a fusão de pontos de cor, como no pontilhismo."
+    },
+    {
+      "id": "q15",
+      "domain": "Tipografia",
+      "text": "Considere as afirmativas sobre tipografia.\nI. Em uma fonte monoespaçada, todos os caracteres ocupam a mesma largura horizontal.\nII. Fontes display, de desenho decorativo e marcante, são recomendadas para a composição de textos longos.\nIII. Ligaduras são glifos que unem dois ou mais caracteres em um só desenho, como em fi, para evitar colisões entre letras.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "I e III estão corretas. Fontes display são pensadas para títulos e destaques em tamanhos grandes e prejudicam a leitura de textos longos."
+    },
+    {
+      "id": "q16",
+      "domain": "Teoria das cores",
+      "text": "Assinale a alternativa INCORRETA sobre modos e sistemas de cor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O RGB é o modo adequado a peças destinadas à exibição em telas."
+        },
+        {
+          "id": "b",
+          "text": "O CMYK é o modo usual para impressão em quadricromia, no qual o K corresponde ao preto."
+        },
+        {
+          "id": "c",
+          "text": "Cores especiais (spot), como as de catálogos de tintas padronizadas, são impressas com tintas específicas, além das de quadricromia."
+        },
+        {
+          "id": "d",
+          "text": "Ao converter uma imagem de RGB para CMYK, a gama de cores permanece exatamente a mesma, sem alteração perceptível."
+        },
+        {
+          "id": "e",
+          "text": "O modo escala de cinza dispensa informação de matiz e representa apenas variações de luminosidade."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A gama CMYK é menor que a RGB, de modo que a conversão costuma deixar cores mais opacas ou alteradas, sobretudo as mais saturadas. As demais alternativas são corretas."
+    },
+    {
+      "id": "q17",
+      "domain": "Tipografia",
+      "text": "Em tipografia, a entrelinha (leading) é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a distância vertical entre as linhas de base de duas linhas consecutivas de texto."
+        },
+        {
+          "id": "b",
+          "text": "o espaço horizontal adicional aplicado uniformemente entre todos os caracteres de um bloco."
+        },
+        {
+          "id": "c",
+          "text": "o ajuste de espaço entre um par específico de letras, como A e V."
+        },
+        {
+          "id": "d",
+          "text": "o espaço entre parágrafos, medido da última linha de um ao início do seguinte."
+        },
+        {
+          "id": "e",
+          "text": "a distância entre a altura-x e a altura das ascendentes de uma fonte."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A entrelinha é medida de linha de base a linha de base. O espaçamento horizontal uniforme (b) é o tracking e o ajuste de pares (c) é o kerning."
+    },
+    {
+      "id": "q18",
+      "domain": "Teoria das cores",
+      "text": "Na teoria das cores, ao se adicionar preto a uma cor pura, obtém-se:",
+      "options": [
+        {
+          "id": "a",
+          "text": "uma tinta (tint), de maior luminosidade."
+        },
+        {
+          "id": "b",
+          "text": "um tom, resultante da mistura com cinza."
+        },
+        {
+          "id": "c",
+          "text": "uma sombra (shade), de menor luminosidade."
+        },
+        {
+          "id": "d",
+          "text": "uma nova matiz, deslocada no círculo cromático."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Cor pura mais preto resulta em sombra, que escurece a cor sem mudar sua matiz. A tinta (tint) é obtida com a adição de branco, o que explica a alternativa a."
+    },
+    {
+      "id": "q19",
+      "domain": "Tipografia",
+      "text": "Todos os recursos a seguir contribuem para criar hierarquia tipográfica em uma peça, EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "variar o tamanho entre título, subtítulo e texto corrido."
+        },
+        {
+          "id": "b",
+          "text": "alternar pesos, como negrito para títulos e regular para o corpo do texto."
+        },
+        {
+          "id": "c",
+          "text": "aplicar o mesmo tamanho, peso e cor a todos os níveis, diferenciando-os só pela ordem."
+        },
+        {
+          "id": "d",
+          "text": "empregar cor ou caixa-alta para destacar rótulos e chamadas."
+        },
+        {
+          "id": "e",
+          "text": "usar espaçamento maior antes dos títulos, para separá-los dos blocos de texto anteriores e sinalizar o novo nível."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Sem diferenças de tamanho, peso, cor ou espaçamento, não há hierarquia visual entre os níveis. As demais alternativas são recursos usuais para estabelecê-la."
+    },
+    {
+      "id": "q20",
+      "domain": "Composição e diagramação",
+      "text": "Considere as afirmativas sobre margens e sangria.\nI. Em páginas espelhadas, as margens interna e externa podem ter medidas diferentes, para compensar a encadernação.\nII. Elementos importantes devem ficar dentro da área de segurança, afastados da linha de corte.\nIII. Havendo sangria, as margens tornam-se desnecessárias, pois ela já protege o texto contra o corte.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "I e II estão corretas. A sangria protege apenas contra frestas brancas de fundos e imagens; não substitui as margens, que mantêm o texto afastado da borda."
+    },
+    {
+      "id": "q21",
+      "domain": "Teoria das cores",
+      "text": "Considere as afirmativas sobre harmonias cromáticas.\nI. Uma harmonia em tríade utiliza três cores equidistantes no círculo cromático.\nII. Uma harmonia monocromática utiliza uma única matiz, com variações de luminosidade e saturação.\nIII. Preto, branco e cinza são matizes primárias que ocupam posições fixas no círculo cromático.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II definem corretamente a tríade e a monocromática. Preto, branco e cinza são cores neutras (acromáticas) e não ocupam posição de matiz no círculo cromático."
+    },
+    {
+      "id": "q22",
+      "domain": "Tipografia",
+      "text": "Um cartaz será afixado em um corredor e lido a alguns metros de distância. Qual é a melhor decisão tipográfica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Usar fonte script fina, com tracking reduzido, para dar elegância à mensagem."
+        },
+        {
+          "id": "b",
+          "text": "Compor todo o texto em corpo pequeno, para aproveitar o espaço com mais informações."
+        },
+        {
+          "id": "c",
+          "text": "Usar fonte decorativa de alto contraste e traços finíssimos nos títulos, para atrair o olhar."
+        },
+        {
+          "id": "d",
+          "text": "Usar fonte de desenho simples e peso médio ou forte, em corpo grande, com bom contraste."
+        },
+        {
+          "id": "e",
+          "text": "Colocar o texto claro diretamente sobre uma fotografia sem tratamento, para integrar tipografia e imagem."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Leitura à distância exige legibilidade: formas simples, corpo grande e bom contraste. Traços finíssimos ou texto sobre imagem sem tratamento, como em c e e, prejudicam o reconhecimento das letras."
+    },
+    {
+      "id": "q23",
+      "domain": "Fundamentos e linguagem visual",
+      "text": "Em uma composição, tende a ter maior peso visual o elemento:",
+      "options": [
+        {
+          "id": "a",
+          "text": "pequeno, de cor clara e de baixa saturação, isolado em uma área vazia."
+        },
+        {
+          "id": "b",
+          "text": "posicionado próximo ao centro, em cor neutra e com textura lisa."
+        },
+        {
+          "id": "c",
+          "text": "grande, de cor escura ou saturada e de alto contraste com o fundo."
+        },
+        {
+          "id": "d",
+          "text": "alinhado à margem esquerda, em linha fina e sem preenchimento."
+        },
+        {
+          "id": "e",
+          "text": "de bordas suaves e desfocadas, integrado ao fundo da composição."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Tamanho, cor escura ou saturada e alto contraste aumentam o peso visual. O isolamento em área vazia, como em a, chama alguma atenção, mas não compensa o tamanho pequeno e a cor clara."
+    },
+    {
+      "id": "q24",
+      "domain": "Tipografia",
+      "text": "O alinhamento justificado em texto corrido, especialmente em colunas estreitas, pode gerar como principal problema:",
+      "options": [
+        {
+          "id": "a",
+          "text": "espaçamentos irregulares entre palavras, formando rios de branco."
+        },
+        {
+          "id": "b",
+          "text": "perda do alinhamento das linhas de base entre colunas vizinhas."
+        },
+        {
+          "id": "c",
+          "text": "aumento excessivo da entrelinha nas últimas linhas dos parágrafos."
+        },
+        {
+          "id": "d",
+          "text": "distorção do desenho das letras pela compressão horizontal automática."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Ao esticar as linhas até as duas bordas, o espaço entre palavras varia, criando rios de branco, mais evidentes em colunas estreitas. A justificação não altera a entrelinha nem o desenho das letras."
+    },
+    {
+      "id": "q25",
+      "domain": "Teoria das cores",
+      "text": "Na síntese subtrativa, a mistura em partes iguais dos pigmentos ciano e amarelo resulta, idealmente, em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "laranja."
+        },
+        {
+          "id": "b",
+          "text": "verde."
+        },
+        {
+          "id": "c",
+          "text": "violeta."
+        },
+        {
+          "id": "d",
+          "text": "vermelho."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Ciano e amarelo, ao absorverem luz, deixam refletir o verde. O laranja ou o vermelho resultam de misturas com magenta, e o violeta, de ciano com magenta."
+    }
+  ]
+}

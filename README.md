@@ -17,15 +17,15 @@ Drop a JSON file in `src/data/`; it is picked up at build time. Quizzes with the
 ```json
 {
   "id": "unique-quiz-id",
-  "title": "Core services",
+  "title": "Fundamentos do design",
   "description": "Shown on the quiz page.",
-  "exam": { "id": "aws-clf", "name": "AWS Certified Cloud Practitioner", "provider": "Amazon Web Services" },
+  "exam": { "id": "concurso-publico-de-design", "name": "Concurso Público de Design", "provider": "Prefeitura Municipal de Pinhais (PR)" },
   "passingScore": 70,
   "durationMinutes": 10,
-  "domains": ["Technology and services"],
+  "domains": ["Tipografia"],
   "questions": [
     {
-      "id": "q1", "domain": "Technology and services", "text": "Question text",
+      "id": "q1", "domain": "Tipografia", "text": "Question text",
       "options": [{ "id": "a", "text": "…" }, { "id": "b", "text": "…" }],
       "correct": ["b"],
       "explanation": "Why b is right."

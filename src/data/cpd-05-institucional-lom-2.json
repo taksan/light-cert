@@ -1,0 +1,722 @@
+{
+  "id": "cpd-05-institucional-lom-2",
+  "title": "Comunicação institucional e Lei Orgânica de Pinhais #2",
+  "description": "Lei Orgânica do Município de Pinhais, publicidade pública, campanhas e briefing.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Lei Orgânica do Município",
+    "Comunicação institucional e publicidade pública",
+    "Campanhas e briefing"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Segundo o art. 37, §1º, da Constituição Federal, a publicidade dos órgãos públicos deve ter caráter:",
+      "options": [
+        {
+          "id": "a",
+          "text": "promocional, destinada a divulgar as realizações da gestão e a fortalecer a imagem do governo perante a população."
+        },
+        {
+          "id": "b",
+          "text": "comercial, desde que financiada com recursos próprios do ente e voltada a ampliar a arrecadação de tributos."
+        },
+        {
+          "id": "c",
+          "text": "educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal."
+        },
+        {
+          "id": "d",
+          "text": "institucional e político, podendo ser personalizada pelo gestor desde que a peça seja aprovada pelo Legislativo."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O art. 37, §1º, fixa o caráter educativo, informativo ou de orientação social e veda promoção pessoal de autoridades ou servidores. A finalidade promocional (alternativa A) é justamente o que a norma procura evitar."
+    },
+    {
+      "id": "q2",
+      "domain": "Campanhas e briefing",
+      "text": "No planejamento de uma campanha institucional, o briefing é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o relatório final de resultados, elaborado após a veiculação para prestar contas ao órgão contratante."
+        },
+        {
+          "id": "b",
+          "text": "o documento que reúne as informações iniciais do pedido, como objetivo, público-alvo, mensagem, prazo e orçamento, para orientar a criação."
+        },
+        {
+          "id": "c",
+          "text": "a peça-síntese da campanha, que reúne slogan, layout e texto principal já aprovados pelo cliente e prontos para a produção gráfica."
+        },
+        {
+          "id": "d",
+          "text": "o plano de mídia que detalha veículos, inserções e custos de distribuição da campanha."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O briefing é o ponto de partida: reúne as informações que orientam a criação. O relatório final (A) é a avaliação, e o detalhamento de veículos e inserções (D) é o plano de mídia."
+    },
+    {
+      "id": "q3",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre o briefing em projetos de design para a administração pública, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deve informar o objetivo da peça, o público-alvo, a mensagem principal, o prazo e os canais de divulgação previstos."
+        },
+        {
+          "id": "b",
+          "text": "Pode ser complementado por perguntas do designer ao solicitante quando houver lacunas ou informações contraditórias."
+        },
+        {
+          "id": "c",
+          "text": "Deve ser elaborado exclusivamente pelo designer, sem participação do órgão solicitante, para evitar interferência na criação."
+        },
+        {
+          "id": "d",
+          "text": "Pode registrar restrições, como a obrigatoriedade de seguir o manual de identidade visual e a legislação sobre publicidade pública."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O briefing parte do solicitante, que conhece o problema, o público e as restrições; o designer o questiona e refina, mas não o elabora sozinho. As demais alternativas descrevem corretamente o conteúdo e o uso do documento."
+    },
+    {
+      "id": "q4",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A Lei nº 9.504/1997 (art. 73, VI, b) veda, nos três meses que antecedem o pleito, a publicidade institucional dos órgãos públicos das esferas cujos cargos estejam em disputa. A exceção prevista na lei é para:",
+      "options": [
+        {
+          "id": "a",
+          "text": "campanhas de qualquer natureza, desde que o conteúdo seja previamente aprovado pelo Tribunal de Contas."
+        },
+        {
+          "id": "b",
+          "text": "casos de grave e urgente necessidade pública, assim reconhecida pela Justiça Eleitoral."
+        },
+        {
+          "id": "c",
+          "text": "publicidade de serviços de saúde, que dispensa qualquer reconhecimento da Justiça Eleitoral."
+        },
+        {
+          "id": "d",
+          "text": "peças veiculadas exclusivamente em redes sociais oficiais, que não se enquadram no conceito de publicidade institucional."
+        },
+        {
+          "id": "e",
+          "text": "divulgação de balanço de obras, desde que não contenha imagens do candidato à reeleição."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A lei ressalva apenas a grave e urgente necessidade pública reconhecida pela Justiça Eleitoral. A alternativa C erra ao presumir que a área da saúde dispensa esse reconhecimento."
+    },
+    {
+      "id": "q5",
+      "domain": "Campanhas e briefing",
+      "text": "A sequência que representa corretamente as etapas de planejamento e execução de uma campanha é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "estratégia, diagnóstico, conceito criativo, execução, plano de mídia, avaliação final."
+        },
+        {
+          "id": "b",
+          "text": "diagnóstico, conceito criativo, estratégia, avaliação, plano de mídia, execução final."
+        },
+        {
+          "id": "c",
+          "text": "conceito criativo, diagnóstico, estratégia, plano de mídia, execução, avaliação."
+        },
+        {
+          "id": "d",
+          "text": "diagnóstico, estratégia, conceito criativo, plano de mídia, execução, avaliação."
+        },
+        {
+          "id": "e",
+          "text": "diagnóstico, plano de mídia, estratégia, conceito criativo, avaliação, execução final."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Primeiro se entende o problema e o público (diagnóstico), depois se define a estratégia, o conceito criativo e o plano de mídia, e então se executa e avalia. A alternativa C inverte diagnóstico e criação."
+    },
+    {
+      "id": "q6",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Sobre a publicidade dos órgãos públicos, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deve priorizar informações de interesse da população, como serviços, direitos e prazos."
+        },
+        {
+          "id": "b",
+          "text": "Não pode utilizar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores."
+        },
+        {
+          "id": "c",
+          "text": "Deve observar as restrições do período eleitoral previstas na legislação, como a vedação nos três meses anteriores ao pleito."
+        },
+        {
+          "id": "d",
+          "text": "Pode ser usada para divulgar a imagem pessoal do gestor, se a peça informar também algum serviço público."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Incluir um serviço na peça não legitima a promoção pessoal, que continua vedada pelo art. 37, §1º. As demais alternativas descrevem corretamente os limites da publicidade pública."
+    },
+    {
+      "id": "q7",
+      "domain": "Lei Orgânica do Município",
+      "text": "Nos termos do art. 44, parágrafo único, da Lei Orgânica de Pinhais, o parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de:",
+      "options": [
+        {
+          "id": "a",
+          "text": "dois terços dos membros da Câmara Municipal"
+        },
+        {
+          "id": "b",
+          "text": "maioria absoluta dos membros da Câmara Municipal"
+        },
+        {
+          "id": "c",
+          "text": "maioria simples, presente a maioria absoluta dos vereadores"
+        },
+        {
+          "id": "d",
+          "text": "três quintos dos membros da Câmara Municipal"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O parecer do Tribunal de Contas só é afastado por dois terços dos membros da Câmara (art. 44, parágrafo único, e art. 30, I). A maioria absoluta é o quórum para rejeitar veto, não para contrariar o parecer prévio."
+    },
+    {
+      "id": "q8",
+      "domain": "Lei Orgânica do Município",
+      "text": "Considere as afirmativas sobre a Lei de Acesso à Informação (Lei nº 12.527/2011), aplicável também aos municípios.\n\nI. Os órgãos públicos devem divulgar, independentemente de requerimento, informações de interesse coletivo, como dados sobre despesas e repasses (transparência ativa).\nII. Qualquer interessado pode apresentar pedido de acesso a informações aos órgãos públicos, sendo o acesso a regra e o sigilo a exceção.\nIII. O solicitante deve justificar os motivos do pedido para que a informação lhe seja fornecida.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A LAI prevê a transparência ativa e a publicidade como regra. A afirmativa III é falsa porque a lei veda exigências relativas aos motivos da solicitação."
+    },
+    {
+      "id": "q9",
+      "domain": "Campanhas e briefing",
+      "text": "Para uma campanha de vacinação voltada a idosos, o cartaz foi criado com texto corrido em fonte pequena e tom humorístico informal. Antes da impressão em larga escala, a medida mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "imprimir toda a tiragem e avaliar a reação depois, pois o teste só é possível após a veiculação."
+        },
+        {
+          "id": "b",
+          "text": "submeter a peça apenas à aprovação do gabinete, já que o público não deve opinar sobre a criação nem sobre o tom."
+        },
+        {
+          "id": "c",
+          "text": "ampliar o texto para incluir todas as informações técnicas sobre as vacinas disponíveis e seus fabricantes, reforçando a credibilidade."
+        },
+        {
+          "id": "d",
+          "text": "realizar teste da peça com amostra do público-alvo, checando legibilidade, compreensão e tom, e ajustar o necessário."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O teste de peça com o público-alvo antecipa problemas de legibilidade e de tom antes do investimento. Acrescentar texto técnico (C) agravaria o problema de leitura."
+    },
+    {
+      "id": "q10",
+      "domain": "Lei Orgânica do Município",
+      "text": "Um cidadão protocola pedido de cópia de contrato firmado pela prefeitura. O servidor responsável exige que ele explique para que pretende usar o documento. Segundo a Lei de Acesso à Informação, a exigência:",
+      "options": [
+        {
+          "id": "a",
+          "text": "é legítima, pois a justificativa permite avaliar se o uso pretendido será compatível com o interesse público e com a finalidade do documento."
+        },
+        {
+          "id": "b",
+          "text": "é legítima apenas se o contrato tiver valor superior ao limite de dispensa de licitação."
+        },
+        {
+          "id": "c",
+          "text": "é indevida, pois a lei veda exigir os motivos determinantes do pedido de informações de interesse público."
+        },
+        {
+          "id": "d",
+          "text": "é obrigatória quando o solicitante for pessoa jurídica, mas dispensável para pessoa física."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A LAI proíbe exigir do solicitante os motivos do pedido de informações de interesse público. A distinção por valor do contrato ou por tipo de solicitante não existe na lei."
+    },
+    {
+      "id": "q11",
+      "domain": "Lei Orgânica do Município",
+      "text": "Segundo o art. 41 da Lei Orgânica de Pinhais, se o Prefeito deixar passar o prazo de quinze dias úteis, contados do recebimento do projeto aprovado pela Câmara, sem se manifestar:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o projeto será considerado vetado tacitamente e retornará à Câmara para nova apreciação"
+        },
+        {
+          "id": "b",
+          "text": "o silêncio equivale à sanção, cabendo ao Presidente da Câmara promulgar a lei se o Prefeito não o fizer em quarenta e oito horas"
+        },
+        {
+          "id": "c",
+          "text": "o projeto será arquivado, só podendo ser reapresentado na sessão legislativa seguinte"
+        },
+        {
+          "id": "d",
+          "text": "o Presidente da Câmara poderá vetá-lo parcialmente, comunicando o Prefeito em quarenta e oito horas"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Decorrido o prazo de quinze dias úteis, o silêncio do Prefeito implica sanção (art. 41, §3º). Se ele não promulgar em quarenta e oito horas, o Presidente da Câmara promulga (§7º). Não existe veto tácito."
+    },
+    {
+      "id": "q12",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A publicação de atos oficiais no diário oficial (imprensa oficial) tem como função principal:",
+      "options": [
+        {
+          "id": "a",
+          "text": "substituir as campanhas de comunicação com a população, atingindo massivamente o público leigo."
+        },
+        {
+          "id": "b",
+          "text": "divulgar as realizações da gestão com linguagem promocional e imagens institucionais, fortalecendo o vínculo com os cidadãos."
+        },
+        {
+          "id": "c",
+          "text": "servir de canal de relacionamento da prefeitura com jornalistas, substituindo o envio de releases e notas."
+        },
+        {
+          "id": "d",
+          "text": "dar publicidade legal aos atos administrativos e normativos, condição de sua eficácia e do controle social."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O diário oficial cumpre o princípio da publicidade, dando validade e eficácia formal aos atos. Não é canal promocional nem substitui a comunicação dirigida ao cidadão ou à imprensa."
+    },
+    {
+      "id": "q13",
+      "domain": "Campanhas e briefing",
+      "text": "A coerência entre meios em uma campanha significa:",
+      "options": [
+        {
+          "id": "a",
+          "text": "manter unidade de conceito, identidade visual e mensagem em todos os canais, adaptando linguagem e formato a cada um."
+        },
+        {
+          "id": "b",
+          "text": "reproduzir exatamente a mesma peça, sem alterações, em cartaz, rádio, redes sociais e televisão, para reforçar a lembrança."
+        },
+        {
+          "id": "c",
+          "text": "utilizar o maior número possível de canais, independentemente do hábito de consumo de mídia do público."
+        },
+        {
+          "id": "d",
+          "text": "criar para cada canal um conceito diferente, para que o público não perceba repetição."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Coerência é unidade com adaptação ao formato. Replicar a mesma peça (B) ignora as particularidades de cada meio, e conceitos distintos (D) fragmentam a campanha."
+    },
+    {
+      "id": "q14",
+      "domain": "Lei Orgânica do Município",
+      "text": "O art. 8º da Lei Orgânica de Pinhais veda ao Município diversas condutas. Assinale a alternativa que NÃO corresponde a uma delas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recusar fé aos documentos públicos"
+        },
+        {
+          "id": "b",
+          "text": "criar distinções entre brasileiros ou preferências entre pessoas políticas"
+        },
+        {
+          "id": "c",
+          "text": "embaraçar o funcionamento de cultos religiosos ou igrejas"
+        },
+        {
+          "id": "d",
+          "text": "manter com representantes de cultos religiosos relações de dependência ou aliança"
+        },
+        {
+          "id": "e",
+          "text": "firmar convênios ou consórcios com a União, o Estado ou outros Municípios"
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "Convênios e consórcios são expressamente permitidos pelo art. 3º, para execução de lei, serviço ou decisão. As demais condutas constam das vedações do art. 8º; no caso dos cultos, a única ressalva é a colaboração de interesse público, na forma da lei."
+    },
+    {
+      "id": "q15",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Na rotina de uma assessoria de comunicação municipal, o instrumento utilizado para apresentar à imprensa um fato de interesse público e sugerir pauta é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o release, com as informações do fato e contato para esclarecimentos."
+        },
+        {
+          "id": "b",
+          "text": "o briefing de criação, documento que orienta o designer na produção das peças e define prazos e formatos."
+        },
+        {
+          "id": "c",
+          "text": "o plano de mídia, que define os veículos pagos e a frequência das inserções."
+        },
+        {
+          "id": "d",
+          "text": "o manual de identidade visual, que estabelece as regras de aplicação da marca."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O release é o material enviado a jornalistas para sugerir pauta. Os demais são instrumentos internos de criação, mídia paga e padronização visual, e não de relacionamento com a imprensa."
+    },
+    {
+      "id": "q16",
+      "domain": "Campanhas e briefing",
+      "text": "Em campanhas da administração pública, é exemplo de restrição a ser registrada no briefing:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o objetivo de comunicação definido para a campanha, que orienta toda a criação e a mensuração posterior."
+        },
+        {
+          "id": "b",
+          "text": "o público-alvo prioritário da ação, com seu perfil, hábitos de consumo de mídia e região de residência."
+        },
+        {
+          "id": "c",
+          "text": "a mensagem principal que se deseja transmitir, com o tom de voz e os argumentos de apoio previstos."
+        },
+        {
+          "id": "d",
+          "text": "a obrigatoriedade de seguir o manual de identidade visual e as vedações legais, como a de promoção pessoal e a do período eleitoral."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Restrições são limites que condicionam a criação, como regras de identidade visual e vedações legais. Objetivo, público e mensagem são elementos do briefing, mas não restrições."
+    },
+    {
+      "id": "q17",
+      "domain": "Lei Orgânica do Município",
+      "text": "Perderá o mandato o Vereador de Pinhais que deixar de comparecer, em cada sessão legislativa, a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "metade das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
+        },
+        {
+          "id": "b",
+          "text": "dois terços das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
+        },
+        {
+          "id": "c",
+          "text": "um terço das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
+        },
+        {
+          "id": "d",
+          "text": "um terço das sessões ordinárias e extraordinárias, mesmo que em licença ou missão autorizada"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O art. 17, III, prevê a perda do mandato por faltas a um terço (a \"terça parte\") das sessões ordinárias em cada sessão legislativa, ressalvadas a licença e a missão autorizada pela Câmara. Sessões extraordinárias não entram nessa conta."
+    },
+    {
+      "id": "q18",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A Lei nº 12.232/2010 dispõe, em linhas gerais, sobre:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o acesso a informações públicas e o dever de transparência dos órgãos da administração direta e indireta."
+        },
+        {
+          "id": "b",
+          "text": "as regras de propaganda eleitoral, as condutas vedadas aos agentes públicos e as sanções aplicáveis em campanha."
+        },
+        {
+          "id": "c",
+          "text": "normas gerais para licitação e contratação de serviços de publicidade prestados por agências de propaganda."
+        },
+        {
+          "id": "d",
+          "text": "a regulamentação da profissão de publicitário e do registro de agências no órgão de classe."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A Lei 12.232/2010 trata da licitação e contratação de serviços de publicidade por agências. A alternativa A descreve a Lei 12.527/2011 e a B, a Lei 9.504/1997."
+    },
+    {
+      "id": "q19",
+      "domain": "Campanhas e briefing",
+      "text": "Em uma campanha de vacinação, o indicador que melhor mede o resultado final, e não apenas o alcance da comunicação, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o número de visualizações do vídeo da campanha nas redes sociais oficiais da prefeitura."
+        },
+        {
+          "id": "b",
+          "text": "a quantidade de cartazes distribuídos nas unidades de saúde."
+        },
+        {
+          "id": "c",
+          "text": "o número de curtidas e compartilhamentos das publicações."
+        },
+        {
+          "id": "d",
+          "text": "a variação da cobertura vacinal do público-alvo."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A cobertura vacinal mede o efeito real da campanha sobre o comportamento. Visualizações, cartazes e curtidas medem entrega e alcance, não resultado."
+    },
+    {
+      "id": "q20",
+      "domain": "Lei Orgânica do Município",
+      "text": "Sobre a iniciativa das leis em Pinhais, considere as afirmativas:\n\nI. Lei que cria cargos no Poder Executivo e aumenta a remuneração dos servidores é de iniciativa privativa do Prefeito.\nII. Lei que cria cargos no Poder Legislativo e fixa a respectiva remuneração é de iniciativa privativa da Mesa Executiva da Câmara.\nIII. Lei que fixa os subsídios dos agentes políticos do Município é de iniciativa privativa do Prefeito.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "I e II estão corretas (art. 36, inciso I, e parágrafo único, inciso I). A III é falsa: a fixação dos subsídios dos agentes políticos é de iniciativa privativa da Mesa Executiva da Câmara (art. 36, parágrafo único)."
+    },
+    {
+      "id": "q21",
+      "domain": "Lei Orgânica do Município",
+      "text": "Nos termos do art. 97 da Lei Orgânica de Pinhais, o Município aplicará anualmente na manutenção e desenvolvimento do ensino, no mínimo:",
+      "options": [
+        {
+          "id": "a",
+          "text": "quinze por cento da receita resultante de impostos, excluídas as transferências"
+        },
+        {
+          "id": "b",
+          "text": "vinte e cinco por cento da receita resultante de impostos, compreendida a proveniente de transferências"
+        },
+        {
+          "id": "c",
+          "text": "vinte e cinco por cento da receita de impostos próprios, excluída a proveniente de transferências"
+        },
+        {
+          "id": "d",
+          "text": "trinta por cento da receita resultante de impostos, compreendida a proveniente de transferências"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O art. 97 fixa o mínimo de vinte e cinco por cento da receita resultante de impostos, incluindo a proveniente de transferências. A alternativa C acerta o percentual, mas erra ao excluir as transferências."
+    },
+    {
+      "id": "q22",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Um jornal local publica que as obras de uma creche estão paradas por falta de pagamento, o que não procede. A atitude mais adequada da assessoria de comunicação é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignorar a publicação, para não dar visibilidade ao assunto e evitar ampliar a repercussão."
+        },
+        {
+          "id": "b",
+          "text": "enviar nota de esclarecimento com dados verificáveis, como cronograma e medições, pelos canais oficiais e ao próprio veículo."
+        },
+        {
+          "id": "c",
+          "text": "divulgar nota atacando o jornal e questionando a credibilidade de seus profissionais perante os leitores."
+        },
+        {
+          "id": "d",
+          "text": "responder apenas pelo perfil pessoal do prefeito, com linguagem informal, para aproximar-se do público."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O relacionamento com a imprensa exige resposta institucional, factual e transparente. Atacar o veículo (C) ou usar perfil pessoal (D) foge do caráter institucional e pode configurar promoção pessoal."
+    },
+    {
+      "id": "q23",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre os tipos de campanha de comunicação pública, considere:\n\nI. Campanhas informativas comunicam fatos, prazos e serviços, como a mudança no horário de atendimento de um posto de saúde.\nII. Campanhas educativas buscam, de forma continuada, mudar hábitos e comportamentos, como o descarte correto de resíduos.\nIII. Campanhas de saúde pública devem restringir-se ao caráter informativo, sendo vedado o caráter educativo.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "III, apenas."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "I e II definem corretamente as campanhas informativas e educativas. A III é falsa, pois o art. 37, §1º, admite expressamente o caráter educativo na publicidade pública."
+    },
+    {
+      "id": "q24",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Considere as afirmativas sobre publicidade institucional e legislação:\n\nI. O art. 37, §1º, da Constituição Federal admite publicidade de caráter educativo, informativo ou de orientação social, vedada a promoção pessoal.\nII. A Lei nº 9.504/1997 veda a publicidade institucional nos três meses anteriores ao pleito, ressalvada a grave e urgente necessidade pública reconhecida pela Justiça Eleitoral.\nIII. A vedação do art. 37, §1º, aplica-se apenas durante o período eleitoral, sendo livre o uso de nomes e imagens de autoridades nos demais meses.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II reproduzem corretamente a CF e a Lei 9.504/1997. A III é falsa: a vedação à promoção pessoal vale o ano todo, e a restrição eleitoral é uma regra adicional."
+    },
+    {
+      "id": "q25",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "São atribuições típicas de uma assessoria de comunicação de prefeitura, EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "julgar processos disciplinares contra servidores do município."
+        },
+        {
+          "id": "b",
+          "text": "produzir releases e notas oficiais e atender às demandas de jornalistas."
+        },
+        {
+          "id": "c",
+          "text": "acompanhar o noticiário sobre a prefeitura (clipping) e subsidiar respostas institucionais."
+        },
+        {
+          "id": "d",
+          "text": "orientar a aplicação correta da identidade visual e dos símbolos oficiais nas peças."
+        },
+        {
+          "id": "e",
+          "text": "apoiar o preparo de porta-vozes e a comunicação com o público interno."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Julgar processos disciplinares é função de comissões e autoridades administrativas, não da comunicação. As demais alternativas são rotinas típicas da assessoria, como a relação com a imprensa e a padronização visual."
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "id": "cpd-03-producao-imagens-1",
+  "title": "Produção gráfica e tratamento de imagens #1",
+  "description": "Questões sobre processos de impressão, cor e resolução, tratamento de imagens digitais e organização de softwares e arquivos de design gráfico.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Prefeitura Municipal de Pinhais (PR)"
+  },
+  "passingScore": 70,
+  "durationMinutes": 30,
+  "domains": [
+    "Produção gráfica",
+    "Sistemas de cor e resolução",
+    "Imagens digitais",
+    "Softwares e arquivos"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Softwares e arquivos",
+      "text": "Softwares como Photoshop e GIMP são classificados, quanto à função principal, como:",
+      "options": [
+        {
+          "id": "a",
+          "text": "editores de ilustração vetorial, voltados à criação de logotipos e ícones escaláveis a partir de caminhos e curvas."
+        },
+        {
+          "id": "b",
+          "text": "editores de imagem rasterizada (bitmap), voltados ao tratamento e ao retoque de fotografias e composições por pixels."
+        },
+        {
+          "id": "c",
+          "text": "softwares de diagramação, voltados à organização de textos e imagens em publicações de várias páginas e revistas."
+        },
+        {
+          "id": "d",
+          "text": "softwares de modelagem tridimensional, voltados à criação de objetos com volume, iluminação e texturas."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Photoshop e GIMP trabalham sobretudo com pixels e servem a fotos e composições. Vetoriais são Illustrator, CorelDRAW, Affinity Designer e Inkscape; diagramação é InDesign, Scribus ou Affinity Publisher."
+    },
+    {
+      "id": "q2",
+      "domain": "Produção gráfica",
+      "text": "Em um arquivo destinado à impressão gráfica, a sangria corresponde a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "uma extensão da arte além da linha de corte final, que compensa a tolerância do refile e evita filetes brancos nas bordas."
+        },
+        {
+          "id": "b",
+          "text": "uma margem interna à linha de corte, onde textos e elementos importantes devem ficar para não serem cortados no acabamento."
+        },
+        {
+          "id": "c",
+          "text": "pequenos traços posicionados fora da área útil, nos cantos da folha, que indicam onde a guilhotina deve cortar."
+        },
+        {
+          "id": "d",
+          "text": "uma faixa em branco reservada na borda da folha para que a pinça da máquina segure o papel, sem impressão nessa área."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A sangria estende fundos e imagens além do corte para absorver a tolerância do refile. A margem interna descrita é a margem de segurança, e os traços nos cantos são as marcas de corte."
+    },
+    {
+      "id": "q3",
+      "domain": "Imagens digitais",
+      "text": "Uma vantagem característica das imagens vetoriais, como logotipos, em relação às rasterizadas é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "reproduzirem melhor transições sutis de tom, como as de uma fotografia, graças ao uso de pixels de grande profundidade de cor."
+        },
+        {
+          "id": "b",
+          "text": "poderem ser ampliadas ou reduzidas sem perda de nitidez, pois são descritas por fórmulas matemáticas (caminhos) e não por pixels."
+        },
+        {
+          "id": "c",
+          "text": "dispensarem qualquer conversão de cor, já que não são afetadas pelos modos RGB ou CMYK usados na produção gráfica."
+        },
+        {
+          "id": "d",
+          "text": "permitirem retoque pixel a pixel, como correção de pele e remoção de manchas, com maior precisão."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Vetores independem de resolução, mas não são ideais para fotografias nem para retoque por pixel. Também possuem cores definidas em modos como RGB ou CMYK."
+    },
+    {
+      "id": "q4",
+      "domain": "Imagens digitais",
+      "text": "Assinale a alternativa INCORRETA sobre formatos de imagem.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O PNG suporta transparência por canal alfa e utiliza compressão sem perdas, sendo adequado a logotipos e gráficos."
+        },
+        {
+          "id": "b",
+          "text": "O GIF limita-se a uma paleta de até 256 cores e permite animações simples, sendo comum em pequenos ícones e banners de páginas da web."
+        },
+        {
+          "id": "c",
+          "text": "O formato TIFF utiliza obrigatoriamente compressão com perdas, razão pela qual é pouco empregado em produção gráfica profissional."
+        },
+        {
+          "id": "d",
+          "text": "O JPG utiliza compressão com perdas e é adequado a fotografias, nas quais pequenas alterações são pouco perceptíveis."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O TIFF pode ser salvo sem compressão ou com compressão sem perdas e é muito usado em produção gráfica. As demais afirmativas descrevem corretamente PNG, GIF e JPG."
+    },
+    {
+      "id": "q5",
+      "domain": "Produção gráfica",
+      "text": "Assinale a alternativa INCORRETA sobre processos de impressão.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A rotogravura utiliza matriz plana de alumínio sensibilizada e é a opção mais econômica para tiragens pequenas e prazos curtos."
+        },
+        {
+          "id": "b",
+          "text": "O offset transfere a imagem da chapa para uma blanqueta de borracha e desta para o papel, sendo muito utilizado em tiragens médias e altas."
+        },
+        {
+          "id": "c",
+          "text": "A serigrafia faz a tinta passar por uma tela com áreas bloqueadas e permite imprimir em suportes variados, como tecido, plástico e vidro."
+        },
+        {
+          "id": "d",
+          "text": "A flexografia emprega matriz em relevo de material flexível e é muito aplicada em embalagens, rótulos, sacolas e etiquetas adesivas."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A rotogravura usa cilindros gravados em baixo-relevo, de custo elevado, sendo viável apenas em tiragens muito grandes. A afirmativa sobre o offset é verdadeira e não deve ser confundida com o erro."
+    },
+    {
+      "id": "q6",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Qual é a principal razão para especificar uma cor Pantone (cor especial) na identidade visual de uma instituição?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obter reprodução consistente da cor, pois ela é uma tinta pré-misturada, impressa em chapa própria, e não uma combinação de CMYK."
+        },
+        {
+          "id": "b",
+          "text": "Reduzir o custo de impressão, já que a cor especial dispensa a chapa adicional exigida pela quadricromia convencional."
+        },
+        {
+          "id": "c",
+          "text": "Garantir que a cor seja idêntica no monitor e no papel, pois o sistema Pantone elimina as diferenças entre RGB e impressão."
+        },
+        {
+          "id": "d",
+          "text": "Ampliar a resolução da arte, pois as cores especiais são impressas com retícula mais fina que a usada no CMYK."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A cor especial é uma tinta própria e garante consistência entre impressões. Ela costuma aumentar o custo por exigir chapa extra e não elimina diferenças entre tela e papel."
+    },
+    {
+      "id": "q7",
+      "domain": "Produção gráfica",
+      "text": "Um designer precisa especificar o papel de um cartão de visita e de um folheto. Em relação à gramatura do papel, é correto afirmar que ela:",
+      "options": [
+        {
+          "id": "a",
+          "text": "indica a espessura exata da folha em micrômetros, de modo que papéis de mesma gramatura têm a mesma rigidez e o mesmo toque, e costuma constar da ficha técnica."
+        },
+        {
+          "id": "b",
+          "text": "mede o nível de brilho da superfície do papel, e por isso o couché fosco possui menor gramatura que o couché brilho."
+        },
+        {
+          "id": "c",
+          "text": "representa o tamanho da folha em relação à série A, sendo definida pelo formato e não pela massa do papel."
+        },
+        {
+          "id": "d",
+          "text": "expressa a massa do papel por metro quadrado, e valores mais altos, como 300 g/m², costumam indicar folhas mais pesadas e rígidas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Gramatura é massa por área (g/m²). Espessura é outra grandeza: papéis de mesma gramatura podem ter espessuras e rigidezes diferentes, e o brilho nada tem a ver com ela."
+    },
+    {
+      "id": "q8",
+      "domain": "Produção gráfica",
+      "text": "Uma folha no formato A3 (297 x 420 mm), dobrada ao meio no sentido do lado maior, resulta em duas folhas no formato:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A4 (210 x 297 mm)."
+        },
+        {
+          "id": "b",
+          "text": "A5 (148 x 210 mm)."
+        },
+        {
+          "id": "c",
+          "text": "B4 (250 x 353 mm)."
+        },
+        {
+          "id": "d",
+          "text": "A2 (420 x 594 mm)."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Na série A, cada formato é a metade do anterior: dobrando-se A3 obtém-se A4. A5 seria o resultado de dobrar o A4, e A2 é o dobro do A3."
+    },
+    {
+      "id": "q9",
+      "domain": "Softwares e arquivos",
+      "text": "Assinale a alternativa INCORRETA sobre categorias de software de design.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O CorelDRAW é um editor de imagens exclusivamente rasterizado, sem recursos de desenho vetorial."
+        },
+        {
+          "id": "b",
+          "text": "O GIMP é um software livre de edição de imagens rasterizadas, com recursos de retoque, camadas e máscaras."
+        },
+        {
+          "id": "c",
+          "text": "O Inkscape é um software livre de ilustração vetorial, que utiliza o formato SVG como formato nativo de arquivo."
+        },
+        {
+          "id": "d",
+          "text": "O Scribus é um software livre de diagramação, com suporte a cores CMYK e exportação de PDF para impressão."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O CorelDRAW é um software de ilustração vetorial. As demais alternativas descrevem corretamente GIMP, Inkscape e Scribus."
+    },
+    {
+      "id": "q10",
+      "domain": "Imagens digitais",
+      "text": "Considere as afirmativas sobre formatos de imagem.\nI. O WebP admite compressão com e sem perdas e pode armazenar transparência.\nII. O GIF é limitado a uma paleta de até 256 cores e permite animações simples.\nIII. O JPG utiliza compressão sem perdas e por isso é o formato ideal para logotipos com bordas nítidas e fundo transparente.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II estão corretas. O JPG usa compressão com perdas, gera artefatos em bordas nítidas e não suporta transparência."
+    },
+    {
+      "id": "q11",
+      "domain": "Imagens digitais",
+      "text": "Um designer abre uma fotografia em JPG, edita e a salva novamente em JPG várias vezes ao longo do projeto, e passa a notar blocos e artefatos. Qual prática evitaria o problema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar a resolução do JPG antes de cada novo salvamento, para que o programa recupere os detalhes perdidos na compressão anterior."
+        },
+        {
+          "id": "b",
+          "text": "Converter o arquivo para GIF a cada etapa de edição, já que esse formato preserva todos os tons da fotografia original."
+        },
+        {
+          "id": "c",
+          "text": "Salvar o JPG em qualidade mínima na primeira gravação, o que impede perdas adicionais nos salvamentos seguintes do arquivo."
+        },
+        {
+          "id": "d",
+          "text": "Manter um arquivo mestre sem perdas ou editável, como TIFF ou o formato nativo com camadas, e exportar o JPG só na entrega."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Cada novo salvamento em JPG recomprime a imagem e acumula perdas. O GIF reduz a paleta a 256 cores, e aumentar a resolução não recupera dados perdidos."
+    },
+    {
+      "id": "q12",
+      "domain": "Produção gráfica",
+      "text": "O padrão PDF/X, muito citado em especificações de gráficas, destina-se a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduzir ao máximo o tamanho do arquivo para a web, convertendo as imagens para RGB e removendo as fontes incorporadas, para acelerar o carregamento."
+        },
+        {
+          "id": "b",
+          "text": "padronizar a troca de arquivos para produção gráfica, restringindo recursos problemáticos e exigindo fontes incorporadas e condição de impressão."
+        },
+        {
+          "id": "c",
+          "text": "permitir a edição completa do arquivo original, mantendo camadas, textos editáveis e objetos do software de criação, mesmo após a exportação."
+        },
+        {
+          "id": "d",
+          "text": "garantir que o arquivo seja impresso com a mesma cor em qualquer equipamento, dispensando perfis de cor e provas de impressão."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "PDF/X é um subconjunto do PDF voltado à troca confiável para impressão. Ele reduz riscos, mas não dispensa perfis nem provas de cor."
+    },
+    {
+      "id": "q13",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Por que o preto (K) é incluído no sistema CMYK, e não apenas ciano, magenta e amarelo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque o preto amplia o gamut do CMYK para além do alcance do RGB, permitindo reproduzir cores mais saturadas, como verdes e azuis intensos."
+        },
+        {
+          "id": "b",
+          "text": "Porque o preto é a quarta cor primária do modelo subtrativo, ao lado de ciano, magenta e amarelo, sendo indispensável para reproduzir qualquer matiz."
+        },
+        {
+          "id": "c",
+          "text": "Porque a mistura das três tintas coloridas produz um tom escuro acastanhado, e não um preto puro, e o preto dá nitidez ao texto."
+        },
+        {
+          "id": "d",
+          "text": "Porque o preto impede que o papel absorva o excesso de tinta colorida e evita o repasse para o verso da folha durante a secagem."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Pigmentos reais não geram preto profundo apenas com C, M e Y, e o K melhora textos e reduz consumo de tinta. As primárias subtrativas são apenas ciano, magenta e amarelo."
+    },
+    {
+      "id": "q14",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Quanto aos modos de cor de um editor de imagens, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O modo Bitmap utiliza 1 bit por pixel, de modo que cada pixel é apenas preto ou branco, sem tons intermediários de cinza."
+        },
+        {
+          "id": "b",
+          "text": "O modo Grayscale de 8 bits por canal representa 256 níveis de cinza, do preto puro ao branco puro, sem informação de cor."
+        },
+        {
+          "id": "c",
+          "text": "O modo Indexed (cor indexada) permite armazenar milhões de cores simultâneas, pois cada pixel recebe um valor RGB independente."
+        },
+        {
+          "id": "d",
+          "text": "O modo Lab separa a luminosidade (L) das informações de cor (a e b) e não depende de um dispositivo específico, ao contrário de RGB e CMYK."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O modo indexado trabalha com uma paleta limitada, de no máximo 256 cores. As demais descrições de Bitmap, Grayscale e Lab estão corretas."
+    },
+    {
+      "id": "q15",
+      "domain": "Produção gráfica",
+      "text": "Considere as afirmativas sobre o limite total de cobertura de tinta (TAC).\nI. Corresponde à soma dos percentuais de ciano, magenta, amarelo e preto em um mesmo ponto da imagem.\nII. É um valor único e universal de 400%, aplicável a todos os papéis e processos de impressão.\nIII. Valores excessivos podem causar secagem lenta, repasse da tinta para a folha seguinte e manchas.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "I e III estão corretas. O limite adequado varia conforme o papel e o processo, sendo menor em papéis não revestidos, e por isso II é falsa."
+    },
+    {
+      "id": "q16",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Considere as afirmativas sobre profundidade de bits em imagens digitais.\nI. Um canal de 8 bits armazena apenas 8 níveis tonais, e por isso uma imagem RGB de 8 bits por canal possui somente 512 cores.\nII. Imagens de 16 bits por canal armazenam mais níveis tonais, o que reduz o surgimento de faixas (banding) em ajustes tonais intensos.\nIII. Uma imagem RGB de 8 bits por canal tem 24 bits por pixel, resultando em cerca de 16,7 milhões de cores possíveis.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "Um canal de 8 bits tem 256 níveis (2 elevado a 8), o que torna I falsa: 256 x 256 x 256 resulta em cerca de 16,7 milhões. II e III estão corretas."
+    },
+    {
+      "id": "q17",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Uma imagem RGB com laranjas muito vibrantes foi convertida para CMYK com perfil de papel não revestido, e as cores ficaram visivelmente menos saturadas. A explicação mais adequada é que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a conversão removeu pixels da imagem, reduzindo a resolução e, por consequência, a saturação percebida pelo observador na impressão."
+        },
+        {
+          "id": "b",
+          "text": "o arquivo estava corrompido, pois uma conversão correta preserva exatamente a saturação do RGB, e o defeito deve ser corrigido regravando o arquivo."
+        },
+        {
+          "id": "c",
+          "text": "cores fora do gamut do perfil de destino foram mapeadas para tons reproduzíveis, menos saturados, o que é esperado e previsível com prova de tela."
+        },
+        {
+          "id": "d",
+          "text": "o canal preto (K) foi descartado na conversão, e sem ele nenhuma cor saturada pode ser reproduzida, mesmo com ciano, magenta e amarelo."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A mudança de aparência decorre do gamut menor do destino, e papel não revestido reduz ainda mais a saturação. Isso não envolve perda de resolução nem arquivo corrompido."
+    },
+    {
+      "id": "q18",
+      "domain": "Softwares e arquivos",
+      "text": "A regra de backup 3-2-1 recomenda manter:",
+      "options": [
+        {
+          "id": "a",
+          "text": "três cópias dos dados em uma mesma mídia, em dois locais distintos, com uma delas criptografada e atualizada semanalmente."
+        },
+        {
+          "id": "b",
+          "text": "três mídias diferentes, duas cópias mantidas em um mesmo local e uma terceira cópia mantida apenas na nuvem."
+        },
+        {
+          "id": "c",
+          "text": "um backup completo, dois incrementais e um diferencial por semana, todos guardados na mesma sala do servidor."
+        },
+        {
+          "id": "d",
+          "text": "três cópias dos dados, em dois tipos de mídia diferentes, com uma das cópias fora do local de trabalho (offsite)."
+        },
+        {
+          "id": "e",
+          "text": "três versões do arquivo, em dois formatos diferentes, salvas em uma mesma pasta do projeto, com um nome único."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A regra prevê três cópias, duas mídias diferentes e uma cópia fora do local de trabalho. Cópias na mesma pasta ou no mesmo local não protegem contra falha de equipamento ou desastre."
+    },
+    {
+      "id": "q19",
+      "domain": "Imagens digitais",
+      "text": "Ao ampliar uma imagem rasterizada por reamostragem (interpolação), de 800 para 3200 px de largura, o resultado é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o software recupera os detalhes originais da cena, pois a interpolação reconstrói a informação perdida na captura da imagem."
+        },
+        {
+          "id": "b",
+          "text": "a imagem é convertida em vetor, o que permite novas ampliações sem perda de nitidez e edição por pontos de ancoragem."
+        },
+        {
+          "id": "c",
+          "text": "o software calcula novos pixels a partir dos vizinhos, sem recuperar detalhes inexistentes, o que costuma resultar em suavização."
+        },
+        {
+          "id": "d",
+          "text": "a resolução óptica da câmera é ampliada, e a imagem passa a ter a mesma nitidez de uma captura em 3200 px feita pelo sensor."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A interpolação apenas estima valores de novos pixels a partir dos existentes, sem criar detalhes reais. Ela não vetoriza a imagem nem altera a captura original."
+    },
+    {
+      "id": "q20",
+      "domain": "Imagens digitais",
+      "text": "Um logotipo com sombra suave sobre fundo transparente será publicado em um site com fundos de cores variadas. Entre os formatos rasterizados, o mais adequado é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "PNG, que oferece canal alfa com transparência parcial gradual e cores completas, sem perdas de qualidade."
+        },
+        {
+          "id": "b",
+          "text": "GIF, que suporta transparência apenas total (pixel opaco ou transparente) e limita a paleta a 256 cores por imagem exibida."
+        },
+        {
+          "id": "c",
+          "text": "JPG, que oferece compressão eficiente e preserva as áreas transparentes por meio do canal alfa."
+        },
+        {
+          "id": "d",
+          "text": "TIFF, que é aceito pela maioria dos navegadores e ideal para exibição em páginas da web."
+        },
+        {
+          "id": "e",
+          "text": "BMP, formato sem compressão que gera arquivos leves e é o padrão para sombras em páginas da web."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O PNG permite transparência parcial, o que reproduz a sombra suave. O GIF só admite transparência total e o JPG não suporta transparência."
+    },
+    {
+      "id": "q21",
+      "domain": "Softwares e arquivos",
+      "text": "Considere as afirmativas sobre organização de arquivos digitais.\nI. É recomendável que os nomes de arquivos contenham espaços, acentos e símbolos, para facilitar a leitura por pessoas.\nII. Uma única cópia dos arquivos no mesmo computador de trabalho é suficiente, desde que o disco seja novo.\nIII. Organizar as pastas por projeto, separando arquivos de trabalho, recursos e entregas, facilita a localização e o backup.\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Apenas III está correta. Espaços e símbolos podem causar problemas entre sistemas, e uma única cópia não é backup."
+    },
+    {
+      "id": "q22",
+      "domain": "Produção gráfica",
+      "text": "Uma secretaria precisa de cinco cartazes em formato A0 para um evento que ocorrerá em dois dias. O processo de impressão mais adequado, por prazo e custo, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o offset de folha, que exige chapas e ajuste de máquina e só se torna econômico em tiragens maiores do que a pedida."
+        },
+        {
+          "id": "b",
+          "text": "a impressão digital de grande formato, em plotter, que dispensa matrizes e produz poucas unidades rapidamente."
+        },
+        {
+          "id": "c",
+          "text": "a rotogravura, que depende de cilindros gravados e é indicada para tiragens altíssimas, como as de revistas."
+        },
+        {
+          "id": "d",
+          "text": "a flexografia com clichês em relevo, que é direcionada a embalagens e exige preparo prévio das matrizes."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Para poucas unidades em grande formato e prazo curto, a plotter é adequada por não exigir matrizes. Offset, rotogravura e flexografia têm custos de preparo que só se diluem em grandes tiragens."
+    },
+    {
+      "id": "q23",
+      "domain": "Softwares e arquivos",
+      "text": "Para enviar a arte final de um impresso a uma gráfica, o formato de entrega mais indicado, salvo orientação diferente da gráfica, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "JPG exportado em baixa resolução para a web, por ser leve e abrir em qualquer equipamento sem erros de fonte."
+        },
+        {
+          "id": "b",
+          "text": "PDF de alta qualidade para impressão, preferencialmente PDF/X, com fontes incorporadas, sangria e marcas de corte conforme a especificação."
+        },
+        {
+          "id": "c",
+          "text": "Arquivo aberto, sem as fontes e as imagens vinculadas, para que a gráfica substitua o que faltar por equivalentes."
+        },
+        {
+          "id": "d",
+          "text": "PNG em RGB de 72 ppi exportado da tela, que preserva a transparência dos elementos e abre em qualquer equipamento."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O PDF para impressão traz o conteúdo fechado e padronizado. Arquivos de web ou abertos sem vínculos geram erros e alterações de cor e de tipografia."
+    },
+    {
+      "id": "q24",
+      "domain": "Sistemas de cor e resolução",
+      "text": "Um folheto será impresso em offset apenas com tinta preta e uma cor Pantone, sem quadricromia. Quantas chapas de impressão serão necessárias, no mínimo, por lado impresso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma chapa, pois a cor especial é impressa sobre a chapa do preto."
+        },
+        {
+          "id": "b",
+          "text": "Duas chapas, uma para a tinta preta e outra para a tinta da cor especial escolhida."
+        },
+        {
+          "id": "c",
+          "text": "Três chapas, pois toda cor especial exige uma chapa de apoio em branco."
+        },
+        {
+          "id": "d",
+          "text": "Quatro chapas, pois o offset sempre separa o trabalho em ciano, magenta, amarelo e preto."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Cada tinta usada exige uma chapa própria, e aqui são duas tintas. Não há chapa de apoio, e a separação CMYK só é feita quando se usa quadricromia."
+    },
+    {
+      "id": "q25",
+      "domain": "Softwares e arquivos",
+      "text": "O preflight, realizado antes do envio de um arquivo para produção, consiste em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "revisar o conteúdo textual e a aprovação do cliente, conferindo ortografia e adequação da mensagem, antes da diagramação final do material."
+        },
+        {
+          "id": "b",
+          "text": "imprimir uma prova de cor contratual em equipamento calibrado, para que o cliente aprove a cor antes da tiragem final do material."
+        },
+        {
+          "id": "c",
+          "text": "compactar o arquivo e criar uma cópia de segurança em outra mídia, para evitar a perda de dados antes do envio dos arquivos à gráfica."
+        },
+        {
+          "id": "d",
+          "text": "verificar tecnicamente o arquivo, checando fontes, resolução das imagens, espaço de cor, sangria e cobertura de tinta."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Preflight é a checagem técnica do arquivo. Revisão de texto, prova de cor e backup são etapas importantes, mas diferentes."
+    }
+  ]
+}
