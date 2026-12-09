@@ -24,5 +24,7 @@ export interface Attempt {
 }
 export interface AppState {
   version: 1; registered: string[]; completed: string[]; lastMode: Mode;
+  /** Set once the built-in certifications have been registered by default. */
+  seeded?: boolean;
   attempts: Record<string, Attempt>;
 }

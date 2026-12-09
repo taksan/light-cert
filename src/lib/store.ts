@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { exams } from './quizzes';
 import type { AppState, Attempt, Mode, Quiz } from './types';
 
 const KEY = 'certevolve.state';
@@ -7,17 +8,24 @@ const empty: AppState = { version: 1, registered: [], completed: [], lastMode: '
 let storageOk = true;
 const listeners = new Set<() => void>();
 
+/** Certifications that ship with the app start registered, once; unregistering afterwards sticks. */
+function withDefaults(s: AppState): AppState {
+  if (s.seeded) return s;
+  const ids = exams.map((g) => g.exam.id);
+  return { ...s, seeded: true, registered: [...new Set([...s.registered, ...ids])] };
+}
+
 function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const p = JSON.parse(raw);
-      if (p?.version === 1) return { ...empty, ...p };
+      if (p?.version === 1) return withDefaults({ ...empty, ...p });
     }
   } catch {
     storageOk = false;
   }
-  return { ...empty };
+  return withDefaults({ ...empty });
 }
 
 let state = load();
