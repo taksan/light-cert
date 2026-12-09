@@ -1,7 +1,7 @@
 {
   "id": "cpd-institucional-lom",
-  "title": "Comunicação institucional e Lei Orgânica do Município",
-  "description": "Questões sobre a Lei Orgânica e os princípios da administração pública municipal, a comunicação institucional e a publicidade pública, e o planejamento de campanhas e briefing.",
+  "title": "Comunicação institucional e Lei Orgânica de Pinhais",
+  "description": "Lei Orgânica do Município de Pinhais, publicidade pública, campanhas e briefing.",
   "exam": {
     "id": "concurso-publico-de-design",
     "name": "Concurso Público de Design",
@@ -18,29 +18,29 @@
     {
       "id": "q1",
       "domain": "Lei Orgânica do Município",
-      "text": "A lei orgânica municipal, prevista no art. 29 da Constituição Federal, pode ser corretamente descrita como:",
+      "text": "Segundo o art. 1º da Lei Orgânica do Município de Pinhais, o município é:",
       "options": [
         {
           "id": "a",
-          "text": "lei complementar federal que uniformiza a organização política e administrativa de todos os municípios brasileiros."
+          "text": "entidade política integrante da federação brasileira, com autonomia política e administrativa, mas dependente do Estado do Paraná para a gestão de suas finanças"
         },
         {
           "id": "b",
-          "text": "lei básica do município, espécie de constituição local, que organiza seus poderes nos limites das Constituições Federal e Estadual."
+          "text": "entidade política integrante da federação brasileira, pessoa jurídica de direito público interno, com autonomia política, administrativa e financeira"
         },
         {
           "id": "c",
-          "text": "decreto expedido pelo prefeito, após consulta à Câmara, para regulamentar a estrutura administrativa, as secretarias e os órgãos da prefeitura."
+          "text": "divisão administrativa do Estado do Paraná, pessoa jurídica de direito público interno, com autonomia administrativa e financeira, mas sem autonomia política"
         },
         {
           "id": "d",
-          "text": "lei ordinária estadual que fixa as competências de cada município, editada pela Assembleia Legislativa."
+          "text": "pessoa jurídica de direito público externo, integrante da federação brasileira, com autonomia política, administrativa e financeira"
         }
       ],
       "correct": [
         "b"
       ],
-      "explanation": "A lei orgânica é a norma fundamental do município, elaborada por ele próprio, o que a faz equivaler a uma constituição local. Não é lei federal ou estadual, pois a auto-organização é manifestação da autonomia municipal."
+      "explanation": "O art. 1º define o município como entidade política da federação, pessoa jurídica de direito público interno, com autonomia política, administrativa e financeira. As demais alternativas trocam um desses elementos: a autonomia financeira, a autonomia política ou a natureza \"interna\" do direito público."
     },
     {
       "id": "q2",
@@ -99,29 +99,29 @@
     {
       "id": "q4",
       "domain": "Lei Orgânica do Município",
-      "text": "De acordo com o art. 29 da Constituição Federal, a lei orgânica do município deve ser votada em:",
+      "text": "O art. 13 da Lei Orgânica de Pinhais fixa em 17 vereadores a composição da Câmara Municipal, respeitado o limite da Emenda Constitucional nº 58/2009, para a faixa populacional de:",
       "options": [
         {
           "id": "a",
-          "text": "turno único, por maioria simples dos vereadores presentes, e sancionada pelo prefeito em até quinze dias."
+          "text": "120.000 a 160.000 habitantes"
         },
         {
           "id": "b",
-          "text": "dois turnos, com interstício mínimo de trinta dias entre eles, e aprovada por maioria absoluta dos membros da Câmara."
+          "text": "mais de 160.000 e até 300.000 habitantes"
         },
         {
           "id": "c",
-          "text": "três turnos, com interstício mínimo de dez dias entre eles, e aprovada por três quintos dos membros da Câmara."
+          "text": "até 80.000 habitantes"
         },
         {
           "id": "d",
-          "text": "dois turnos, intervalo mínimo de dez dias e dois terços dos membros da Câmara."
+          "text": "80.000 a 120.000 habitantes"
         }
       ],
       "correct": [
         "d"
       ],
-      "explanation": "O art. 29 exige dois turnos, interstício mínimo de dez dias e aprovação por dois terços dos membros da Câmara. A alternativa B troca o intervalo e o quórum, detalhes que costumam ser cobrados."
+      "explanation": "O inciso I do art. 13 associa os 17 vereadores à faixa de 80.000 a 120.000 habitantes. A faixa de 120.000 a 160.000 corresponde a 19 vereadores (inciso II), e as faixas maiores, a 21."
     },
     {
       "id": "q5",
@@ -180,29 +180,29 @@
     {
       "id": "q7",
       "domain": "Lei Orgânica do Município",
-      "text": "A Constituição Federal de 1988, em seus arts. 1º e 18, atribui ao município a condição de:",
+      "text": "Segundo o art. 22 da Lei Orgânica de Pinhais, a legislatura dura quatro anos e cada sessão legislativa compreende dois períodos, a saber:",
       "options": [
         {
           "id": "a",
-          "text": "ente federado dotado de autonomia política, administrativa e financeira, ao lado da União, dos Estados e do Distrito Federal, nos termos do art. 18."
+          "text": "de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro"
         },
         {
           "id": "b",
-          "text": "divisão administrativa do estado, sem capacidade própria de legislar e subordinada à Assembleia Legislativa para tudo que decidir."
+          "text": "de 1º de fevereiro a 30 de junho e de 1º de agosto a 22 de dezembro"
         },
         {
           "id": "c",
-          "text": "entidade autárquica estadual, com autonomia limitada à execução de serviços delegados pelo governo do estado."
+          "text": "de 2 de fevereiro a 17 de julho e de 1º de setembro a 15 de dezembro"
         },
         {
           "id": "d",
-          "text": "ente político de competência meramente executiva, cujas leis dependem de aprovação estadual para vigorar."
+          "text": "de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro"
         }
       ],
       "correct": [
         "a"
       ],
-      "explanation": "Na CF/88 o município é ente federado, com autonomia própria e competências legislativas definidas no art. 30. As alternativas B, C e D tratam o município como mera subdivisão do estado, o que era a lógica pré-1988."
+      "explanation": "O §1º do art. 22 fixa os períodos de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. As demais alternativas trocam uma das datas. Pelo §3º, a sessão legislativa não é interrompida sem a aprovação da lei de diretrizes orçamentárias."
     },
     {
       "id": "q8",
@@ -265,33 +265,33 @@
     {
       "id": "q10",
       "domain": "Lei Orgânica do Município",
-      "text": "O art. 30 da Constituição Federal estabelece que compete aos municípios:",
+      "text": "Segundo o art. 34, I, da Lei Orgânica de Pinhais, a proposta de emenda à própria Lei Orgânica será:",
       "options": [
         {
           "id": "a",
-          "text": "legislar sobre direito civil, comercial e penal, quando houver peculiaridade ou interesse local que justifique a regra municipal."
+          "text": "discutida e votada em turno único, considerando-se aprovada pela maioria absoluta dos membros da Câmara"
         },
         {
           "id": "b",
-          "text": "instituir normas gerais de licitação e contratação que substituam as editadas pela União."
+          "text": "discutida e votada em dois turnos, com interstício mínimo de trinta dias, e aprovada por três quintos dos vereadores"
         },
         {
           "id": "c",
-          "text": "legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber."
+          "text": "discutida e votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos votos em ambos"
         },
         {
           "id": "d",
-          "text": "organizar e manter as polícias civil e militar no âmbito do seu território."
+          "text": "discutida e votada em dois turnos, com interstício mínimo de dez dias, e aprovada pela maioria absoluta dos membros da Câmara"
         },
         {
           "id": "e",
-          "text": "criar tributos de competência da União e dos estados, quando houver omissão do ente competente."
+          "text": "discutida e votada em turno único, exigindo-se dois terços dos votos, e submetida em seguida à sanção do Prefeito"
         }
       ],
       "correct": [
         "c"
       ],
-      "explanation": "O art. 30, I e II, trata do interesse local e da competência suplementar. Direito civil, comercial e penal (A) são de competência privativa da União, mesmo que o interesse seja local."
+      "explanation": "O art. 34, I, exige dois turnos, interstício mínimo de dez dias e dois terços dos votos da Câmara em ambos os turnos. Conforme o inciso II, a emenda aprovada é promulgada pela Mesa da Câmara, sem sanção do Prefeito."
     },
     {
       "id": "q11",
@@ -354,29 +354,29 @@
     {
       "id": "q13",
       "domain": "Lei Orgânica do Município",
-      "text": "O caput do art. 37 da Constituição Federal elenca os princípios da administração pública (legalidade, impessoalidade, moralidade, publicidade e eficiência). Assinale a alternativa INCORRETA sobre eles.",
+      "text": "O art. 60 da Lei Orgânica de Pinhais submete a administração pública, direta e indireta, aos princípios do art. 37 da Constituição Federal e menciona expressamente, além dos de legalidade, impessoalidade, moralidade, publicidade e eficiência, os princípios da:",
       "options": [
         {
           "id": "a",
-          "text": "A publicidade impõe, como regra, a divulgação dos atos oficiais, ressalvadas as hipóteses legais de sigilo."
+          "text": "proporcionalidade e finalidade"
         },
         {
           "id": "b",
-          "text": "A impessoalidade impede que realizações do poder público sejam apresentadas como feitos pessoais do governante."
+          "text": "razoabilidade e finalidade"
         },
         {
           "id": "c",
-          "text": "A legalidade permite ao administrador fazer tudo o que a lei não proíbe, como ocorre com o particular."
+          "text": "razoabilidade e motivação"
         },
         {
           "id": "d",
-          "text": "A eficiência exige que o serviço público seja prestado com qualidade, rapidez e uso adequado dos recursos."
+          "text": "segurança jurídica e motivação"
         }
       ],
       "correct": [
         "c"
       ],
-      "explanation": "Para o administrador público, a legalidade significa fazer apenas o que a lei autoriza; a regra de que se pode fazer o que a lei não proíbe vale para o particular."
+      "explanation": "O art. 60 lista legalidade, impessoalidade, moralidade, publicidade, razoabilidade, eficiência e motivação. Finalidade, proporcionalidade e segurança jurídica são princípios reconhecidos pela doutrina, mas não constam nessa lista do artigo."
     },
     {
       "id": "q14",
@@ -439,29 +439,29 @@
     {
       "id": "q16",
       "domain": "Lei Orgânica do Município",
-      "text": "Nos termos da Constituição Federal, a fiscalização contábil, financeira e orçamentária do município é exercida:",
+      "text": "Nos termos do art. 44, parágrafo único, da Lei Orgânica de Pinhais, o parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de:",
       "options": [
         {
           "id": "a",
-          "text": "pela Câmara Municipal, mediante controle externo com o auxílio do Tribunal de Contas, e pelos sistemas de controle interno de cada Poder."
+          "text": "dois terços dos membros da Câmara Municipal"
         },
         {
           "id": "b",
-          "text": "pelo prefeito, por meio da controladoria interna, dispensado qualquer controle externo do Legislativo ou do Tribunal de Contas."
+          "text": "maioria absoluta dos membros da Câmara Municipal"
         },
         {
           "id": "c",
-          "text": "pelo Poder Judiciário estadual, que aprova previamente cada despesa realizada pela prefeitura."
+          "text": "maioria simples, presente a maioria absoluta dos vereadores"
         },
         {
           "id": "d",
-          "text": "pela Assembleia Legislativa do estado, que julga anualmente as contas de todos os municípios."
+          "text": "três quintos dos membros da Câmara Municipal"
         }
       ],
       "correct": [
         "a"
       ],
-      "explanation": "O art. 31 da CF atribui o controle externo à Câmara Municipal, com auxílio do Tribunal de Contas, somado ao controle interno de cada Poder. Não cabe à Assembleia Legislativa julgar as contas municipais."
+      "explanation": "O parecer do Tribunal de Contas só é afastado por dois terços dos membros da Câmara (art. 44, parágrafo único, e art. 30, I). A maioria absoluta é o quórum para rejeitar veto, não para contrariar o parecer prévio."
     },
     {
       "id": "q17",
@@ -694,29 +694,29 @@
     {
       "id": "q25",
       "domain": "Lei Orgânica do Município",
-      "text": "Quando a Constituição Federal permite ao município suplementar a legislação federal e a estadual no que couber (art. 30, II), isso significa que o município pode:",
+      "text": "Segundo o art. 41 da Lei Orgânica de Pinhais, se o Prefeito deixar passar o prazo de quinze dias úteis, contados do recebimento do projeto aprovado pela Câmara, sem se manifestar:",
       "options": [
         {
           "id": "a",
-          "text": "revogar leis federais e estaduais que considere incompatíveis com a realidade local e com as necessidades de seus munícipes."
+          "text": "o projeto será considerado vetado tacitamente e retornará à Câmara para nova apreciação"
         },
         {
           "id": "b",
-          "text": "editar normas que complementem e detalhem a legislação federal e estadual, adaptando-as ao local sem contrariá-las."
+          "text": "o silêncio equivale à sanção, cabendo ao Presidente da Câmara promulgar a lei se o Prefeito não o fizer em quarenta e oito horas"
         },
         {
           "id": "c",
-          "text": "dispensar o cumprimento de normas federais em matérias de interesse local, por força de sua autonomia."
+          "text": "o projeto será arquivado, só podendo ser reapresentado na sessão legislativa seguinte"
         },
         {
           "id": "d",
-          "text": "legislar sobre qualquer matéria de competência privativa da União, desde que a lei orgânica o autorize."
+          "text": "o Presidente da Câmara poderá vetá-lo parcialmente, comunicando o Prefeito em quarenta e oito horas"
         }
       ],
       "correct": [
         "b"
       ],
-      "explanation": "Suplementar é complementar e detalhar a norma de outro ente, adaptando-a ao local. O município não revoga nem dispensa normas federais ou estaduais, e a lei orgânica não amplia competências privativas da União."
+      "explanation": "Decorrido o prazo de quinze dias úteis, o silêncio do Prefeito implica sanção (art. 41, §3º). Se ele não promulgar em quarenta e oito horas, o Presidente da Câmara promulga (§7º). Não existe veto tácito."
     },
     {
       "id": "q26",
@@ -775,33 +775,33 @@
     {
       "id": "q28",
       "domain": "Lei Orgânica do Município",
-      "text": "De acordo com a Constituição Federal, compete ao município, EXCETO:",
+      "text": "O art. 8º da Lei Orgânica de Pinhais veda ao Município diversas condutas. Assinale a alternativa que NÃO corresponde a uma delas.",
       "options": [
         {
           "id": "a",
-          "text": "organizar e prestar, diretamente ou sob regime de concessão, os serviços públicos de interesse local."
+          "text": "recusar fé aos documentos públicos"
         },
         {
           "id": "b",
-          "text": "instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas."
+          "text": "criar distinções entre brasileiros ou preferências entre pessoas políticas"
         },
         {
           "id": "c",
-          "text": "promover o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano."
+          "text": "embaraçar o funcionamento de cultos religiosos ou igrejas"
         },
         {
           "id": "d",
-          "text": "manter, com cooperação técnica e financeira da União e do estado, programas de educação infantil e de ensino fundamental."
+          "text": "manter com representantes de cultos religiosos relações de dependência ou aliança"
         },
         {
           "id": "e",
-          "text": "legislar sobre direito civil, comercial e processual, ainda que a matéria interesse apenas ao município."
+          "text": "firmar convênios ou consórcios com a União, o Estado ou outros Municípios"
         }
       ],
       "correct": [
         "e"
       ],
-      "explanation": "Direito civil, comercial e processual são de competência privativa da União (art. 22). As demais alternativas reproduzem competências do art. 30."
+      "explanation": "Convênios e consórcios são expressamente permitidos pelo art. 3º, para execução de lei, serviço ou decisão. As demais condutas constam das vedações do art. 8º; no caso dos cultos, a única ressalva é a colaboração de interesse público, na forma da lei."
     },
     {
       "id": "q29",
@@ -860,29 +860,29 @@
     {
       "id": "q31",
       "domain": "Lei Orgânica do Município",
-      "text": "O art. 37, §4º, da Constituição Federal prevê que os atos de improbidade administrativa importarão, na forma e gradação previstas em lei:",
+      "text": "Perderá o mandato o Vereador de Pinhais que deixar de comparecer, em cada sessão legislativa, a:",
       "options": [
         {
           "id": "a",
-          "text": "a pena de reclusão e a perda da nacionalidade do agente, sem prejuízo da ação civil."
+          "text": "metade das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
         },
         {
           "id": "b",
-          "text": "apenas a advertência e a suspensão do servidor por até noventa dias, sem reflexos sobre o patrimônio nem sobre a função pública."
+          "text": "dois terços das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
         },
         {
           "id": "c",
-          "text": "a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação penal cabível."
+          "text": "um terço das sessões ordinárias, salvo se em licença ou missão autorizada pela Câmara"
         },
         {
           "id": "d",
-          "text": "a demissão automática e a inelegibilidade perpétua, independentemente de decisão judicial ou de processo administrativo."
+          "text": "um terço das sessões ordinárias e extraordinárias, mesmo que em licença ou missão autorizada"
         }
       ],
       "correct": [
         "c"
       ],
-      "explanation": "O dispositivo enumera suspensão de direitos políticos, perda da função pública, indisponibilidade de bens e ressarcimento ao erário. A alternativa D erra ao prever consequências automáticas, sem processo."
+      "explanation": "O art. 17, III, prevê a perda do mandato por faltas a um terço (a \"terça parte\") das sessões ordinárias em cada sessão legislativa, ressalvadas a licença e a missão autorizada pela Câmara. Sessões extraordinárias não entram nessa conta."
     },
     {
       "id": "q32",
@@ -945,29 +945,29 @@
     {
       "id": "q34",
       "domain": "Lei Orgânica do Município",
-      "text": "Quanto à organização dos poderes no município, é correto afirmar que:",
+      "text": "O art. 67 da Lei Orgânica de Pinhais garante a gratuidade do transporte coletivo urbano aos maiores de:",
       "options": [
         {
           "id": "a",
-          "text": "o Legislativo é exercido pela Câmara de Vereadores e o Executivo pelo prefeito, auxiliado por secretários."
+          "text": "sessenta e cinco anos"
         },
         {
           "id": "b",
-          "text": "o Legislativo é exercido por assembleia municipal bicameral, e o Executivo, por colegiado de secretários."
+          "text": "sessenta anos"
         },
         {
           "id": "c",
-          "text": "o município possui Executivo, Legislativo e Judiciário próprios, este exercido por juízes municipais eleitos pela população local."
+          "text": "setenta anos"
         },
         {
           "id": "d",
-          "text": "o prefeito exerce o Executivo e também integra a Câmara, com direito a voto em todas as deliberações."
+          "text": "setenta e cinco anos"
         }
       ],
       "correct": [
         "a"
       ],
-      "explanation": "No município há Executivo (prefeito) e Legislativo (Câmara de Vereadores). Não existe Judiciário municipal, e prefeito não integra a Câmara, em respeito à separação dos poderes."
+      "explanation": "O art. 67 garante a gratuidade do transporte coletivo urbano aos maiores de sessenta e cinco anos. Os sessenta anos costumam ser lembrados por outras normas de proteção ao idoso, mas não são o critério desse artigo."
     },
     {
       "id": "q35",
@@ -1026,7 +1026,7 @@
     {
       "id": "q37",
       "domain": "Lei Orgânica do Município",
-      "text": "Sobre o processo legislativo municipal, em linhas gerais, considere:\n\nI. Compreende fases como iniciativa, discussão e votação na Câmara, sanção ou veto pelo prefeito, promulgação e publicação.\nII. A publicação da lei em meio oficial é necessária para que ela produza efeitos perante a população.\nIII. O prefeito pode promulgar e publicar a lei sem que o projeto tenha sido aprovado pela Câmara, se houver urgência.\n\nEstá correto o que se afirma em:",
+      "text": "Sobre a iniciativa das leis em Pinhais, considere as afirmativas:\n\nI. Lei que cria cargos no Poder Executivo e aumenta a remuneração dos servidores é de iniciativa privativa do Prefeito.\nII. Lei que cria cargos no Poder Legislativo e fixa a respectiva remuneração é de iniciativa privativa da Mesa Executiva da Câmara.\nIII. Lei que fixa os subsídios dos agentes políticos do Município é de iniciativa privativa do Prefeito.\n\nEstá correto o que se afirma em:",
       "options": [
         {
           "id": "a",
@@ -1038,11 +1038,11 @@
         },
         {
           "id": "c",
-          "text": "II, apenas."
+          "text": "II e III, apenas."
         },
         {
           "id": "d",
-          "text": "II e III, apenas."
+          "text": "I e III, apenas."
         },
         {
           "id": "e",
@@ -1052,7 +1052,7 @@
       "correct": [
         "b"
       ],
-      "explanation": "As fases descritas em I e a necessidade de publicação em II são corretas. A afirmativa III é falsa: lei municipal depende de aprovação da Câmara, e a urgência não dispensa essa etapa."
+      "explanation": "I e II estão corretas (art. 36, inciso I, e parágrafo único, inciso I). A III é falsa: a fixação dos subsídios dos agentes políticos é de iniciativa privativa da Mesa Executiva da Câmara (art. 36, parágrafo único)."
     },
     {
       "id": "q38",
@@ -1115,29 +1115,29 @@
     {
       "id": "q40",
       "domain": "Lei Orgânica do Município",
-      "text": "Sobre o controle social da administração pública municipal, considere:\n\nI. Pode ser exercido por conselhos municipais de políticas públicas, como saúde e educação.\nII. Audiências públicas e consultas permitem à população acompanhar e opinar sobre decisões e orçamentos.\nIII. Dispensa a divulgação de dados pelo poder público, pois a fiscalização cabe apenas aos vereadores.\n\nEstá correto o que se afirma em:",
+      "text": "Nos termos do art. 97 da Lei Orgânica de Pinhais, o Município aplicará anualmente na manutenção e desenvolvimento do ensino, no mínimo:",
       "options": [
         {
           "id": "a",
-          "text": "I, apenas."
+          "text": "quinze por cento da receita resultante de impostos, excluídas as transferências"
         },
         {
           "id": "b",
-          "text": "I e II, apenas."
+          "text": "vinte e cinco por cento da receita resultante de impostos, compreendida a proveniente de transferências"
         },
         {
           "id": "c",
-          "text": "II e III, apenas."
+          "text": "vinte e cinco por cento da receita de impostos próprios, excluída a proveniente de transferências"
         },
         {
           "id": "d",
-          "text": "I, II e III."
+          "text": "trinta por cento da receita resultante de impostos, compreendida a proveniente de transferências"
         }
       ],
       "correct": [
         "b"
       ],
-      "explanation": "Conselhos e audiências públicas são instrumentos clássicos de controle social. A afirmativa III é falsa: o controle social depende de transparência, e a fiscalização não cabe apenas aos vereadores."
+      "explanation": "O art. 97 fixa o mínimo de vinte e cinco por cento da receita resultante de impostos, incluindo a proveniente de transferências. A alternativa C acerta o percentual, mas erra ao excluir as transferências."
     },
     {
       "id": "q41",
@@ -1281,29 +1281,29 @@
     {
       "id": "q46",
       "domain": "Lei Orgânica do Município",
-      "text": "A elaboração da própria lei orgânica pela Câmara Municipal, sem necessidade de sanção do prefeito, é manifestação da capacidade municipal de:",
+      "text": "Segundo o art. 53 da Lei Orgânica de Pinhais, sem licença da Câmara Municipal o Prefeito não poderá afastar-se:",
       "options": [
         {
           "id": "a",
-          "text": "autoadministração, que permite ao município organizar e prestar seus serviços públicos e arrecadar seus tributos."
+          "text": "do Município por mais de trinta dias consecutivos, nem do País por mais de quinze dias"
         },
         {
           "id": "b",
-          "text": "autogoverno, que permite eleger prefeito, vice-prefeito e vereadores."
+          "text": "do Município por mais de dez dias consecutivos, nem do País por mais de trinta dias"
         },
         {
           "id": "c",
-          "text": "autolegislação, que permite editar leis sobre assuntos de interesse local."
+          "text": "do Município por mais de quinze dias consecutivos, nem do País por mais de trinta dias"
         },
         {
           "id": "d",
-          "text": "auto-organização, que permite ao município reger-se por lei orgânica própria, nos limites constitucionais."
+          "text": "do Município por mais de quinze dias consecutivos, nem do País por qualquer tempo"
         }
       ],
       "correct": [
         "d"
       ],
-      "explanation": "A capacidade de se organizar por lei orgânica própria é a auto-organização (art. 29). A autolegislação (C) refere-se à edição de leis ordinárias e demais atos normativos sobre matérias de competência local."
+      "explanation": "O art. 53 limita a ausência do Município a quinze dias consecutivos sem licença da Câmara e proíbe a saída do País por qualquer tempo sem essa licença. As demais alternativas trocam os prazos ou criam uma tolerância para o exterior."
     },
     {
       "id": "q47",
@@ -1370,29 +1370,29 @@
     {
       "id": "q49",
       "domain": "Lei Orgânica do Município",
-      "text": "Sobre a investidura e a remuneração de servidores, de acordo com o art. 37 da Constituição Federal, assinale a alternativa INCORRETA.",
+      "text": "De acordo com o art. 18, §1º, da Lei Orgânica de Pinhais, a Vereadora gestante licenciada pela Câmara não perde o mandato e mantém a remuneração pelo prazo de:",
       "options": [
         {
           "id": "a",
-          "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público, ressalvadas as nomeações para cargos em comissão."
+          "text": "noventa dias, sem extensão aos casos de adoção"
         },
         {
           "id": "b",
-          "text": "Os cargos em comissão são de livre nomeação e exoneração e destinam-se apenas às atribuições de direção, chefia e assessoramento."
+          "text": "cento e oitenta dias, sem extensão aos casos de adoção"
         },
         {
           "id": "c",
-          "text": "A remuneração dos servidores municipais pode ultrapassar o subsídio do prefeito, desde que haja previsão na lei orgânica."
+          "text": "cento e vinte dias, com o mesmo tratamento no caso de adoção de recém-nascido"
         },
         {
           "id": "d",
-          "text": "A contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público depende de previsão em lei."
+          "text": "cento e vinte dias, com a remuneração reduzida à metade"
         }
       ],
       "correct": [
         "c"
       ],
-      "explanation": "No âmbito municipal, o teto remuneratório é o subsídio do prefeito, e a lei orgânica não pode excedê-lo. As demais alternativas reproduzem regras do art. 37 (concurso, cargos em comissão e contratação temporária)."
+      "explanation": "O art. 18, §1º, assegura cento e vinte dias de licença sem prejuízo da remuneração à vereadora gestante, com o mesmo tratamento para a adoção de recém-nascido. A alternativa D acerta o prazo, mas erra ao reduzir a remuneração."
     },
     {
       "id": "q50",
