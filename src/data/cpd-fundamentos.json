@@ -2,7 +2,7 @@
   "id": "cpd-fundamentos",
   "title": "Fundamentos do design e linguagem visual",
   "description": "Questões sobre fundamentos do design gráfico, teoria das cores, tipografia e princípios de composição e diagramação.",
-  "exam": { "id": "concurso-publico-de-design", "name": "Concurso Público de Design", "provider": "Concurso municipal" },
+  "exam": { "id": "concurso-publico-de-design", "name": "Concurso Público de Design", "provider": "Prefeitura Municipal de Pinhais (PR)" },
   "passingScore": 70,
   "durationMinutes": 60,
   "domains": [
