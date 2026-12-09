@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { Alert, Badge, Button, Card, Modal, Timer } from '../components/ui';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
+import { CatalogGate } from '../components/catalog';
 import { isCorrect, questionState, type QState } from '../lib/scoring';
 import { elapsedOf, finishAttempt, patchAttempt, pauseAttempt, resumeAttempt, useAppState } from '../lib/store';
 import { plural } from '../lib/format';
-import type { Attempt, Question } from '../lib/types';
+import type { Attempt, Question, Quiz } from '../lib/types';
 import s from './pages.module.css';
 
 const STATE_LABEL: Record<QState, string> = {
@@ -48,7 +49,7 @@ function Options({ q, attempt, locked, onPick }: Readonly<OptionsProps>) {
   );
 }
 
-interface NavProps { quiz: NonNullable<ReturnType<typeof quizById>>; attempt: Attempt; onGo: (i: number) => void }
+interface NavProps { quiz: Quiz; attempt: Attempt; onGo: (i: number) => void }
 function Navigator({ quiz, attempt, onGo }: Readonly<NavProps>) {
   const practice = attempt.mode === 'practice';
   return (
@@ -79,6 +80,11 @@ function Navigator({ quiz, attempt, onGo }: Readonly<NavProps>) {
 }
 
 export function Session() {
+  return <CatalogGate standalone><SessionInner /></CatalogGate>;
+}
+
+function SessionInner() {
+  const { quizById } = useCatalog();
   const { id = '' } = useParams();
   const state = useAppState();
   const nav = useNavigate();

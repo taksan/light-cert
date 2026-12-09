@@ -1,0 +1,16 @@
+{
+  "quizzes": [
+    "cpd-01-fundamentos-1.json",
+    "cpd-01-fundamentos-2.json",
+    "cpd-02-identidade-editorial-publicidade-1.json",
+    "cpd-02-identidade-editorial-publicidade-2.json",
+    "cpd-03-producao-imagens-1.json",
+    "cpd-03-producao-imagens-2.json",
+    "cpd-04-digital-video-1.json",
+    "cpd-04-digital-video-2.json",
+    "cpd-05-institucional-lom-1.json",
+    "cpd-05-institucional-lom-2.json",
+    "cpd-06-acessibilidade-direitos-etica-1.json",
+    "cpd-06-acessibilidade-direitos-etica-2.json"
+  ]
+}

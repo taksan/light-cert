@@ -46,3 +46,6 @@
 .track { height: 8px; border-radius: var(--radius-pill); background: var(--bg-sunken); overflow: hidden; }
 .fill { height: 100%; background: var(--accent); border-radius: inherit; }
 .fill.good { background: var(--positive); } .fill.bad { background: var(--danger); }
+
+.skeleton { border-radius: var(--radius-md); background: linear-gradient(90deg, var(--bg-surface) 25%, var(--border-subtle) 50%, var(--bg-surface) 75%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }

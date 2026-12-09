@@ -1,5 +1,4 @@
 import { useSyncExternalStore } from 'react';
-import { exams } from './quizzes';
 import type { AppState, Attempt, Mode, Quiz } from './types';
 
 const KEY = 'certevolve.state';
@@ -8,24 +7,17 @@ const empty: AppState = { version: 1, registered: [], completed: [], lastMode: '
 let storageOk = true;
 const listeners = new Set<() => void>();
 
-/** Certifications that ship with the app start registered, once; unregistering afterwards sticks. */
-function withDefaults(s: AppState): AppState {
-  if (s.seeded) return s;
-  const ids = exams.map((g) => g.exam.id);
-  return { ...s, seeded: true, registered: [...new Set([...s.registered, ...ids])] };
-}
-
 function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const p = JSON.parse(raw);
-      if (p?.version === 1) return withDefaults({ ...empty, ...p });
+      if (p?.version === 1) return { ...empty, ...p };
     }
   } catch {
     storageOk = false;
   }
-  return withDefaults({ ...empty });
+  return { ...empty };
 }
 
 let state = load();
@@ -58,6 +50,15 @@ export const useStorageOk = () => useSyncExternalStore(subscribe, () => storageO
 export const getState = () => state;
 
 const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
+
+/**
+ * Certifications that ship with the app start registered, once the catalog is known.
+ * Runs a single time per device; unregistering afterwards sticks.
+ */
+export function registerDefaults(examIds: string[]) {
+  if (state.seeded || !examIds.length) return;
+  update((s) => ({ ...s, seeded: true, registered: [...new Set([...s.registered, ...examIds])] }));
+}
 
 export const toggleRegistered = (examId: string) =>
   update((s) => ({

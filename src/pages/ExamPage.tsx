@@ -1,13 +1,14 @@
 import { useParams } from 'react-router-dom';
 import { Badge, Button, Card, DomainBars, EmptyState } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { examById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { bestPercent, examStatus, quizStatus } from '../lib/progress';
 import { plural } from '../lib/format';
 import { toggleCompleted, toggleRegistered, useAppState } from '../lib/store';
 import s from './pages.module.css';
 
 export function ExamPage() {
+  const { examById } = useCatalog();
   const { examId = '' } = useParams();
   const g = examById(examId);
   const state = useAppState();
@@ -64,6 +65,7 @@ export function ExamPage() {
 }
 
 function OverallProgress({ examId }: Readonly<{ examId: string }>) {
+  const { examById } = useCatalog();
   const state = useAppState();
   const g = examById(examId);
   if (!g) return null;

@@ -1,4 +1,5 @@
 import { Route, Routes } from 'react-router-dom';
+import { CatalogProvider } from './components/catalog';
 import { AppShell } from './layout/AppShell';
 import { Home } from './pages/Home';
 import { ExamPage } from './pages/ExamPage';
@@ -13,6 +14,7 @@ import { NotFound } from './pages/NotFound';
 
 export function App() {
   return (
+    <CatalogProvider>
     <Routes>
       {/* Focus mode: no shell while answering */}
       <Route path="/attempt/:id" element={<Session />} />
@@ -28,5 +30,6 @@ export function App() {
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
+    </CatalogProvider>
   );
 }

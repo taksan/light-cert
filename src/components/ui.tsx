@@ -105,6 +105,10 @@ export function Drawer({ title, onClose, children }: Readonly<{ title: string; o
   );
 }
 
+export function Skeleton({ height = 16, width = '100%' }: Readonly<{ height?: number; width?: string }>) {
+  return <div className={s.skeleton} style={{ height, width }} aria-hidden="true" />;
+}
+
 export function EmptyState({ title, text, action }: Readonly<{ title: string; text: string; action?: ReactNode }>) {
   return <div className={s.empty}><h2>{title}</h2><p>{text}</p>{action}</div>;
 }

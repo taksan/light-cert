@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Alert, Drawer } from '../components/ui';
 import { Icon, type IconName } from '../components/Icon';
+import { CatalogGate } from '../components/catalog';
 import { useStorageOk } from '../lib/store';
 import s from './shell.module.css';
 
@@ -98,7 +99,7 @@ export function AppShell({ children }: Readonly<{ children?: ReactNode }>) {
                 </Alert>
               </div>
             )}
-            {children ?? <Outlet />}
+            <CatalogGate>{children ?? <Outlet />}</CatalogGate>
           </main>
         </div>
       </div>

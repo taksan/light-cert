@@ -1,27 +1,44 @@
 import type { Exam, Quiz } from './types';
 
-function isQuiz(x: unknown): x is Quiz {
+export interface ExamGroup { exam: Exam; quizzes: Quiz[] }
+
+export function isQuiz(x: unknown): x is Quiz {
   const q = x as Quiz;
   return !!q && typeof q.id === 'string' && !!q.exam?.id && Array.isArray(q.questions) && q.questions.length > 0
     && q.questions.every((n) => Array.isArray(n.options) && n.correct?.every((c) => n.options.some((o) => o.id === c)));
 }
 
-const modules = import.meta.glob<Quiz>('../data/*.json', { eager: true, import: 'default' });
+const SAFE_FILE = /^[\w.-]+\.json$/;
 
-export const quizzes: Quiz[] = Object.entries(modules).flatMap(([path, q]) => {
-  if (isQuiz(q)) return [q];
-  console.warn(`Skipping invalid quiz file: ${path}`);
-  return [];
-});
+async function getJson(url: string, signal?: AbortSignal): Promise<unknown> {
+  // no-cache = always revalidate (cheap 304s), so a new deploy shows up on the next visit.
+  const res = await fetch(url, { cache: 'no-cache', signal });
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return res.json();
+}
 
-export const quizById = (id: string) => quizzes.find((q) => q.id === id);
+/** Loads public/quizzes/index.json and every quiz it lists. Individual bad files are counted, not fatal. */
+export async function loadCatalog(signal?: AbortSignal): Promise<{ quizzes: Quiz[]; failed: number }> {
+  const base = `${import.meta.env.BASE_URL}quizzes/`;
+  const index = (await getJson(`${base}index.json`, signal)) as { quizzes?: unknown };
+  const files = Array.isArray(index?.quizzes) ? index.quizzes.filter((f): f is string => typeof f === 'string' && SAFE_FILE.test(f)) : [];
+  const results = await Promise.allSettled(files.map(async (f) => {
+    const q = await getJson(`${base}${f}`, signal);
+    if (!isQuiz(q)) throw new Error(`${f}: invalid quiz`);
+    return q;
+  }));
+  const quizzes = results.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
+  const failed = results.length - quizzes.length;
+  if (failed) console.warn(`${failed} quiz file(s) could not be loaded`);
+  if (!quizzes.length) throw new Error('No quizzes available');
+  return { quizzes, failed };
+}
 
-export interface ExamGroup { exam: Exam; quizzes: Quiz[] }
-export const exams: ExamGroup[] = Object.values(
-  quizzes.reduce<Record<string, ExamGroup>>((acc, q) => {
-    (acc[q.exam.id] ??= { exam: q.exam, quizzes: [] }).quizzes.push(q);
-    return acc;
-  }, {}),
-).sort((a, b) => a.exam.name.localeCompare(b.exam.name));
-
-export const examById = (id: string) => exams.find((e) => e.exam.id === id);
+export function groupExams(quizzes: Quiz[]): ExamGroup[] {
+  return Object.values(
+    quizzes.reduce<Record<string, ExamGroup>>((acc, q) => {
+      (acc[q.exam.id] ??= { exam: q.exam, quizzes: [] }).quizzes.push(q);
+      return acc;
+    }, {}),
+  ).sort((a, b) => a.exam.name.localeCompare(b.exam.name, 'pt-BR'));
+}

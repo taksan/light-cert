@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Badge, Button, Card, EmptyState, Modal, Sparkline } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { scoreAttempt } from '../lib/scoring';
 import { formatDate } from '../lib/format';
 import { discardAttempt, useAppState } from '../lib/store';
@@ -9,6 +9,7 @@ import type { Attempt } from '../lib/types';
 import s from './pages.module.css';
 
 export function History() {
+  const { quizById } = useCatalog();
   usePageTitle('Histórico de tentativas');
   const state = useAppState();
   const [discard, setDiscard] = useState<Attempt | null>(null);

@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Badge, Button, Card, EmptyState } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { exams, type ExamGroup } from '../lib/quizzes';
+import type { ExamGroup } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { examStatus } from '../lib/progress';
 import { plural } from '../lib/format';
 import { toggleCompleted, toggleRegistered, useAppState } from '../lib/store';
@@ -29,11 +30,12 @@ function ExamCard({ g }: Readonly<{ g: ExamGroup }>) {
 }
 
 export function Home() {
+  const { exams } = useCatalog();
   usePageTitle('Certevolve');
   const state = useAppState();
   const [tab, setTab] = useState<'mine' | 'others'>('mine');
   if (!exams.length) {
-    return <EmptyState title="Nenhuma certificação ainda." text="Adicione um arquivo JSON de simulado em src/data e gere o build novamente." />;
+    return <EmptyState title="Nenhuma certificação ainda." text="Adicione um arquivo JSON de simulado em public/quizzes e gere o build novamente." />;
   }
   const mine = exams.filter((g) => state.registered.includes(g.exam.id));
   const studying = mine.filter((g) => !state.completed.includes(g.exam.id));

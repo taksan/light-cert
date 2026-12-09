@@ -3,7 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { Alert, Button, Card, EmptyState } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { usePageTitle } from '../layout/AppShell';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { inProgressFor } from '../lib/progress';
 import { discardAttempt, startAttempt, useAppState } from '../lib/store';
 import type { Mode } from '../lib/types';
@@ -15,6 +15,7 @@ const MODES: { id: Mode; title: string; blurb: string; features: string[] }[] = 
 ];
 
 export function StartQuiz() {
+  const { quizById } = useCatalog();
   const { id = '' } = useParams();
   const quiz = quizById(id);
   const state = useAppState();

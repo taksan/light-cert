@@ -1,5 +1,4 @@
 import { scoreAttempt } from './scoring';
-import { quizById } from './quizzes';
 import type { AppState, Attempt, Quiz } from './types';
 import type { ExamGroup } from './quizzes';
 
@@ -29,4 +28,3 @@ export function examStatus(s: AppState, g: ExamGroup): ExamStatus {
   return g.quizzes.some((q) => quizStatus(s, q) !== 'not_started') ? 'in_progress' : 'not_started';
 }
 
-export const attemptQuiz = (a: Attempt) => quizById(a.quizId);

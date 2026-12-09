@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { Badge, Button, Card, EmptyState } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { isCorrect } from '../lib/scoring';
 import { useAppState } from '../lib/store';
 import type { Question } from '../lib/types';
@@ -12,6 +12,7 @@ type Filter = 'all' | 'incorrect' | 'marked' | 'unanswered';
 const FILTERS: [Filter, string][] = [['all', 'Todas'], ['incorrect', 'Incorretas'], ['marked', 'Marcadas'], ['unanswered', 'Sem resposta']];
 
 export function Review() {
+  const { quizById } = useCatalog();
   const { id = '' } = useParams();
   const attempt = useAppState().attempts[id];
   const quiz = attempt ? quizById(attempt.quizId) : undefined;

@@ -1,13 +1,14 @@
 import { useParams } from 'react-router-dom';
 import { Alert, Badge, Button, Card, DomainBars, EmptyState } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { scoreAttempt } from '../lib/scoring';
 import { formatDuration } from '../lib/format';
 import { useAppState } from '../lib/store';
 import s from './pages.module.css';
 
 export function Results() {
+  const { quizById } = useCatalog();
   const { id = '' } = useParams();
   const attempt = useAppState().attempts[id];
   const quiz = attempt ? quizById(attempt.quizId) : undefined;

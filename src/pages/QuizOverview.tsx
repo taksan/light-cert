@@ -1,7 +1,7 @@
 import { useParams } from 'react-router-dom';
 import { Badge, Button, Card, EmptyState } from '../components/ui';
 import { usePageTitle } from '../layout/AppShell';
-import { quizById } from '../lib/quizzes';
+import { useCatalog } from '../components/catalog';
 import { bestPercent, finishedFor, inProgressFor } from '../lib/progress';
 import { formatDate, plural } from '../lib/format';
 import { scoreAttempt } from '../lib/scoring';
@@ -9,6 +9,7 @@ import { useAppState } from '../lib/store';
 import s from './pages.module.css';
 
 export function QuizOverview() {
+  const { quizById } = useCatalog();
   const { id = '' } = useParams();
   const quiz = quizById(id);
   const state = useAppState();
