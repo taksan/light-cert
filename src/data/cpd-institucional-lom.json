@@ -1,0 +1,1429 @@
+{
+  "id": "cpd-institucional-lom",
+  "title": "Comunicação institucional e Lei Orgânica do Município",
+  "description": "Questões sobre a Lei Orgânica e os princípios da administração pública municipal, a comunicação institucional e a publicidade pública, e o planejamento de campanhas e briefing.",
+  "exam": {
+    "id": "concurso-publico-de-design",
+    "name": "Concurso Público de Design",
+    "provider": "Concurso municipal"
+  },
+  "passingScore": 70,
+  "durationMinutes": 60,
+  "domains": [
+    "Lei Orgânica do Município",
+    "Comunicação institucional e publicidade pública",
+    "Campanhas e briefing"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Lei Orgânica do Município",
+      "text": "A lei orgânica municipal, prevista no art. 29 da Constituição Federal, pode ser corretamente descrita como:",
+      "options": [
+        {
+          "id": "a",
+          "text": "lei complementar federal que uniformiza a organização política e administrativa de todos os municípios brasileiros."
+        },
+        {
+          "id": "b",
+          "text": "lei básica do município, espécie de constituição local, que organiza seus poderes nos limites das Constituições Federal e Estadual."
+        },
+        {
+          "id": "c",
+          "text": "decreto expedido pelo prefeito, após consulta à Câmara, para regulamentar a estrutura administrativa, as secretarias e os órgãos da prefeitura."
+        },
+        {
+          "id": "d",
+          "text": "lei ordinária estadual que fixa as competências de cada município, editada pela Assembleia Legislativa."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A lei orgânica é a norma fundamental do município, elaborada por ele próprio, o que a faz equivaler a uma constituição local. Não é lei federal ou estadual, pois a auto-organização é manifestação da autonomia municipal."
+    },
+    {
+      "id": "q2",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Segundo o art. 37, §1º, da Constituição Federal, a publicidade dos órgãos públicos deve ter caráter:",
+      "options": [
+        {
+          "id": "a",
+          "text": "promocional, destinada a divulgar as realizações da gestão e a fortalecer a imagem do governo perante a população."
+        },
+        {
+          "id": "b",
+          "text": "comercial, desde que financiada com recursos próprios do ente e voltada a ampliar a arrecadação de tributos."
+        },
+        {
+          "id": "c",
+          "text": "educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal."
+        },
+        {
+          "id": "d",
+          "text": "institucional e político, podendo ser personalizada pelo gestor desde que a peça seja aprovada pelo Legislativo."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O art. 37, §1º, fixa o caráter educativo, informativo ou de orientação social e veda promoção pessoal de autoridades ou servidores. A finalidade promocional (alternativa A) é justamente o que a norma procura evitar."
+    },
+    {
+      "id": "q3",
+      "domain": "Campanhas e briefing",
+      "text": "No planejamento de uma campanha institucional, o briefing é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o relatório final de resultados, elaborado após a veiculação para prestar contas ao órgão contratante."
+        },
+        {
+          "id": "b",
+          "text": "o documento que reúne as informações iniciais do pedido, como objetivo, público-alvo, mensagem, prazo e orçamento, para orientar a criação."
+        },
+        {
+          "id": "c",
+          "text": "a peça-síntese da campanha, que reúne slogan, layout e texto principal já aprovados pelo cliente e prontos para a produção gráfica."
+        },
+        {
+          "id": "d",
+          "text": "o plano de mídia que detalha veículos, inserções e custos de distribuição da campanha."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O briefing é o ponto de partida: reúne as informações que orientam a criação. O relatório final (A) é a avaliação, e o detalhamento de veículos e inserções (D) é o plano de mídia."
+    },
+    {
+      "id": "q4",
+      "domain": "Lei Orgânica do Município",
+      "text": "De acordo com o art. 29 da Constituição Federal, a lei orgânica do município deve ser votada em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "turno único, por maioria simples dos vereadores presentes, e sancionada pelo prefeito em até quinze dias."
+        },
+        {
+          "id": "b",
+          "text": "dois turnos, com interstício mínimo de trinta dias entre eles, e aprovada por maioria absoluta dos membros da Câmara."
+        },
+        {
+          "id": "c",
+          "text": "três turnos, com interstício mínimo de dez dias entre eles, e aprovada por três quintos dos membros da Câmara."
+        },
+        {
+          "id": "d",
+          "text": "dois turnos, intervalo mínimo de dez dias e dois terços dos membros da Câmara."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O art. 29 exige dois turnos, interstício mínimo de dez dias e aprovação por dois terços dos membros da Câmara. A alternativa B troca o intervalo e o quórum, detalhes que costumam ser cobrados."
+    },
+    {
+      "id": "q5",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A comunicação pública distingue-se da propaganda de governo principalmente porque a primeira:",
+      "options": [
+        {
+          "id": "a",
+          "text": "tem como foco o direito do cidadão à informação e o interesse público, e não a promoção da imagem de governantes ou de grupos políticos."
+        },
+        {
+          "id": "b",
+          "text": "limita-se a divulgar informações obrigatórias por lei, sendo vedada qualquer ação de orientação ou educação da população."
+        },
+        {
+          "id": "c",
+          "text": "restringe-se à comunicação interna entre os órgãos da administração, sem contato direto com o cidadão."
+        },
+        {
+          "id": "d",
+          "text": "é produzida por agências contratadas, enquanto a propaganda de governo é feita pela assessoria interna."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A comunicação pública é centrada no cidadão e no interesse público, incluindo informar, orientar e educar. A alternativa B é errada porque a orientação social é expressamente permitida pelo art. 37, §1º."
+    },
+    {
+      "id": "q6",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre o briefing em projetos de design para a administração pública, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deve informar o objetivo da peça, o público-alvo, a mensagem principal, o prazo e os canais de divulgação previstos."
+        },
+        {
+          "id": "b",
+          "text": "Pode ser complementado por perguntas do designer ao solicitante quando houver lacunas ou informações contraditórias."
+        },
+        {
+          "id": "c",
+          "text": "Deve ser elaborado exclusivamente pelo designer, sem participação do órgão solicitante, para evitar interferência na criação."
+        },
+        {
+          "id": "d",
+          "text": "Pode registrar restrições, como a obrigatoriedade de seguir o manual de identidade visual e a legislação sobre publicidade pública."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O briefing parte do solicitante, que conhece o problema, o público e as restrições; o designer o questiona e refina, mas não o elabora sozinho. As demais alternativas descrevem corretamente o conteúdo e o uso do documento."
+    },
+    {
+      "id": "q7",
+      "domain": "Lei Orgânica do Município",
+      "text": "A Constituição Federal de 1988, em seus arts. 1º e 18, atribui ao município a condição de:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ente federado dotado de autonomia política, administrativa e financeira, ao lado da União, dos Estados e do Distrito Federal, nos termos do art. 18."
+        },
+        {
+          "id": "b",
+          "text": "divisão administrativa do estado, sem capacidade própria de legislar e subordinada à Assembleia Legislativa para tudo que decidir."
+        },
+        {
+          "id": "c",
+          "text": "entidade autárquica estadual, com autonomia limitada à execução de serviços delegados pelo governo do estado."
+        },
+        {
+          "id": "d",
+          "text": "ente político de competência meramente executiva, cujas leis dependem de aprovação estadual para vigorar."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Na CF/88 o município é ente federado, com autonomia própria e competências legislativas definidas no art. 30. As alternativas B, C e D tratam o município como mera subdivisão do estado, o que era a lógica pré-1988."
+    },
+    {
+      "id": "q8",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A Lei nº 9.504/1997 (art. 73, VI, b) veda, nos três meses que antecedem o pleito, a publicidade institucional dos órgãos públicos das esferas cujos cargos estejam em disputa. A exceção prevista na lei é para:",
+      "options": [
+        {
+          "id": "a",
+          "text": "campanhas de qualquer natureza, desde que o conteúdo seja previamente aprovado pelo Tribunal de Contas."
+        },
+        {
+          "id": "b",
+          "text": "casos de grave e urgente necessidade pública, assim reconhecida pela Justiça Eleitoral."
+        },
+        {
+          "id": "c",
+          "text": "publicidade de serviços de saúde, que dispensa qualquer reconhecimento da Justiça Eleitoral."
+        },
+        {
+          "id": "d",
+          "text": "peças veiculadas exclusivamente em redes sociais oficiais, que não se enquadram no conceito de publicidade institucional."
+        },
+        {
+          "id": "e",
+          "text": "divulgação de balanço de obras, desde que não contenha imagens do candidato à reeleição."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A lei ressalva apenas a grave e urgente necessidade pública reconhecida pela Justiça Eleitoral. A alternativa C erra ao presumir que a área da saúde dispensa esse reconhecimento."
+    },
+    {
+      "id": "q9",
+      "domain": "Campanhas e briefing",
+      "text": "No fluxo de trabalho de design, o contrabriefing consiste em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "devolver ao solicitante a leitura do pedido, com dúvidas e sugestões de ajuste de escopo, antes de começar a criar."
+        },
+        {
+          "id": "b",
+          "text": "reprovar o briefing recebido e solicitar que o órgão contrate outro profissional para refazê-lo."
+        },
+        {
+          "id": "c",
+          "text": "apresentar ao cliente três propostas de layout, com variações de cor e tipografia, para que ele escolha a que mais lhe agrada."
+        },
+        {
+          "id": "d",
+          "text": "elaborar relatório posterior à campanha comparando as metas previstas com os resultados alcançados."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O contrabriefing é o retorno do criador ao cliente, validando o entendimento do pedido antes de criar. A alternativa C descreve apresentação de alternativas criativas, etapa posterior."
+    },
+    {
+      "id": "q10",
+      "domain": "Lei Orgânica do Município",
+      "text": "O art. 30 da Constituição Federal estabelece que compete aos municípios:",
+      "options": [
+        {
+          "id": "a",
+          "text": "legislar sobre direito civil, comercial e penal, quando houver peculiaridade ou interesse local que justifique a regra municipal."
+        },
+        {
+          "id": "b",
+          "text": "instituir normas gerais de licitação e contratação que substituam as editadas pela União."
+        },
+        {
+          "id": "c",
+          "text": "legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber."
+        },
+        {
+          "id": "d",
+          "text": "organizar e manter as polícias civil e militar no âmbito do seu território."
+        },
+        {
+          "id": "e",
+          "text": "criar tributos de competência da União e dos estados, quando houver omissão do ente competente."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O art. 30, I e II, trata do interesse local e da competência suplementar. Direito civil, comercial e penal (A) são de competência privativa da União, mesmo que o interesse seja local."
+    },
+    {
+      "id": "q11",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Em ano de eleição municipal, a prefeitura quer iniciar, no período de três meses anterior ao pleito, uma campanha de combate à dengue em rádio e outdoors, com a marca da gestão. A orientação mais adequada, considerando a Lei nº 9.504/1997, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "veicular normalmente, pois campanhas de saúde pública não são consideradas publicidade institucional."
+        },
+        {
+          "id": "b",
+          "text": "verificar se a campanha se enquadra na exceção de grave e urgente necessidade pública e obter o reconhecimento da Justiça Eleitoral."
+        },
+        {
+          "id": "c",
+          "text": "veicular apenas em outdoors, pois a vedação alcança somente rádio e televisão, e não os meios de publicidade exterior."
+        },
+        {
+          "id": "d",
+          "text": "manter a campanha, mas retirar a marca da gestão, o que a torna automaticamente permitida no período eleitoral."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dentro dos três meses anteriores ao pleito, só a grave e urgente necessidade pública, reconhecida pela Justiça Eleitoral, afasta a vedação. Retirar a marca da gestão (D) não elimina o caráter de publicidade institucional."
+    },
+    {
+      "id": "q12",
+      "domain": "Campanhas e briefing",
+      "text": "A sequência que representa corretamente as etapas de planejamento e execução de uma campanha é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "estratégia, diagnóstico, conceito criativo, execução, plano de mídia, avaliação final."
+        },
+        {
+          "id": "b",
+          "text": "diagnóstico, conceito criativo, estratégia, avaliação, plano de mídia, execução final."
+        },
+        {
+          "id": "c",
+          "text": "conceito criativo, diagnóstico, estratégia, plano de mídia, execução, avaliação."
+        },
+        {
+          "id": "d",
+          "text": "diagnóstico, estratégia, conceito criativo, plano de mídia, execução, avaliação."
+        },
+        {
+          "id": "e",
+          "text": "diagnóstico, plano de mídia, estratégia, conceito criativo, avaliação, execução final."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Primeiro se entende o problema e o público (diagnóstico), depois se define a estratégia, o conceito criativo e o plano de mídia, e então se executa e avalia. A alternativa C inverte diagnóstico e criação."
+    },
+    {
+      "id": "q13",
+      "domain": "Lei Orgânica do Município",
+      "text": "O caput do art. 37 da Constituição Federal elenca os princípios da administração pública (legalidade, impessoalidade, moralidade, publicidade e eficiência). Assinale a alternativa INCORRETA sobre eles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A publicidade impõe, como regra, a divulgação dos atos oficiais, ressalvadas as hipóteses legais de sigilo."
+        },
+        {
+          "id": "b",
+          "text": "A impessoalidade impede que realizações do poder público sejam apresentadas como feitos pessoais do governante."
+        },
+        {
+          "id": "c",
+          "text": "A legalidade permite ao administrador fazer tudo o que a lei não proíbe, como ocorre com o particular."
+        },
+        {
+          "id": "d",
+          "text": "A eficiência exige que o serviço público seja prestado com qualidade, rapidez e uso adequado dos recursos."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Para o administrador público, a legalidade significa fazer apenas o que a lei autoriza; a regra de que se pode fazer o que a lei não proíbe vale para o particular."
+    },
+    {
+      "id": "q14",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Sobre a publicidade dos órgãos públicos, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deve priorizar informações de interesse da população, como serviços, direitos e prazos."
+        },
+        {
+          "id": "b",
+          "text": "Não pode utilizar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores."
+        },
+        {
+          "id": "c",
+          "text": "Deve observar as restrições do período eleitoral previstas na legislação, como a vedação nos três meses anteriores ao pleito."
+        },
+        {
+          "id": "d",
+          "text": "Pode ser usada para divulgar a imagem pessoal do gestor, se a peça informar também algum serviço público."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Incluir um serviço na peça não legitima a promoção pessoal, que continua vedada pelo art. 37, §1º. As demais alternativas descrevem corretamente os limites da publicidade pública."
+    },
+    {
+      "id": "q15",
+      "domain": "Campanhas e briefing",
+      "text": "Entre as metas abaixo, a que atende aos critérios SMART (específica, mensurável, alcançável, relevante e temporal) para uma campanha de vacinação é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar a conscientização da população sobre a importância da vacinação, alcançando o maior número possível de moradores."
+        },
+        {
+          "id": "b",
+          "text": "Ampliar significativamente o alcance e o engajamento das publicações da campanha nas redes sociais da prefeitura."
+        },
+        {
+          "id": "c",
+          "text": "Distribuir cartazes em todos os bairros da cidade ao longo da campanha, com tiragem suficiente para a demanda."
+        },
+        {
+          "id": "d",
+          "text": "Melhorar a percepção da população sobre o serviço de saúde municipal por meio de ações contínuas de comunicação."
+        },
+        {
+          "id": "e",
+          "text": "Elevar de 80% para 90% a cobertura vacinal de crianças de até 5 anos em seis meses, com base nos dados do município."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "A alternativa E traz valor inicial e final, público definido e prazo, ou seja, é mensurável e temporal. As demais usam termos vagos (maior número possível, significativamente) ou descrevem atividades, não resultados."
+    },
+    {
+      "id": "q16",
+      "domain": "Lei Orgânica do Município",
+      "text": "Nos termos da Constituição Federal, a fiscalização contábil, financeira e orçamentária do município é exercida:",
+      "options": [
+        {
+          "id": "a",
+          "text": "pela Câmara Municipal, mediante controle externo com o auxílio do Tribunal de Contas, e pelos sistemas de controle interno de cada Poder."
+        },
+        {
+          "id": "b",
+          "text": "pelo prefeito, por meio da controladoria interna, dispensado qualquer controle externo do Legislativo ou do Tribunal de Contas."
+        },
+        {
+          "id": "c",
+          "text": "pelo Poder Judiciário estadual, que aprova previamente cada despesa realizada pela prefeitura."
+        },
+        {
+          "id": "d",
+          "text": "pela Assembleia Legislativa do estado, que julga anualmente as contas de todos os municípios."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O art. 31 da CF atribui o controle externo à Câmara Municipal, com auxílio do Tribunal de Contas, somado ao controle interno de cada Poder. Não cabe à Assembleia Legislativa julgar as contas municipais."
+    },
+    {
+      "id": "q17",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Um cartaz informativo sobre o novo calendário de coleta de lixo traz, em destaque, a foto e o nome do prefeito. Quanto ao uso da foto, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "é permitido, pois a coleta de lixo é serviço de utilidade pública e a imagem do gestor reforça a transparência da informação."
+        },
+        {
+          "id": "b",
+          "text": "é permitido, desde que o prefeito autorize por escrito o uso de sua imagem."
+        },
+        {
+          "id": "c",
+          "text": "caracteriza promoção pessoal, vedada pelo art. 37, §1º, da CF, mesmo que a informação em si seja de utilidade pública e o cartaz tenha caráter informativo."
+        },
+        {
+          "id": "d",
+          "text": "é permitido, desde que a imagem ocupe menos de 20% da área da peça."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A vedação do art. 37, §1º, independe de autorização do agente ou do tamanho da imagem. A utilidade pública do conteúdo não afasta a proibição de nomes e imagens que caracterizem promoção pessoal."
+    },
+    {
+      "id": "q18",
+      "domain": "Campanhas e briefing",
+      "text": "O conceito criativo de uma campanha é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o resumo das informações do cliente apresentado no início do projeto, com histórico, problema e referências."
+        },
+        {
+          "id": "b",
+          "text": "o conjunto de metas numéricas e indicadores definidos para avaliar os resultados da campanha ao seu final."
+        },
+        {
+          "id": "c",
+          "text": "a lista de veículos e datas de inserção das peças em cada meio."
+        },
+        {
+          "id": "d",
+          "text": "a ideia central que organiza as peças e dá unidade à campanha."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O conceito criativo é a ideia-guia que unifica as peças. Resumo inicial é briefing (A), metas e indicadores pertencem ao planejamento e à avaliação (B), e a lista de veículos é plano de mídia (C)."
+    },
+    {
+      "id": "q19",
+      "domain": "Lei Orgânica do Município",
+      "text": "Considere as afirmativas sobre a Lei de Acesso à Informação (Lei nº 12.527/2011), aplicável também aos municípios.\n\nI. Os órgãos públicos devem divulgar, independentemente de requerimento, informações de interesse coletivo, como dados sobre despesas e repasses (transparência ativa).\nII. Qualquer interessado pode apresentar pedido de acesso a informações aos órgãos públicos, sendo o acesso a regra e o sigilo a exceção.\nIII. O solicitante deve justificar os motivos do pedido para que a informação lhe seja fornecida.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "A LAI prevê a transparência ativa e a publicidade como regra. A afirmativa III é falsa porque a lei veda exigências relativas aos motivos da solicitação."
+    },
+    {
+      "id": "q20",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Sobre identidade visual de gestão e símbolos oficiais do município, considere:\n\nI. A identidade visual de gestão reúne elementos como marca, paleta de cores e tipografia, para padronizar a comunicação dos órgãos municipais.\nII. O brasão e a bandeira são símbolos oficiais do município, normalmente instituídos em lei, e não se confundem com a marca de uma gestão.\nIII. A marca da gestão pode incorporar o nome, o rosto ou o slogan de campanha eleitoral do prefeito, por reforçar a identificação do governo.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "As afirmativas I e II descrevem corretamente a identidade de gestão e os símbolos oficiais. A III viola a vedação de promoção pessoal do art. 37, §1º."
+    },
+    {
+      "id": "q21",
+      "domain": "Campanhas e briefing",
+      "text": "Para uma campanha de vacinação voltada a idosos, o cartaz foi criado com texto corrido em fonte pequena e tom humorístico informal. Antes da impressão em larga escala, a medida mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "imprimir toda a tiragem e avaliar a reação depois, pois o teste só é possível após a veiculação."
+        },
+        {
+          "id": "b",
+          "text": "submeter a peça apenas à aprovação do gabinete, já que o público não deve opinar sobre a criação nem sobre o tom."
+        },
+        {
+          "id": "c",
+          "text": "ampliar o texto para incluir todas as informações técnicas sobre as vacinas disponíveis e seus fabricantes, reforçando a credibilidade."
+        },
+        {
+          "id": "d",
+          "text": "realizar teste da peça com amostra do público-alvo, checando legibilidade, compreensão e tom, e ajustar o necessário."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O teste de peça com o público-alvo antecipa problemas de legibilidade e de tom antes do investimento. Acrescentar texto técnico (C) agravaria o problema de leitura."
+    },
+    {
+      "id": "q22",
+      "domain": "Lei Orgânica do Município",
+      "text": "Um cidadão protocola pedido de cópia de contrato firmado pela prefeitura. O servidor responsável exige que ele explique para que pretende usar o documento. Segundo a Lei de Acesso à Informação, a exigência:",
+      "options": [
+        {
+          "id": "a",
+          "text": "é legítima, pois a justificativa permite avaliar se o uso pretendido será compatível com o interesse público e com a finalidade do documento."
+        },
+        {
+          "id": "b",
+          "text": "é legítima apenas se o contrato tiver valor superior ao limite de dispensa de licitação."
+        },
+        {
+          "id": "c",
+          "text": "é indevida, pois a lei veda exigir os motivos determinantes do pedido de informações de interesse público."
+        },
+        {
+          "id": "d",
+          "text": "é obrigatória quando o solicitante for pessoa jurídica, mas dispensável para pessoa física."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A LAI proíbe exigir do solicitante os motivos do pedido de informações de interesse público. A distinção por valor do contrato ou por tipo de solicitante não existe na lei."
+    },
+    {
+      "id": "q23",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Em uma peça sobre o programa municipal de renegociação de dívidas, a redação mais alinhada à linguagem simples e cidadã é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os contribuintes inadimplentes poderão proceder à regularização de seus débitos tributários, nos termos do diploma legal vigente."
+        },
+        {
+          "id": "b",
+          "text": "Está com dívidas com a prefeitura? Até 30/11, pague à vista ou parcele com desconto. Procure o Atendimento ao Cidadão."
+        },
+        {
+          "id": "c",
+          "text": "Programa de Recuperação Fiscal Municipal: oportunidade ímpar para os munícipes regularizarem pendências com o Erário."
+        },
+        {
+          "id": "d",
+          "text": "Atenção, devedor da dívida ativa: regularize sua situação ou sofra as sanções cabíveis, conforme a legislação aplicável."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "A linguagem simples usa frases curtas, ordem direta, prazo claro e orientação do que fazer. As demais mantêm jargão jurídico-administrativo ou adotam tom intimidatório."
+    },
+    {
+      "id": "q24",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre o tom de voz em campanhas públicas, considere:\n\nI. Deve ser definido a partir do público, do assunto e do objetivo da campanha.\nII. Deve manter coerência entre peças e canais, ainda que adaptado ao formato de cada meio.\nIII. Em campanhas sobre temas sensíveis, como prevenção de acidentes de trânsito, o humor deve ser aplicado sem restrições para atrair a atenção do público.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O tom depende do público e do tema e deve ser coerente entre canais. A afirmativa III é falsa: em temas sensíveis, o humor irrestrito pode banalizar o risco ou ofender."
+    },
+    {
+      "id": "q25",
+      "domain": "Lei Orgânica do Município",
+      "text": "Quando a Constituição Federal permite ao município suplementar a legislação federal e a estadual no que couber (art. 30, II), isso significa que o município pode:",
+      "options": [
+        {
+          "id": "a",
+          "text": "revogar leis federais e estaduais que considere incompatíveis com a realidade local e com as necessidades de seus munícipes."
+        },
+        {
+          "id": "b",
+          "text": "editar normas que complementem e detalhem a legislação federal e estadual, adaptando-as ao local sem contrariá-las."
+        },
+        {
+          "id": "c",
+          "text": "dispensar o cumprimento de normas federais em matérias de interesse local, por força de sua autonomia."
+        },
+        {
+          "id": "d",
+          "text": "legislar sobre qualquer matéria de competência privativa da União, desde que a lei orgânica o autorize."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Suplementar é complementar e detalhar a norma de outro ente, adaptando-a ao local. O município não revoga nem dispensa normas federais ou estaduais, e a lei orgânica não amplia competências privativas da União."
+    },
+    {
+      "id": "q26",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A publicação de atos oficiais no diário oficial (imprensa oficial) tem como função principal:",
+      "options": [
+        {
+          "id": "a",
+          "text": "substituir as campanhas de comunicação com a população, atingindo massivamente o público leigo."
+        },
+        {
+          "id": "b",
+          "text": "divulgar as realizações da gestão com linguagem promocional e imagens institucionais, fortalecendo o vínculo com os cidadãos."
+        },
+        {
+          "id": "c",
+          "text": "servir de canal de relacionamento da prefeitura com jornalistas, substituindo o envio de releases e notas."
+        },
+        {
+          "id": "d",
+          "text": "dar publicidade legal aos atos administrativos e normativos, condição de sua eficácia e do controle social."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "O diário oficial cumpre o princípio da publicidade, dando validade e eficácia formal aos atos. Não é canal promocional nem substitui a comunicação dirigida ao cidadão ou à imprensa."
+    },
+    {
+      "id": "q27",
+      "domain": "Campanhas e briefing",
+      "text": "A coerência entre meios em uma campanha significa:",
+      "options": [
+        {
+          "id": "a",
+          "text": "manter unidade de conceito, identidade visual e mensagem em todos os canais, adaptando linguagem e formato a cada um."
+        },
+        {
+          "id": "b",
+          "text": "reproduzir exatamente a mesma peça, sem alterações, em cartaz, rádio, redes sociais e televisão, para reforçar a lembrança."
+        },
+        {
+          "id": "c",
+          "text": "utilizar o maior número possível de canais, independentemente do hábito de consumo de mídia do público."
+        },
+        {
+          "id": "d",
+          "text": "criar para cada canal um conceito diferente, para que o público não perceba repetição."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Coerência é unidade com adaptação ao formato. Replicar a mesma peça (B) ignora as particularidades de cada meio, e conceitos distintos (D) fragmentam a campanha."
+    },
+    {
+      "id": "q28",
+      "domain": "Lei Orgânica do Município",
+      "text": "De acordo com a Constituição Federal, compete ao município, EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "organizar e prestar, diretamente ou sob regime de concessão, os serviços públicos de interesse local."
+        },
+        {
+          "id": "b",
+          "text": "instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas."
+        },
+        {
+          "id": "c",
+          "text": "promover o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano."
+        },
+        {
+          "id": "d",
+          "text": "manter, com cooperação técnica e financeira da União e do estado, programas de educação infantil e de ensino fundamental."
+        },
+        {
+          "id": "e",
+          "text": "legislar sobre direito civil, comercial e processual, ainda que a matéria interesse apenas ao município."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "Direito civil, comercial e processual são de competência privativa da União (art. 22). As demais alternativas reproduzem competências do art. 30."
+    },
+    {
+      "id": "q29",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Na rotina de uma assessoria de comunicação municipal, o instrumento utilizado para apresentar à imprensa um fato de interesse público e sugerir pauta é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o release, com as informações do fato e contato para esclarecimentos."
+        },
+        {
+          "id": "b",
+          "text": "o briefing de criação, documento que orienta o designer na produção das peças e define prazos e formatos."
+        },
+        {
+          "id": "c",
+          "text": "o plano de mídia, que define os veículos pagos e a frequência das inserções."
+        },
+        {
+          "id": "d",
+          "text": "o manual de identidade visual, que estabelece as regras de aplicação da marca."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "O release é o material enviado a jornalistas para sugerir pauta. Os demais são instrumentos internos de criação, mídia paga e padronização visual, e não de relacionamento com a imprensa."
+    },
+    {
+      "id": "q30",
+      "domain": "Campanhas e briefing",
+      "text": "Em campanhas da administração pública, é exemplo de restrição a ser registrada no briefing:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o objetivo de comunicação definido para a campanha, que orienta toda a criação e a mensuração posterior."
+        },
+        {
+          "id": "b",
+          "text": "o público-alvo prioritário da ação, com seu perfil, hábitos de consumo de mídia e região de residência."
+        },
+        {
+          "id": "c",
+          "text": "a mensagem principal que se deseja transmitir, com o tom de voz e os argumentos de apoio previstos."
+        },
+        {
+          "id": "d",
+          "text": "a obrigatoriedade de seguir o manual de identidade visual e as vedações legais, como a de promoção pessoal e a do período eleitoral."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Restrições são limites que condicionam a criação, como regras de identidade visual e vedações legais. Objetivo, público e mensagem são elementos do briefing, mas não restrições."
+    },
+    {
+      "id": "q31",
+      "domain": "Lei Orgânica do Município",
+      "text": "O art. 37, §4º, da Constituição Federal prevê que os atos de improbidade administrativa importarão, na forma e gradação previstas em lei:",
+      "options": [
+        {
+          "id": "a",
+          "text": "a pena de reclusão e a perda da nacionalidade do agente, sem prejuízo da ação civil."
+        },
+        {
+          "id": "b",
+          "text": "apenas a advertência e a suspensão do servidor por até noventa dias, sem reflexos sobre o patrimônio nem sobre a função pública."
+        },
+        {
+          "id": "c",
+          "text": "a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação penal cabível."
+        },
+        {
+          "id": "d",
+          "text": "a demissão automática e a inelegibilidade perpétua, independentemente de decisão judicial ou de processo administrativo."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O dispositivo enumera suspensão de direitos políticos, perda da função pública, indisponibilidade de bens e ressarcimento ao erário. A alternativa D erra ao prever consequências automáticas, sem processo."
+    },
+    {
+      "id": "q32",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Sobre públicos de interesse na comunicação institucional municipal, considere:\n\nI. Servidores municipais compõem o público interno e também atuam como multiplicadores da comunicação da prefeitura.\nII. Veículos de imprensa e formadores de opinião são públicos estratégicos para o relacionamento da assessoria.\nIII. Segmentar públicos dispensa o uso de linguagem e canais diferentes, pois a mensagem institucional deve ser idêntica para todos.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I e II, apenas."
+        }
+      ],
+      "correct": [
+        "e"
+      ],
+      "explanation": "Servidores e imprensa são públicos relevantes. A afirmativa III contradiz o objetivo da segmentação, que é adaptar linguagem e canais a cada público."
+    },
+    {
+      "id": "q33",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre avaliação e mensuração de campanhas, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os indicadores devem ser definidos ainda no planejamento, de acordo com os objetivos da campanha."
+        },
+        {
+          "id": "b",
+          "text": "A avaliação deve limitar-se a contar curtidas e visualizações, pois mudanças de comportamento e resultados de saúde não podem ser medidos de forma confiável."
+        },
+        {
+          "id": "c",
+          "text": "Pesquisas de opinião, dados de atendimento e estatísticas de saúde podem ajudar a medir o efeito de uma campanha sobre o público."
+        },
+        {
+          "id": "d",
+          "text": "Os resultados da avaliação servem de insumo para ajustar a campanha em andamento e planejar ações futuras."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Métricas de alcance não esgotam a avaliação; resultados como cobertura vacinal ou mudança de hábito podem ser medidos por outras fontes. As demais afirmações descrevem boas práticas."
+    },
+    {
+      "id": "q34",
+      "domain": "Lei Orgânica do Município",
+      "text": "Quanto à organização dos poderes no município, é correto afirmar que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o Legislativo é exercido pela Câmara de Vereadores e o Executivo pelo prefeito, auxiliado por secretários."
+        },
+        {
+          "id": "b",
+          "text": "o Legislativo é exercido por assembleia municipal bicameral, e o Executivo, por colegiado de secretários."
+        },
+        {
+          "id": "c",
+          "text": "o município possui Executivo, Legislativo e Judiciário próprios, este exercido por juízes municipais eleitos pela população local."
+        },
+        {
+          "id": "d",
+          "text": "o prefeito exerce o Executivo e também integra a Câmara, com direito a voto em todas as deliberações."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "No município há Executivo (prefeito) e Legislativo (Câmara de Vereadores). Não existe Judiciário municipal, e prefeito não integra a Câmara, em respeito à separação dos poderes."
+    },
+    {
+      "id": "q35",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A Lei nº 12.232/2010 dispõe, em linhas gerais, sobre:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o acesso a informações públicas e o dever de transparência dos órgãos da administração direta e indireta."
+        },
+        {
+          "id": "b",
+          "text": "as regras de propaganda eleitoral, as condutas vedadas aos agentes públicos e as sanções aplicáveis em campanha."
+        },
+        {
+          "id": "c",
+          "text": "normas gerais para licitação e contratação de serviços de publicidade prestados por agências de propaganda."
+        },
+        {
+          "id": "d",
+          "text": "a regulamentação da profissão de publicitário e do registro de agências no órgão de classe."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "A Lei 12.232/2010 trata da licitação e contratação de serviços de publicidade por agências. A alternativa A descreve a Lei 12.527/2011 e a B, a Lei 9.504/1997."
+    },
+    {
+      "id": "q36",
+      "domain": "Campanhas e briefing",
+      "text": "Em uma campanha de vacinação, o indicador que melhor mede o resultado final, e não apenas o alcance da comunicação, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "o número de visualizações do vídeo da campanha nas redes sociais oficiais da prefeitura."
+        },
+        {
+          "id": "b",
+          "text": "a quantidade de cartazes distribuídos nas unidades de saúde."
+        },
+        {
+          "id": "c",
+          "text": "o número de curtidas e compartilhamentos das publicações."
+        },
+        {
+          "id": "d",
+          "text": "a variação da cobertura vacinal do público-alvo."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A cobertura vacinal mede o efeito real da campanha sobre o comportamento. Visualizações, cartazes e curtidas medem entrega e alcance, não resultado."
+    },
+    {
+      "id": "q37",
+      "domain": "Lei Orgânica do Município",
+      "text": "Sobre o processo legislativo municipal, em linhas gerais, considere:\n\nI. Compreende fases como iniciativa, discussão e votação na Câmara, sanção ou veto pelo prefeito, promulgação e publicação.\nII. A publicação da lei em meio oficial é necessária para que ela produza efeitos perante a população.\nIII. O prefeito pode promulgar e publicar a lei sem que o projeto tenha sido aprovado pela Câmara, se houver urgência.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "As fases descritas em I e a necessidade de publicação em II são corretas. A afirmativa III é falsa: lei municipal depende de aprovação da Câmara, e a urgência não dispensa essa etapa."
+    },
+    {
+      "id": "q38",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "A publicidade de utilidade pública, no âmbito municipal, tem por objetivo:",
+      "options": [
+        {
+          "id": "a",
+          "text": "divulgar as obras e as realizações da gestão para fortalecer a imagem do prefeito perante os eleitores do município."
+        },
+        {
+          "id": "b",
+          "text": "vender produtos e serviços de empresas públicas em concorrência com o mercado."
+        },
+        {
+          "id": "c",
+          "text": "difundir a identidade da gestão, destacando slogan e cores do grupo político que governa."
+        },
+        {
+          "id": "d",
+          "text": "informar, orientar e mobilizar a população sobre temas de interesse coletivo, como saúde, trânsito e serviços."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A utilidade pública serve ao interesse coletivo, com caráter informativo, educativo e de orientação social. Promover gestor ou grupo político (A e C) desvia dessa finalidade."
+    },
+    {
+      "id": "q39",
+      "domain": "Campanhas e briefing",
+      "text": "Antes de definir a estratégia de uma campanha de trânsito, o município levanta dados de acidentes por faixa etária, horário e local, além do perfil dos envolvidos. Essa etapa corresponde ao:",
+      "options": [
+        {
+          "id": "a",
+          "text": "plano de mídia, em que se escolhem os veículos de divulgação."
+        },
+        {
+          "id": "b",
+          "text": "conceito criativo, em que se define a ideia central da campanha."
+        },
+        {
+          "id": "c",
+          "text": "pré-teste das peças, em que se verifica a compreensão do público."
+        },
+        {
+          "id": "d",
+          "text": "diagnóstico, que reúne dados sobre o problema, o contexto e o público."
+        },
+        {
+          "id": "e",
+          "text": "monitoramento pós-campanha, em que se comparam as metas e os resultados obtidos."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Levantar dados para compreender o problema e o público é o diagnóstico, que precede a estratégia. O monitoramento (E) ocorre depois da veiculação."
+    },
+    {
+      "id": "q40",
+      "domain": "Lei Orgânica do Município",
+      "text": "Sobre o controle social da administração pública municipal, considere:\n\nI. Pode ser exercido por conselhos municipais de políticas públicas, como saúde e educação.\nII. Audiências públicas e consultas permitem à população acompanhar e opinar sobre decisões e orçamentos.\nIII. Dispensa a divulgação de dados pelo poder público, pois a fiscalização cabe apenas aos vereadores.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II e III, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I, II e III."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Conselhos e audiências públicas são instrumentos clássicos de controle social. A afirmativa III é falsa: o controle social depende de transparência, e a fiscalização não cabe apenas aos vereadores."
+    },
+    {
+      "id": "q41",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Ao diagramar um cartaz, o designer recebe pedido para alterar as cores do brasão do município e redesenhá-lo de forma simplificada, para combinar com a marca da gestão. A conduta mais adequada é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "usar o brasão como descrito em lei, sem modificá-lo, e aplicar a marca da gestão à parte."
+        },
+        {
+          "id": "b",
+          "text": "alterar o brasão livremente, pois os símbolos pertencem à gestão em exercício e podem ser atualizados a cada mandato."
+        },
+        {
+          "id": "c",
+          "text": "substituir o brasão pela marca da gestão em todos os documentos oficiais, por ser uma identidade mais moderna."
+        },
+        {
+          "id": "d",
+          "text": "redesenhar o brasão apenas se o prefeito autorizar verbalmente, dispensando qualquer registro formal."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Os símbolos oficiais são do município, não da gestão, e seguem sua instituição legal; a marca de gestão convive com eles, sem substituí-los. Autorização verbal do prefeito (D) não altera um símbolo instituído em lei."
+    },
+    {
+      "id": "q42",
+      "domain": "Campanhas e briefing",
+      "text": "Uma campanha de orientação sobre vacinação precisa alcançar idosos de comunidades rurais com pouco acesso à internet. A escolha de canais mais coerente com o diagnóstico é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "priorizar anúncios pagos em redes sociais, por terem o menor custo por visualização e segmentação por idade."
+        },
+        {
+          "id": "b",
+          "text": "concentrar a veiculação em um único outdoor no centro da cidade."
+        },
+        {
+          "id": "c",
+          "text": "combinar rádio local, cartazes nas unidades de saúde e agentes comunitários, com linguagem simples."
+        },
+        {
+          "id": "d",
+          "text": "enviar newsletter por e-mail com arquivo PDF detalhado sobre o calendário de vacinação."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Os canais devem seguir o hábito e o acesso do público. Redes sociais e e-mail (A e D) pressupõem conectividade que o público não tem, e um único outdoor urbano (B) não alcança a zona rural."
+    },
+    {
+      "id": "q43",
+      "domain": "Lei Orgânica do Município",
+      "text": "Um secretário municipal nomeia a própria cunhada para cargo em comissão de chefia na sua pasta. Segundo a Súmula Vinculante nº 13 do STF, a prática é vedada por afrontar, em especial, os princípios da:",
+      "options": [
+        {
+          "id": "a",
+          "text": "publicidade e da eficiência."
+        },
+        {
+          "id": "b",
+          "text": "legalidade e da publicidade dos atos."
+        },
+        {
+          "id": "c",
+          "text": "impessoalidade e da moralidade."
+        },
+        {
+          "id": "d",
+          "text": "eficiência e da legalidade estrita."
+        },
+        {
+          "id": "e",
+          "text": "publicidade e da moralidade."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "O nepotismo contraria a impessoalidade (favorecimento por vínculo pessoal) e a moralidade. A alternativa E é a mais tentadora, mas a publicidade não é o princípio violado pela escolha em razão do parentesco."
+    },
+    {
+      "id": "q44",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Um jornal local publica que as obras de uma creche estão paradas por falta de pagamento, o que não procede. A atitude mais adequada da assessoria de comunicação é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignorar a publicação, para não dar visibilidade ao assunto e evitar ampliar a repercussão."
+        },
+        {
+          "id": "b",
+          "text": "enviar nota de esclarecimento com dados verificáveis, como cronograma e medições, pelos canais oficiais e ao próprio veículo."
+        },
+        {
+          "id": "c",
+          "text": "divulgar nota atacando o jornal e questionando a credibilidade de seus profissionais perante os leitores."
+        },
+        {
+          "id": "d",
+          "text": "responder apenas pelo perfil pessoal do prefeito, com linguagem informal, para aproximar-se do público."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "O relacionamento com a imprensa exige resposta institucional, factual e transparente. Atacar o veículo (C) ou usar perfil pessoal (D) foge do caráter institucional e pode configurar promoção pessoal."
+    },
+    {
+      "id": "q45",
+      "domain": "Campanhas e briefing",
+      "text": "Sobre os tipos de campanha de comunicação pública, considere:\n\nI. Campanhas informativas comunicam fatos, prazos e serviços, como a mudança no horário de atendimento de um posto de saúde.\nII. Campanhas educativas buscam, de forma continuada, mudar hábitos e comportamentos, como o descarte correto de resíduos.\nIII. Campanhas de saúde pública devem restringir-se ao caráter informativo, sendo vedado o caráter educativo.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "b",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "c",
+          "text": "II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "III, apenas."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "I e II definem corretamente as campanhas informativas e educativas. A III é falsa, pois o art. 37, §1º, admite expressamente o caráter educativo na publicidade pública."
+    },
+    {
+      "id": "q46",
+      "domain": "Lei Orgânica do Município",
+      "text": "A elaboração da própria lei orgânica pela Câmara Municipal, sem necessidade de sanção do prefeito, é manifestação da capacidade municipal de:",
+      "options": [
+        {
+          "id": "a",
+          "text": "autoadministração, que permite ao município organizar e prestar seus serviços públicos e arrecadar seus tributos."
+        },
+        {
+          "id": "b",
+          "text": "autogoverno, que permite eleger prefeito, vice-prefeito e vereadores."
+        },
+        {
+          "id": "c",
+          "text": "autolegislação, que permite editar leis sobre assuntos de interesse local."
+        },
+        {
+          "id": "d",
+          "text": "auto-organização, que permite ao município reger-se por lei orgânica própria, nos limites constitucionais."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "A capacidade de se organizar por lei orgânica própria é a auto-organização (art. 29). A autolegislação (C) refere-se à edição de leis ordinárias e demais atos normativos sobre matérias de competência local."
+    },
+    {
+      "id": "q47",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "Considere as afirmativas sobre publicidade institucional e legislação:\n\nI. O art. 37, §1º, da Constituição Federal admite publicidade de caráter educativo, informativo ou de orientação social, vedada a promoção pessoal.\nII. A Lei nº 9.504/1997 veda a publicidade institucional nos três meses anteriores ao pleito, ressalvada a grave e urgente necessidade pública reconhecida pela Justiça Eleitoral.\nIII. A vedação do art. 37, §1º, aplica-se apenas durante o período eleitoral, sendo livre o uso de nomes e imagens de autoridades nos demais meses.\n\nEstá correto o que se afirma em:",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, apenas."
+        },
+        {
+          "id": "b",
+          "text": "II, apenas."
+        },
+        {
+          "id": "c",
+          "text": "I e II, apenas."
+        },
+        {
+          "id": "d",
+          "text": "I e III, apenas."
+        },
+        {
+          "id": "e",
+          "text": "II e III, apenas."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "I e II reproduzem corretamente a CF e a Lei 9.504/1997. A III é falsa: a vedação à promoção pessoal vale o ano todo, e a restrição eleitoral é uma regra adicional."
+    },
+    {
+      "id": "q48",
+      "domain": "Campanhas e briefing",
+      "text": "Uma peça sobre coleta seletiva traz cinco mensagens concorrentes (prazos, telefones, multas, benefícios ambientais e metas da gestão), sem hierarquia. A melhor solução de design e redação, alinhada ao briefing, é:",
+      "options": [
+        {
+          "id": "a",
+          "text": "manter todas as informações com o mesmo peso visual, para evitar que o órgão questione eventuais omissões na peça."
+        },
+        {
+          "id": "b",
+          "text": "definir uma mensagem principal com chamada para ação clara e hierarquizar o restante ou remetê-lo a outros canais."
+        },
+        {
+          "id": "c",
+          "text": "reduzir o tamanho da fonte para caber tudo em uma única peça sem alterar o layout aprovado."
+        },
+        {
+          "id": "d",
+          "text": "retirar a chamada para ação, pois campanhas públicas devem ser apenas informativas."
+        },
+        {
+          "id": "e",
+          "text": "transformar a peça em texto corrido, que permite detalhar cada informação com mais profundidade e riqueza de dados."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Peças eficazes concentram-se em uma mensagem principal e orientam a ação do público, com hierarquia visual. Reduzir a fonte (C) ou usar texto corrido (E) prejudica a leitura."
+    },
+    {
+      "id": "q49",
+      "domain": "Lei Orgânica do Município",
+      "text": "Sobre a investidura e a remuneração de servidores, de acordo com o art. 37 da Constituição Federal, assinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público, ressalvadas as nomeações para cargos em comissão."
+        },
+        {
+          "id": "b",
+          "text": "Os cargos em comissão são de livre nomeação e exoneração e destinam-se apenas às atribuições de direção, chefia e assessoramento."
+        },
+        {
+          "id": "c",
+          "text": "A remuneração dos servidores municipais pode ultrapassar o subsídio do prefeito, desde que haja previsão na lei orgânica."
+        },
+        {
+          "id": "d",
+          "text": "A contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público depende de previsão em lei."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "No âmbito municipal, o teto remuneratório é o subsídio do prefeito, e a lei orgânica não pode excedê-lo. As demais alternativas reproduzem regras do art. 37 (concurso, cargos em comissão e contratação temporária)."
+    },
+    {
+      "id": "q50",
+      "domain": "Comunicação institucional e publicidade pública",
+      "text": "São atribuições típicas de uma assessoria de comunicação de prefeitura, EXCETO:",
+      "options": [
+        {
+          "id": "a",
+          "text": "julgar processos disciplinares contra servidores do município."
+        },
+        {
+          "id": "b",
+          "text": "produzir releases e notas oficiais e atender às demandas de jornalistas."
+        },
+        {
+          "id": "c",
+          "text": "acompanhar o noticiário sobre a prefeitura (clipping) e subsidiar respostas institucionais."
+        },
+        {
+          "id": "d",
+          "text": "orientar a aplicação correta da identidade visual e dos símbolos oficiais nas peças."
+        },
+        {
+          "id": "e",
+          "text": "apoiar o preparo de porta-vozes e a comunicação com o público interno."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Julgar processos disciplinares é função de comissões e autoridades administrativas, não da comunicação. As demais alternativas são rotinas típicas da assessoria, como a relação com a imprensa e a padronização visual."
+    }
+  ]
+}
